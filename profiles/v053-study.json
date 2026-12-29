@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "familyReservations": {"12":"train","29":"validation","38":"evaluation","54":"test"},
+  "activeFamilies": [12,29],
+  "seeds": {"12":731,"29":1901,"38":347,"54":811},
+  "stages": 4,
+  "javaHeapMiB": 256,
+  "leanRssMiB": 1024,
+  "commandSeconds": 90,
+  "storageMiB": 128,
+  "budgets": {"types":1,"objects":4,"conjectures":3,"proofWork":384,"generalizations":1,"reuse":2,"sharedOffers":6,"executionPerState":2,"continuation":1},
+  "arms": {
+    "A":"frozen v0.5.1, historical engine compatibility benchmark",
+    "D":"frozen v0.5.2, historical typed engine compatibility benchmark",
+    "S":"new grammar with shared offer cap",
+    "G":"S with independent phase budgets",
+    "H":"G with early certified redundancy checks",
+    "I":"G with parameterized abstraction and reuse",
+    "J":"G with alternative generated signatures",
+    "K":"combination, run after factor arms and report as exploratory unless supported"
+  },
+  "endpoints": ["all planned individual state opportunities including empty", "nonredundant checked properties per wall second", "checked cross-carrier properties and parameterized instances", "proof work saved or expended", "matched proof with and without matched generalization", "counterfactual outcomes", "conservative family overlap"],
+  "baselineComparability": "A and D retain exact executable and legacy frontiers, report separately. S versus G/H/I/J shares the same new grammar and phase registration. Alternate J grammar is the only signature intervention.",
+  "sampling": "At each state execute the stable first at most two admissible offers; inclusion is 1 or 0, with all other actions unknown. Commit the first selected action only. Construction continuation is confined to the sampled branch."
+}

@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proof-first learning · Genesis Observatory</title>
+<style>
+:root{color-scheme:light;--surface:#fff;--line:#cbd6d0;--ink:#172e28;--accent:#0f674d;--muted:#48635a}
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6f2;color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{width:min(74rem,calc(100% - 2rem));margin:2.5rem auto 5rem}
+h1,h2,h3{line-height:1.15}h1{font-size:clamp(2rem,4vw,3.8rem);margin:.35em 0}
+h2{font-size:1.45rem;margin-top:2rem}h3{font-size:1rem}
+header p,.muted{color:var(--muted)}
+section,.panel{background:var(--surface);border:1px solid var(--line);border-radius:.7rem;padding:1rem;margin:1rem 0}
+section:has(table){overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{padding:.45rem .7rem;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+a{color:var(--accent);text-underline-offset:.2em}
+summary{cursor:pointer;overflow-wrap:anywhere;padding:.35rem 0}
+summary:hover{color:var(--accent)}
+label{display:inline-flex;gap:.45rem;align-items:center;margin-right:1rem}
+select{font:inherit;border:1px solid var(--line);border-radius:.3rem;background:var(--surface);padding:.25rem;color:var(--ink)}
+code,pre{font: .85rem/1.55 ui-monospace,monospace}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+ul{padding-left:1.4rem}
+li{margin:.25rem 0}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p id="edition">Genesis Observatory · v0.9</p>
+<h1 id="study-name">Proof-first learning</h1>
+<p id="status"></p>
+</header>
+<h2>Curriculum progression</h2>
+<section id="curriculum"></section>
+<h2>Training</h2>
+<section id="training"></section>
+<h2>Reasoning comparison</h2>
+<section id="comparison"></section>
+<h2>Propositions and proof trees</h2>
+<section id="explorer">
+<label>Cohort <select id="cohort"></select></label>
+<label>Level <select id="level"></select></label>
+<p id="count" aria-live="polite"></p>
+<div id="rows"></div>
+</section>
+<h2>Internally acquired experience</h2>
+<section id="experience"></section>
+</main>
+<script>
+const data = /*DATA*/;
+const byId = id => document.getElementById(id);
+function el(tag, value) {
+  const node = document.createElement(tag);
+  if (value != null) node.textContent = value;
+  return node;
+}
+function table(container, columns, rows) {
+  const node = el("table"), head = el("thead"), labels = el("tr"), body = el("tbody");
+  for (const column of columns) {
+    const cell = el("th", column);
+    cell.scope = "col";
+    labels.append(cell);
+  }
+  head.append(labels);
+  for (const row of rows) {
+    const line = el("tr");
+    row.forEach(value => line.append(el("td", value)));
+    body.append(line);
+  }
+  node.append(head, body);
+  container.replaceChildren(node);
+}
+function details(label) {
+  const item = el("details");
+  item.append(el("summary", label));
+  return item;
+}
+function receipt(container, record) {
+  if (!record.audit) return;
+  const decision = record.audit.decision;
+  container.append(el("p", decision.status + " · " + decision.reason));
+  if (record.href) {
+    const link = el("a", "Lean submission");
+    link.href = record.href;
+    container.append(link);
+  }
+  const audit = details("Dependency audit");
+  audit.append(el("pre", JSON.stringify(decision, null, 2)));
+  container.append(audit);
+}
+function term(value) {
+  if (!value) return "";
+  if (value.node === "variable") return "v" + value.index;
+  const head = value.node === "application" ? "c" + value.function : value.ordinal ? "U.s" : "U.z";
+  return value.args?.length ? "(" + head + " " + value.args.map(term).join(" ") + ")" : head;
+}
+function proofTree(proof) {
+  const root = el("li");
+  const args = proof.arguments?.map(term).join(", ");
+  const info = proof.equality?.proof;
+  root.append(el("code", proof.rule + (info ? " · " + info : "") + (args ? " · " + args : "")
+    + (["LOCAL","VERIFIED","ASSUMPTION","FORALL","INDUCT_U"].includes(proof.rule) ? " · " + proof.first : "")));
+  if (proof.children?.length) {
+    const children = el("ul");
+    for (const child of proof.children) children.append(proofTree(child));
+    root.append(children);
+  }
+  return root;
+}
+function derivation(container, item) {
+  if (item.program?.length) container.append(el("pre", item.program.join(" ")));
+  if (item.proof) {
+    const tree = el("ul");
+    tree.append(proofTree(item.proof));
+    container.append(tree);
+  }
+  receipt(container, item);
+}
+function show() {
+  const role = byId("cohort").value, level = byId("level").value;
+  const selected = data.cohorts[role].filter(row => level === "all" || row.level === Number(level));
+  byId("count").textContent = selected.length + " propositions";
+  const list = byId("rows");
+  list.replaceChildren();
+  for (const row of selected) {
+    const pane = details("Level " + row.level + " · " + row.rendered);
+    pane.className = "panel";
+    pane.append(el("p", [row.status, row.family, row.witnessClass, ...row.quality.labels].join(" · ")));
+    if (row.proof) {
+      const teacher = details("Generated derivation");
+      derivation(teacher, row);
+      pane.append(teacher);
+    }
+    for (const trial of (data.trials ?? []).filter(t => t.lineage === role && t.index === row.index)) {
+      const trialPane = details(trial.arm + " · " + (trial.status ?? trial.attempts.map(a => a.status).join(", ")));
+      trialPane.append(el("p", (trial.elapsedNanos / 1e6).toFixed(1) + " ms · " + trial.work + " recorded work units"));
+      if (trial.counters) trialPane.append(el("pre", JSON.stringify(trial.counters, null, 2)));
+      for (const attempt of trial.attempts) {
+        const label = attempt.origin ?? (attempt.witness !== "NONE" ? attempt.witness : "");
+        const run = details(attempt.status + (label ? " · " + label : ""));
+        if (attempt.origin) run.append(el("p", attempt.modelTokens + " model-selected tokens · "
+          + attempt.forcedTokens + " forced tokens"));
+        derivation(run, attempt);
+        trialPane.append(run);
+      }
+      pane.append(trialPane);
+    }
+    list.append(pane);
+  }
+}
+byId("status").textContent = "Developmental evaluation · scientific tracks A, B and C are unopened.";
+if (data.version) {
+  byId("edition").textContent = "Genesis Observatory · " + data.version;
+  byId("study-name").textContent = data.headline ?? "Neural-guided proof search";
+  if (data.scientificA?.arms) byId("status").textContent =
+    "Developmental comparison and within-mechanism evaluation · compositional and strict-transfer outcomes are unopened.";
+}
+if (data.evaluationLabel) byId("status").textContent = data.evaluationLabel;
+for (const role of Object.keys(data.cohorts)) byId("cohort").append(new Option(role, role));
+byId("cohort").value = data.evolution || data.distillation ? "evaluation" : "development";
+for (const level of ["all", 0, 1, 2, 3, 4, 5]) byId("level").append(new Option(level, level));
+byId("cohort").onchange = show;
+byId("level").onchange = show;
+const progression = [];
+for (const [role, rows] of Object.entries(data.cohorts)) {
+  for (const level of new Set(rows.map(row => row.level))) {
+    const group = rows.filter(row => row.level === level);
+    progression.push([role, level, group.length, group.filter(row => row.status === "VERIFIED").length,
+      group.filter(row => row.included).length]);
+  }
+}
+table(byId("curriculum"), ["Cohort", "Level", "Generated", "Verified", "Included"], progression);
+if (data.evolution) {
+  const difficulty = el("div");
+  table(difficulty, ["Calibration family", "Targets", "Frozen guided", "Direct"],
+    Object.entries(data.evolution.calibration.families)
+      .map(([family, row]) => [family, row.goals, row.guided, row.direct]));
+  byId("curriculum").prepend(difficulty);
+}
+if (data.distillation) {
+  const rows = Object.entries(data.distillation.frontier);
+  table(byId("curriculum"), ["Pilot state cap", "Targets", "Proofs", "Checked states", "Search seconds"],
+    rows.map(([budget, row]) => [budget, row.goals, row.proved, row.states, (row.nanos / 1e9).toFixed(2)]));
+}
+if (data.training) {
+  table(byId("training"), ["Epoch", "Updates", "Train loss", "Validation loss"],
+    data.training.curve.map(row => [row.epoch, row.updates, row.trainLoss.toFixed(3), row.validationLoss.toFixed(3)]));
+} else if (data.checkpoints) {
+  table(byId("training"), ["Representation", "Examples", "Seed", "Epoch", "Validation loss", "Verified goals"],
+    data.checkpoints.map(row => [row.representation, row.size, row.seed, row.epoch, row.validationLoss.toFixed(3),
+      row.validationProved < 0 ? "—" : row.validationProved]));
+} else if (data.evolution?.selection) {
+  table(byId("training"), ["Generation", "Optimizer steps", "Training tokens", "Validation proofs"],
+    [["frozen", 0, 0, "—"], ...data.evolution.selection.checkpoints.map(row =>
+      [row.arm, row.step, row.trainTokens, row.validationProved])]);
+} else byId("training").textContent = "No completed model fit in this run.";
+if (data.distillation) {
+  const gate = data.distillation.acquisitionGate;
+  const checkpoints = data.distillation.selection?.checkpoints;
+  if (checkpoints) {
+    table(byId("training"), ["Arm", "Steps", "Token draws", "Verified validation goals"],
+      checkpoints.map(row => [row.arm, row.step, row.draws, row.validationProved]));
+  } else {
+    byId("training").textContent = "Acquisition gate closed · " + gate.categoryC +
+      " budget-gap proofs and " + gate.pairs + " local contrast pairs collected.";
+  }
+}
+if (data.summary) {
+  table(byId("comparison"), ["Cohort / arm", "Goals", "Proved", "Elapsed seconds"],
+    Object.entries(data.summary).map(([label, row]) => [label, row.goals, row.proved ?? 0, (row.elapsedNanos / 1e9).toFixed(2)]));
+} else byId("comparison").textContent = "No completed comparison in this run.";
+if (data.distillation) {
+  const canvas = el("canvas");
+  canvas.width = 620;
+  canvas.height = 200;
+  canvas.style = "width:100%;max-width:620px";
+  canvas.setAttribute?.("aria-label", "Pilot and held-out frozen proof counts at each search budget");
+  const graphics = canvas.getContext?.("2d");
+  if (graphics) {
+    const budgets = Object.keys(data.distillation.frontier);
+    const lines = [
+      {label: "Pilot", color: "#0f674d", values: budgets.map(b => data.distillation.frontier[b])},
+      {label: "Held-out", color: "#344f83", values: budgets.map(b => data.summary["evaluation/frozen/" + b])},
+    ];
+    graphics.font = "12px system-ui";
+    graphics.strokeStyle = "#526259";
+    graphics.strokeRect(44, 28, 552, 134);
+    const left = 44, step = 552 / (budgets.length - 1);
+    budgets.forEach((value, i) => graphics.fillText(value, left + i * step - 10, 178));
+    graphics.fillText("Search states", 294, 195);
+    graphics.fillText("100%", 5, 33);
+    graphics.fillText("0%", 13, 165);
+    lines.forEach(({label, color, values}, index) => {
+      graphics.strokeStyle = graphics.fillStyle = color;
+      graphics.fillText(label, left + index * 75, 16);
+      graphics.beginPath();
+      values.forEach((row, i) => {
+        const x = left + i * step, y = 162 - 134 * row.proved / row.goals;
+        if (i === 0) graphics.moveTo(x, y); else graphics.lineTo(x, y);
+      });
+      graphics.stroke();
+    });
+    byId("comparison").prepend(canvas);
+  }
+}
+if (data.scientificA?.arms) {
+  const science = details("Within-mechanism evaluation");
+  const results = el("div");
+  table(results, ["Arm", "Goals", "Proved"], Object.entries(data.scientificA.arms)
+    .map(([arm, proved]) => [arm, data.scientificA.goals, proved]));
+  science.append(results);
+  byId("comparison").append(science);
+}
+for (const [role, basis] of Object.entries(data.experience)) {
+  const pane = details(role + (data.evolution ? " · verified model proof" : " · reusable basis theorem"));
+  pane.append(el("p", basis.rendered));
+  derivation(pane, basis);
+  byId("experience").append(pane);
+}
+if (data.evolution) {
+  const gates = data.evolution.acquisition.gate;
+  const experience = el("div");
+  table(experience, ["Experience", "Accepted"], [["Proof-backed", gates.streamA],
+    ["Unplanted", gates.streamB], ["Verified hindsight", gates.hindsight]]);
+  byId("experience").prepend(experience,
+    el("p", "Acquired statements are archived separately from the verified basis used by all compared models."));
+}
+if (data.witnessDiagnostics) {
+  table(byId("experience"), ["Archived witness intervention", "Targets", "Verified"],
+    Object.entries(data.witnessDiagnostics).map(([name, row]) => [name, row.goals, row.proved]));
+}
+show();
+</script>
+</body>
+</html>

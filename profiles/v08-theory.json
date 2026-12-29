@@ -1,0 +1,8 @@
+[
+  {"seed":80811,"role":"development","lower":["","","S","USS","SUU"],"upper":["","","P","SSP","UPS"]},
+  {"seed":80827,"role":"development","lower":["","","SS","USU","SUS"],"upper":["","","SP","PPS","UUS"]},
+  {"seed":80847,"role":"development","lower":["","","SU","SSU","UUS"],"upper":["","","PP","UPS","SPS"]},
+  {"seed":80911,"role":"reserved","lower":["","","S","UUS","SSU"],"upper":["","","P","PUS","SPS"]},
+  {"seed":80927,"role":"reserved","lower":["","","US","SSU","UUS"],"upper":["","","S","PPP","SPU"]},
+  {"seed":80947,"role":"reserved","lower":["","","UU","SSS","SUS"],"upper":["","","PS","SPU","SPP"]}
+]

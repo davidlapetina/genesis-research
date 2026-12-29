@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "registeredAfter": "v0.9.1 developmental comparison",
+  "withinMechanismSeeds": [91601, 91607, 91613],
+  "compositionSeeds": [91703, 91709, 91717],
+  "withinMechanismAttemptsPerSeed": 24,
+  "compositionAttemptsPerSeed": 18,
+  "teacherVerificationMillis": 4000,
+  "sealedOutcomesOpened": false,
+  "strictTransfer": "unqualified because this campaign retains a common operation ancestry and construction grammar",
+  "compositionMethod": "Insert composition of separately scoped equality premises below the verified fold-witness proof using existing conjunction elimination and transitivity."
+}

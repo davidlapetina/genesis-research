@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Genesis · Theory development</title>
+<style>
+:root{color-scheme:light;--surface:#fff;--line:#cbd7d1;--ink:#172a27;--accent:#185d4c;--sub:#43554e}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f4f7f3;font:1rem/1.55 system-ui,sans-serif}
+main{width:min(76rem,100%);margin:auto;padding:2rem clamp(1rem,4vw,3rem)}header{border-bottom:1px solid var(--line);margin-bottom:1.75rem}h1{font-size:clamp(2rem,4vw,3.35rem);line-height:1.1;margin:.25rem 0}h2{font-size:1.45rem}h3{margin:.25rem 0}.muted{color:var(--sub)}
+.controls,.facts,.concepts{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}label{display:grid;font-size:.85rem}select{font:inherit;padding:.45rem;background:white;border:1px solid #718a81;border-radius:.3rem;color:var(--ink)}
+article,.panel{background:var(--surface);border:1px solid var(--line);border-radius:.5rem;padding:1rem;margin:.75rem 0}.facts span{background:#e5eee7;padding:.25rem .55rem;border-radius:.25rem}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:.45rem;border-bottom:1px solid var(--line)}.scroll{overflow-x:auto}.formula{font-family:ui-monospace,monospace;overflow-wrap:anywhere}summary{cursor:pointer}a{color:var(--accent);text-underline-offset:.18em}
+.concepts>div{flex:1;min-width:16rem;border-left:3px solid var(--accent);padding:.55rem;background:#edf5ee}
+</style>
+<main><header><p class="muted">GENESIS OBSERVATORY / v0.8</p><h1>Theory development</h1><p>Inspect generated concepts, scoped proof attempts, and acquisition work across five research epochs.</p></header>
+<section><h2>Matched controls and evolving theories</h2><div class="scroll"><table><thead><tr><th>Setting</th><th>Arm</th><th>Common solved</th><th>Constructive solved</th><th>Concepts</th><th>Search work</th></tr></thead><tbody id="metrics"></tbody></table></div></section>
+<section><h2>Trajectory</h2><div class="controls"><label>World<select id="world"></select></label><label>Arm<select id="arm"></select></label><label>Target stream<select id="mode"></select></label></div><p id="status" role="status"></p><div id="concepts" class="concepts"></div><div id="epochs"></div></section>
+</main>
+<script id="data" type="application/json">/*THEORY_DATA*/</script>
+<script>
+const data=JSON.parse(document.querySelector('#data').textContent)
+const by=id=>document.getElementById(id)
+function el(tag,text,parent){const n=document.createElement(tag);if(text!=null)n.textContent=text;if(parent)parent.append(n);return n}
+function href(trial,parent){if(trial?.certificateHref){const a=el('a','Lean certificate',parent);a.href=trial.certificateHref}}
+for(const [id,m] of Object.entries(data.summary.arms)){
+  const [mode,arm]=id.split('-'), row=el('tr',null,by('metrics'))
+  for(const v of [mode,arm,(m.commonSolved||0)+' / '+m.commonOffers,(m.conditionalSolved||0)+(m.witnessSolved||0)+(m.combinedSolved||0)+(m.conceptSolved||0),
+    m.conceptVerified||0,m.work])el('td',v,row)
+}
+for(const [id,key] of [['world','family'],['arm','arm'],['mode','mode']]){
+  for(const value of [...new Set(data.trajectories.map(x=>x[key]))].sort())el('option',value,by(id)).value=String(value)
+  by(id).addEventListener('change',render)
+}
+by('arm').value='D';by('mode').value='autonomous';by('world').value=String(data.trajectories[0].family)
+function render(){
+  const view=data.trajectories.find(x=>String(x.family)===by('world').value&&x.arm===by('arm').value&&x.mode===by('mode').value)
+  if(!view)return
+  const concepts=by('concepts'), epochs=by('epochs')
+  concepts.replaceChildren();epochs.replaceChildren()
+  const stats=data.summary.trajectories.find(x=>x.family===view.family&&x.mode===view.mode&&x.arm===view.arm).counts
+  by('status').textContent='Theorem dependency depth '+stats.dependencyDepth+' · '+stats.maxActivePatterns+' witness procedures active · '+(stats.wallNanos/1e9).toFixed(2)+' s recorded'
+  for(const entry of view.corpus.filter(e=>e.declaration.shape.form==='constructiveDefinition')){
+    const name='c'+entry.declaration.id, deps=entry.audit.dependencies.filter(x=>/^Genesis\.c88/.test(x)).map(x=>x.split('.').at(-1))
+    const panel=el('div',null,concepts)
+    el('h3',name,panel)
+    el('p',entry.declaration.shape.label,panel).className='formula'
+    if(deps.length)el('p',deps.join(', ')+' → '+name,panel)
+    const dependent=view.corpus.filter(t=>t.declaration.shape.form==='constructiveTheorem'&&t.audit.dependencies.includes('Genesis.'+name))
+    el('p',dependent.length+' verified properties cite this concept',panel)
+  }
+  for(const epoch of view.epochs){
+    const block=el('article',null,epochs)
+    el('h3','Epoch '+(epoch.epoch+1),block)
+    const facts=el('div',null,block);facts.className='facts'
+    el('span',epoch.procedures.length+' active patterns',facts)
+    el('span',(epoch.recoveryNanos/1e6).toFixed(0)+' ms native recovery',facts)
+    if(epoch.concept){
+      el('span',epoch.concept.observationWork+' observation work',facts)
+      const trials=epoch.concept.observations.map(x=>x.outcome).join(', ')
+      if(trials)el('p','Sampled behavior · '+trials,block)
+      href(epoch.conceptAudit,block)
+    }
+    for(const pattern of epoch.procedures)el('p',pattern.head+' · arity '+pattern.arity+' · local arguments '+pattern.argumentSlots.join(', '),block)
+    for(const turn of epoch.turns){
+      const detail=el('details',null,block)
+      el('summary',turn.lane+' · '+turn.trial.status+' · '+turn.trial.work+' work',detail)
+      el('p',turn.label,detail).className='formula'
+      href(turn.trial,detail)
+      const dependencies=turn.trial.audit?.decision?.dependencies?.filter(x=>/^Genesis\.c88/.test(x))||[]
+      if(dependencies.length)el('p','Earlier declarations → '+dependencies.join(', '),detail)
+      if(turn.trial.equalityMethod)el('p',turn.trial.equalityMethod,detail)
+      if(turn.trial.result?.witnesses?.length){
+        const list=el('ul',null,detail)
+        for(const candidate of turn.trial.result.witnesses)el('li',candidate.label+' · '+(candidate.branchClosed?'branch closed':'bounded unresolved'),list)
+      }
+      if(turn.withholding)el('p','Withheld '+turn.withholding.removed+' · '+turn.withholding.outcome.status,detail)
+      if(turn.withoutProcedure)el('p','Procedure disabled · '+turn.withoutProcedure.work+' work',detail)
+      if(turn.auxiliary){el('p','Auxiliary acquisition · '+turn.auxiliary.status+' · '+turn.auxiliary.work+' work',detail);href(turn.auxiliary,detail)}
+    }
+  }
+}
+render()
+</script>
+</html>

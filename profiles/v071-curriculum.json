@@ -1,0 +1,590 @@
+[
+  {
+    "id": 7110,
+    "role": "train",
+    "seed": 1695151093,
+    "lower": [
+      "",
+      "",
+      "US",
+      "SSS",
+      "SSU"
+    ],
+    "upper": [
+      "",
+      "",
+      "SS",
+      "PSS",
+      "PP"
+    ],
+    "composition": 1,
+    "plan": "mixed"
+  },
+  {
+    "id": 7111,
+    "role": "train",
+    "seed": 25831759,
+    "lower": [
+      "",
+      "",
+      "U",
+      "US",
+      "SS"
+    ],
+    "upper": [
+      "",
+      "",
+      "UPS",
+      "SPP",
+      "P"
+    ],
+    "composition": 2,
+    "plan": "mixed"
+  },
+  {
+    "id": 7112,
+    "role": "train",
+    "seed": 1472601669,
+    "lower": [
+      "",
+      "",
+      "SSU",
+      "US",
+      "U"
+    ],
+    "upper": [
+      "",
+      "",
+      "UU",
+      "SPP",
+      "SPS"
+    ],
+    "composition": 3,
+    "plan": "mixed"
+  },
+  {
+    "id": 7113,
+    "role": "train",
+    "seed": 1343440974,
+    "lower": [
+      "",
+      "",
+      "SS",
+      "USS",
+      "SU"
+    ],
+    "upper": [
+      "",
+      "",
+      "UU",
+      "US",
+      "UP"
+    ],
+    "composition": 1,
+    "plan": "mixed"
+  },
+  {
+    "id": 7114,
+    "role": "train",
+    "seed": 830940365,
+    "lower": [
+      "",
+      "",
+      "SUS",
+      "UUS",
+      "SU"
+    ],
+    "upper": [
+      "",
+      "",
+      "PS",
+      "SPP",
+      "PSU"
+    ],
+    "composition": 2,
+    "plan": "mixed"
+  },
+  {
+    "id": 7115,
+    "role": "train",
+    "seed": 1163177975,
+    "lower": [
+      "",
+      "",
+      "SU",
+      "SS",
+      "SSS"
+    ],
+    "upper": [
+      "",
+      "",
+      "PP",
+      "PS",
+      "SS"
+    ],
+    "composition": 3,
+    "plan": "mixed"
+  },
+  {
+    "id": 7116,
+    "role": "train",
+    "seed": 2038787538,
+    "lower": [
+      "",
+      "",
+      "UUS",
+      "U",
+      "SUS"
+    ],
+    "upper": [
+      "",
+      "",
+      "PSU",
+      "PP",
+      "UP"
+    ],
+    "composition": 1,
+    "plan": "mixed"
+  },
+  {
+    "id": 7117,
+    "role": "train",
+    "seed": 996674120,
+    "lower": [
+      "",
+      "",
+      "US",
+      "SSU",
+      "SUU"
+    ],
+    "upper": [
+      "",
+      "",
+      "UPS",
+      "SPS",
+      "SPP"
+    ],
+    "composition": 2,
+    "plan": "mixed"
+  },
+  {
+    "id": 7118,
+    "role": "train",
+    "seed": 1508786043,
+    "lower": [
+      "",
+      "",
+      "UU",
+      "UUS",
+      "U"
+    ],
+    "upper": [
+      "",
+      "",
+      "SU",
+      "PSU",
+      "P"
+    ],
+    "composition": 3,
+    "plan": "mixed"
+  },
+  {
+    "id": 7119,
+    "role": "train",
+    "seed": 1221200037,
+    "lower": [
+      "",
+      "",
+      "S",
+      "USU",
+      "SUS"
+    ],
+    "upper": [
+      "",
+      "",
+      "PP",
+      "S",
+      "PS"
+    ],
+    "composition": 1,
+    "plan": "mixed"
+  },
+  {
+    "id": 7140,
+    "role": "validation",
+    "seed": 252474370,
+    "lower": [
+      "",
+      "",
+      "USS",
+      "SU",
+      "SS"
+    ],
+    "upper": [
+      "",
+      "",
+      "PPS",
+      "SSP",
+      "P"
+    ],
+    "composition": 1,
+    "plan": "mixed"
+  },
+  {
+    "id": 7141,
+    "role": "validation",
+    "seed": 545030569,
+    "lower": [
+      "",
+      "",
+      "USU",
+      "S",
+      "SS"
+    ],
+    "upper": [
+      "",
+      "",
+      "PPS",
+      "SPS",
+      "PS"
+    ],
+    "composition": 2,
+    "plan": "mixed"
+  },
+  {
+    "id": 7142,
+    "role": "validation",
+    "seed": 742196240,
+    "lower": [
+      "",
+      "",
+      "SU",
+      "USS",
+      "SSS"
+    ],
+    "upper": [
+      "",
+      "",
+      "PSS",
+      "PPS",
+      "PS"
+    ],
+    "composition": 3,
+    "plan": "mixed"
+  },
+  {
+    "id": 7143,
+    "role": "validation",
+    "seed": 381994286,
+    "lower": [
+      "",
+      "",
+      "USU",
+      "U",
+      "SSS"
+    ],
+    "upper": [
+      "",
+      "",
+      "PU",
+      "SP",
+      "SS"
+    ],
+    "composition": 1,
+    "plan": "mixed"
+  },
+  {
+    "id": 7144,
+    "role": "validation",
+    "seed": 51114439,
+    "lower": [
+      "",
+      "",
+      "US",
+      "U",
+      "SU"
+    ],
+    "upper": [
+      "",
+      "",
+      "PSS",
+      "SP",
+      "P"
+    ],
+    "composition": 2,
+    "plan": "mixed"
+  },
+  {
+    "id": 7145,
+    "role": "validation",
+    "seed": 1021248731,
+    "lower": [
+      "",
+      "",
+      "SS",
+      "SSU",
+      "UU"
+    ],
+    "upper": [
+      "",
+      "",
+      "PU",
+      "US",
+      "PS"
+    ],
+    "composition": 3,
+    "plan": "mixed"
+  },
+  {
+    "id": 7170,
+    "role": "test-A",
+    "seed": 1104331182,
+    "lower": [
+      "",
+      "",
+      "SS",
+      "SSS",
+      "U"
+    ],
+    "upper": [
+      "",
+      "",
+      "PP",
+      "UP",
+      "SPS"
+    ],
+    "composition": 1,
+    "plan": "mixed"
+  },
+  {
+    "id": 7171,
+    "role": "test-A",
+    "seed": 621605931,
+    "lower": [
+      "",
+      "",
+      "S",
+      "SUU",
+      "SUS"
+    ],
+    "upper": [
+      "",
+      "",
+      "PSU",
+      "PU",
+      "UU"
+    ],
+    "composition": 2,
+    "plan": "mixed"
+  },
+  {
+    "id": 7172,
+    "role": "test-A",
+    "seed": 1999733251,
+    "lower": [
+      "",
+      "",
+      "SS",
+      "UUS",
+      "UU"
+    ],
+    "upper": [
+      "",
+      "",
+      "UP",
+      "UU",
+      "PSS"
+    ],
+    "composition": 3,
+    "plan": "mixed"
+  },
+  {
+    "id": 7173,
+    "role": "test-A",
+    "seed": 292257903,
+    "lower": [
+      "",
+      "",
+      "USS",
+      "USU",
+      "US"
+    ],
+    "upper": [
+      "",
+      "",
+      "PSU",
+      "SPP",
+      "US"
+    ],
+    "composition": 1,
+    "plan": "mixed"
+  },
+  {
+    "id": 7180,
+    "role": "test-B",
+    "seed": 2023425909,
+    "lower": [
+      "",
+      "",
+      "SSU",
+      "UU",
+      "UUS"
+    ],
+    "upper": [
+      "",
+      "",
+      "PU",
+      "PP",
+      "SS"
+    ],
+    "composition": 1,
+    "plan": "held-composition"
+  },
+  {
+    "id": 7181,
+    "role": "test-B",
+    "seed": 1371709921,
+    "lower": [
+      "",
+      "",
+      "SSU",
+      "U",
+      "SUU"
+    ],
+    "upper": [
+      "",
+      "",
+      "PSU",
+      "PU",
+      "SU"
+    ],
+    "composition": 2,
+    "plan": "held-composition"
+  },
+  {
+    "id": 7182,
+    "role": "test-B",
+    "seed": 560794796,
+    "lower": [
+      "",
+      "",
+      "S",
+      "SSS",
+      "SUS"
+    ],
+    "upper": [
+      "",
+      "",
+      "SP",
+      "P",
+      "U"
+    ],
+    "composition": 3,
+    "plan": "held-composition"
+  },
+  {
+    "id": 7183,
+    "role": "test-B",
+    "seed": 822710793,
+    "lower": [
+      "",
+      "",
+      "SU",
+      "S",
+      "UUS"
+    ],
+    "upper": [
+      "",
+      "",
+      "US",
+      "U",
+      "SSP"
+    ],
+    "composition": 1,
+    "plan": "held-composition"
+  },
+  {
+    "id": 7190,
+    "role": "test-C",
+    "seed": 1387036690,
+    "lower": [
+      "",
+      "",
+      "US",
+      "SUU",
+      "SSU"
+    ],
+    "upper": [
+      "",
+      "",
+      "PU",
+      "US",
+      "S"
+    ],
+    "composition": 3,
+    "plan": "strict-induction"
+  },
+  {
+    "id": 7191,
+    "role": "test-C",
+    "seed": 548755483,
+    "lower": [
+      "",
+      "",
+      "U",
+      "SUS",
+      "UU"
+    ],
+    "upper": [
+      "",
+      "",
+      "PPS",
+      "PP",
+      "UU"
+    ],
+    "composition": 4,
+    "plan": "strict-induction"
+  },
+  {
+    "id": 7192,
+    "role": "test-C",
+    "seed": 181414469,
+    "lower": [
+      "",
+      "",
+      "SSS",
+      "USS",
+      "UU"
+    ],
+    "upper": [
+      "",
+      "",
+      "SU",
+      "SPP",
+      "SSP"
+    ],
+    "composition": 3,
+    "plan": "strict-induction"
+  },
+  {
+    "id": 7193,
+    "role": "test-C",
+    "seed": 943805978,
+    "lower": [
+      "",
+      "",
+      "USU",
+      "SSU",
+      "USS"
+    ],
+    "upper": [
+      "",
+      "",
+      "SS",
+      "SP",
+      "UU"
+    ],
+    "composition": 4,
+    "plan": "strict-induction"
+  }
+]

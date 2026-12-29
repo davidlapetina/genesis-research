@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "seeds": [610901, 610932],
+  "maxCandidatesPerMechanism": 6,
+  "maxVerifiedReferencesPerMechanism": 2,
+  "scope": "Induction curriculum feasibility only. Dedicated generated contexts; no task enters discovery or any training or evaluation partition.",
+  "mechanisms": ["recursive", "nested", "cross-carrier", "parameterized", "conditional", "lemma-lift"]
+}

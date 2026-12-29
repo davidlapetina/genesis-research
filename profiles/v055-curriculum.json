@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "track": "B_TRANSFER",
+  "seed": 550271,
+  "groups": {
+    "train": [21, 22, 23, 24, 25, 26, 27, 28],
+    "validation": [41, 42, 43],
+    "test": [61, 62, 63, 64, 65, 66]
+  },
+  "tasksPerGroup": {"train": 24, "validation": 14, "test": 8},
+  "minimumInformative": {"train": 150, "validation": 30},
+  "actionWindow": 8,
+  "continuationNodes": 96,
+  "selectionSeed": 550772,
+  "modelSeed": 550903,
+  "epochs": 18,
+  "lockedTestRuns": 1,
+  "trialSeconds": 90,
+  "heapMiB": 256,
+  "leanRssMiB": 1024,
+  "storageMiB": 128
+}

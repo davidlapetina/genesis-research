@@ -1,0 +1,7 @@
+# v0.12 cumulative discovery
+
+The proof attempt harness keeps two kinds of improvement separate. Model weights learned proof token predictions from internally verified roots. The environment also admitted earlier recursively proved lemmas as exact selectable declarations without changing those weights. Three of the six verified pretrained proofs independently recorded the generated induction lemma as a dependency. This is measured theorem use in a declared environment.
+
+The paired symbolic arms start with the same inexpensive search without theorem retrieval. After an unresolved first pass, one arm uses the remaining work with the same context and the other can retrieve the already verified theorem. Both closed zero of 32 development targets and used the same aggregate primitive work. The trained model with symbolic fallback closed the same six goals as pure generation. These outcomes give no evidence of improved closure from the tested retrieval policy. They leave the usefulness of retrieval on a development panel with a viable symbolic baseline open.
+
+There were no newly verified conjectures among the 64 unplanted rollouts. No new proof or procedure was promoted into a production library. v0.11 procedural abstractions remain archived and were not inserted into this transformer's vocabulary. A learned abstraction-withholding experiment and a closed-loop weight update remain unqualified. [Paired development analysis](runs/v012-scale/analysis.json)

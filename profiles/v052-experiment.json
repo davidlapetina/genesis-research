@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "seeds": [0, 731],
+  "epochs": 4,
+  "heapMiB": 256,
+  "leanMiB": 384,
+  "processSeconds": 90,
+  "storageMiBPerRun": 128,
+  "structuralOfferCap": 10,
+  "arms": {
+    "A": {"baseline": true, "structuralLevel": 0, "retrieval": false, "redundancy": false, "diversity": false},
+    "B": {"baseline": false, "structuralLevel": 0, "retrieval": true, "redundancy": false, "diversity": false},
+    "C": {"baseline": false, "structuralLevel": 0, "retrieval": false, "redundancy": true, "diversity": false},
+    "D": {"baseline": false, "structuralLevel": 5, "retrieval": false, "redundancy": false, "diversity": false},
+    "E": {"baseline": false, "structuralLevel": 5, "retrieval": false, "redundancy": false, "diversity": true},
+    "F": {"baseline": false, "structuralLevel": 5, "retrieval": true, "redundancy": true, "diversity": true}
+  },
+  "selection": "Evaluate F after B–E and label it exploratory if individual benefits are mixed.",
+  "endpoints": ["all planned epoch frontiers", "verified typed theorems", "cross-category redundancy", "bounded enabling", "end-to-end time", "Lean and restoration cost", "peak heap and disk size"]
+}

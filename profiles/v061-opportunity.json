@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "base": {
+    "version": 1,
+    "familyReservations": {"611":"train","612":"validation","613":"train","614":"validation","671":"evaluation","672":"test"},
+    "activeFamilies": [611,612,613,614],
+    "seeds": {"611":6100301,"612":6100326,"613":6100347,"614":6100362,"671":6100719,"672":6100728},
+    "stages": 3,
+    "javaHeapMiB": 256,
+    "leanRssMiB": 1024,
+    "commandSeconds": 90,
+    "storageMiB": 128,
+    "budgets": {"types":1,"objects":5,"conjectures":5,"proofWork":384,"generalizations":1,"reuse":2,"sharedOffers":10,"executionPerState":3,"continuation":1},
+    "arms": {"I":"existing coverage collector; BINARY, CONDITIONAL, CROSS_PAIR and PAYLOAD are four registered grammar strata"},
+    "endpoints": ["all frontier phases", "all admissible ordinary property offers"],
+    "baselineComparability": "fixed independent symbolic trajectories, diagnostic only",
+    "sampling": "record all offers; existing seeded coverage controls corpus updates only"
+  },
+  "recipes": {"611":"BINARY","612":"CONDITIONAL","613":"CROSS_PAIR","614":"PAYLOAD","671":"NESTED","672":"BRANCH"},
+  "seededCoverage": {"enumerateThrough":3,"largeSample":2,"salt":61029,"continuationSteps":1},
+  "guestLimits": {"wallMillis":45000,"decisionCap":80,"proofCap":1536,"leanCap":40},
+  "comparisons": {"wall":[],"decisions":[],"proof":[],"lean":[]},
+  "unlockedPilot": [611,612,613,614],
+  "partitionRules": {"scope":"development diagnostics only; seed reservations are not qualified holdouts"},
+  "endpoints": ["verified bounded continuations", "distinct mathematical action opportunities", "empty frontiers"]
+}

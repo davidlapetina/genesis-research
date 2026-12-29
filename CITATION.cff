@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use Genesis, cite the software and the exact protocol, research revision, and evidence manifest for the result."
+title: "Genesis: Experiments in Certified Mathematical Discovery"
+type: software
+authors:
+  - name: "Genesis project"
+license: MIT
+abstract: "A Java and Lean research platform for certified mathematical discovery. The archive documents symbolic and learned reasoning, representation acquisition, and negative results on autonomous cumulative improvement."
+keywords:
+  - automated theory formation
+  - mathematical reasoning
+  - formal verification
+  - reproducible research
+  - negative results

@@ -1,0 +1,12 @@
+prototype/runs/
+runs/
+.lean/
+.lake/
+*.olean
+*.ilean
+.DS_Store
+node_modules/
+__pycache__/
+/target/
+/genesis-learning/target/
+/genesis-observatory/target/

@@ -1,0 +1,11 @@
+# v0.5.5 task generation
+
+The registered curriculum uses four composition lanes and fresh generated contexts. Equality-path tasks use local premise edges. Other tasks place selected edges under one or more constructor contexts, mix premise orientation, and compose verified transformations with later rewrites. The longer held-out composition lane can start with two nested applications of an earlier checked recursive-operation lemma. The underlying context theorem itself is constructed by induction. The runtime proof-action menu does not ask the learner to synthesize induction motives or introduce arbitrary new subgoals.
+
+Task construction starts from a chain of typed terms and then emits the premises that justify successive changes. Each premise can start at a different depth inside a constructor context. The generator inserts competing branches, varies their incidence and repeats some variable identities through different terms. It shuffles binder and premise order. Typed proof certificates result from symmetry, equality transitivity, congruence and instantiated generated lemmas. No known external theorem statement is used as a target.
+
+Development uses shorter reference paths, while some final paths take seven or eight actions. We record reference path length, proof-tree depth, premise count, maximum offered frontier on the reference path, theorem reuse and mechanism tags. Bounded outcome branching also counts alternative checked proof paths and unsuccessful work. These are properties of the constructed tasks and their reference derivations. They do not certify minimum proof length, necessity of a particular mechanism, or inaccessibility under a stronger prover.
+
+The generator refuses definitionally trivial goals. Every task has at least four explicit premises by design, and the admitted benchmark minimum is nine. The seal rejects repeated outcome-blind fingerprints before mathematical outcomes are collected. A direct theorem-copy hazard is reduced by the explicit premise count, the composed targets, and the pre-test target audit. No final task was selected on baseline or model performance.
+
+[Registration](profiles/v055-curriculum.json) · [Held-out task and checked reference index](runs/v055-campaign/final-continuation/final.json) · [Development difficulty measurements](runs/v055-campaign/development)

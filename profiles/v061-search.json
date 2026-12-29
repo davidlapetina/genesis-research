@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "order": "Best first by actions already used plus number and combined term size of open goals, then stable insertion order.",
+  "forcings": "Probe the first two expanded states per goal that present distinct mathematical strategy classes. Execute the first action from at most three classes under the same continuation cap.",
+  "cost": "Charge the expansions, legal-action enumeration and transition executions to the Java work meter. Record verifier work separately.",
+  "classification": "A is deterministic reduction or reflexivity, B is one forced substantive action, C is multiple equivalent orders/instances of a strategy, D is distinct strategies, and E requires a verified-vs-bounded-unresolved counterfactual pair from D. Cost-only differences are reported with the receipts.",
+  "maxProbePointsPerGoal": 2,
+  "maxStrategiesPerProbe": 3
+}

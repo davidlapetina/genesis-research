@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "base": {
+    "version": 1,
+    "familyReservations": {
+      "101": "train",
+      "102": "train",
+      "103": "train",
+      "104": "train",
+      "105": "train",
+      "106": "train",
+      "107": "train",
+      "108": "train",
+      "109": "validation",
+      "110": "validation",
+      "111": "validation",
+      "112": "evaluation",
+      "113": "evaluation",
+      "114": "test",
+      "115": "test",
+      "116": "test"
+    },
+    "activeFamilies": [
+      101,
+      102,
+      104,
+      105
+    ],
+    "seeds": {
+      "101": 15322,
+      "102": 15473,
+      "103": 15624,
+      "104": 15775,
+      "105": 15926,
+      "106": 16077,
+      "107": 16228,
+      "108": 16379,
+      "109": 16530,
+      "110": 16681,
+      "111": 16832,
+      "112": 16983,
+      "113": 17134,
+      "114": 17285,
+      "115": 17436,
+      "116": 17587
+    },
+    "stages": 2,
+    "javaHeapMiB": 256,
+    "leanRssMiB": 1024,
+    "commandSeconds": 45,
+    "storageMiB": 128,
+    "budgets": {
+      "types": 1,
+      "objects": 4,
+      "conjectures": 4,
+      "proofWork": 192,
+      "generalizations": 1,
+      "reuse": 2,
+      "sharedOffers": 8,
+      "executionPerState": 3,
+      "continuation": 1
+    },
+    "arms": {
+      "A": "frozen v0.5.1, historical engine compatibility benchmark",
+      "D": "frozen v0.5.2, historical typed engine compatibility benchmark",
+      "S": "new grammar with shared offer cap",
+      "G": "S with independent phase budgets",
+      "H": "G with early certified redundancy checks",
+      "I": "G with parameterized abstraction and reuse",
+      "J": "G with alternative generated signatures",
+      "K": "combination, run after factor arms and report as exploratory unless supported"
+    },
+    "endpoints": [
+      "all planned individual state opportunities including empty",
+      "nonredundant checked properties per wall second",
+      "checked cross-carrier properties and parameterized instances",
+      "proof work saved or expended",
+      "matched proof with and without matched generalization",
+      "counterfactual outcomes",
+      "conservative family overlap"
+    ],
+    "baselineComparability": "A and D retain exact executable and legacy frontiers, report separately. S versus G/H/I/J shares the same new grammar and phase registration. Alternate J grammar is the only signature intervention.",
+    "sampling": "At each state execute the stable first at most two admissible offers; inclusion is 1 or 0, with all other actions unknown. Commit the first selected action only. Construction continuation is confined to the sampled branch."
+  },
+  "recipes": {
+    "101": "FINITE",
+    "102": "CHAIN",
+    "103": "BRANCH",
+    "104": "PAYLOAD",
+    "105": "NESTED",
+    "106": "CHAIN",
+    "107": "BRANCH",
+    "108": "FINITE",
+    "109": "FINITE",
+    "110": "CHAIN",
+    "111": "NESTED",
+    "112": "BINARY",
+    "113": "CONDITIONAL",
+    "114": "CROSS_PAIR",
+    "115": "BINARY",
+    "116": "CONDITIONAL"
+  },
+  "seededCoverage": {
+    "enumerateThrough": 3,
+    "largeSample": 2,
+    "salt": 20544,
+    "continuationSteps": 2
+  },
+  "guestLimits": {
+    "wallMillis": 12000,
+    "decisionCap": 18,
+    "proofCap": 260,
+    "leanCap": 13
+  },
+  "comparisons": {
+    "wall": [
+      102
+    ],
+    "decisions": [
+      102
+    ],
+    "proof": [
+      102
+    ],
+    "lean": [
+      102
+    ]
+  },
+  "unlockedPilot": [
+    101,
+    102,
+    104,
+    105
+  ],
+  "partitionRules": {
+    "A": "conservative structural/schema components; historical promotion gate remains authoritative",
+    "B": "new targets and roots; allow shared generic schema only as a reported transfer track; affirmative target and ancestry assessment required",
+    "C": "apply B plus hold out generating mechanisms used by evaluation and final test",
+    "locked": "no evaluation or final-test outcome execution in this pilot"
+  },
+  "endpoints": [
+    "metadata prospects by track and role",
+    "executed and unexplored alternatives",
+    "verified nondefinitional properties and consumed proof, decision and native work",
+    "paired schema withholding without schema-specific retrieval"
+  ]
+}

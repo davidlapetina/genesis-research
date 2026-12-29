@@ -1,0 +1,14 @@
+[
+  {
+    "file": "Genesis1Fold.lean",
+    "sha256": "19d72f680cde1b5a4b76b4df3caa276d3a7153bd9e8deddce9e7f6b31e449735",
+    "root": "Genesis.procedureResult",
+    "archive": "runs/v028-opportunity/measurements/confirmation/fold-280011-1-forced-3200-4096/procedure/Candidate.lean"
+  },
+  {
+    "file": "Genesis2Boolean.lean",
+    "sha256": "878614f307fafd9cde90d7a38c167505e11a7346b336be41d86b288d284cc488",
+    "root": "Genesis.compositionalEquality",
+    "archive": "runs/genesis2-compositional-first/run/210306-0/native/Candidate.lean"
+  }
+]

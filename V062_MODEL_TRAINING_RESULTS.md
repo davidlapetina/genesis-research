@@ -1,0 +1,7 @@
+# v0.6.2 model training results
+
+**Zero updates on mathematical experience.** Both opportunity gates failed after the registered target and exposure screen. No controller fit, validation selection, prospective model evaluation or production promotion ran.
+
+The typed DJL model has 10,596 parameters and the same-feature linear comparison has 1,028. The registered random seed is 6209301. Their archived initial files contain parameters and zero Adam moment buffers at update zero. A second initialization produced byte-identical weights and receipts. The test suite also exercised masked choices, conjecture permutation and atomic save/load followed by byte-identical synthetic optimizer updates.
+
+The checkpoint format is separate from the v0.5.5 proof-action checkpoint. v0.5.5 used an action-conditioned curriculum graph and different input semantics. A latent layer width in common supplies no justification for a weight transfer. No earlier checkpoint contributed weights, optimizer state or training experience here. Learning curves and comparisons of linear versus neural ranking remain unmeasured on the mathematical data. [Model dimensions](runs/v062-controller/controller-schema.json) · [Untrained initialization](runs/v062-controller/untrained/initialization.json) · [Initialization replication](runs/v062-controller/untrained-restart.txt) · [Learner tests](runs/v062-controller/learning-initialization-package.log)

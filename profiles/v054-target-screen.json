@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "registeredPlan": "profiles/v054-readiness.json",
+  "roleScope": ["evaluation", "test"],
+  "method": "two-stage provisional constructor and operation prefixes; first signature and first operation proposals; ordered canonical root closure; only hashes are published",
+  "scope": "exact structural equality and equality orientation; no kernel submission, no proof search, no mathematical equivalence approval",
+  "holds": "Do not alter any partition or open outcomes based on this negative screen"
+}

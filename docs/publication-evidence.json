@@ -1,0 +1,221 @@
+{
+  "scope": "Pre-publication historical source snapshot and selected top-level local evidence manifests",
+  "history": {
+    "commits": 37,
+    "blobs": 1157,
+    "largest_blob_bytes": 208996,
+    "credential_pattern_hits": 0,
+    "unique_commit_contact_addresses": 1,
+    "local_path_findings": [
+      "V016_ARCHIVE_INTEGRITY.md"
+    ],
+    "binary_blob_paths": 0
+  },
+  "archive": {
+    "manifest_count": 26,
+    "counts": {
+      "verified": 91342,
+      "sealed_skipped": 161
+    },
+    "bytes_hashed": 29264836102,
+    "manifests": [
+      {
+        "path": "runs/genesis2-compositional-first/evidence.sha256",
+        "counts": {
+          "verified": 37
+        },
+        "bytes_hashed": 707087
+      },
+      {
+        "path": "runs/genesis2-experiments-checked/evidence.sha256",
+        "counts": {
+          "verified": 44
+        },
+        "bytes_hashed": 161924
+      },
+      {
+        "path": "runs/genesis2-experiments-first/evidence.sha256",
+        "counts": {
+          "verified": 303
+        },
+        "bytes_hashed": 18031185
+      },
+      {
+        "path": "runs/genesis2-experiments-fixture/evidence.sha256",
+        "counts": {
+          "verified": 44
+        },
+        "bytes_hashed": 160749
+      },
+      {
+        "path": "runs/genesis2-final-forensics-corrected/evidence.sha256",
+        "counts": {
+          "verified": 48
+        },
+        "bytes_hashed": 2583705
+      },
+      {
+        "path": "runs/genesis2-final-forensics-first/evidence.sha256",
+        "counts": {
+          "verified": 48
+        },
+        "bytes_hashed": 1501027
+      },
+      {
+        "path": "runs/genesis2-first/evidence.sha256",
+        "counts": {
+          "verified": 519
+        },
+        "bytes_hashed": 10030792
+      },
+      {
+        "path": "runs/genesis2-fixture/evidence.sha256",
+        "counts": {
+          "verified": 115
+        },
+        "bytes_hashed": 520177
+      },
+      {
+        "path": "runs/genesis2-fixture-checked/evidence.sha256",
+        "counts": {
+          "verified": 170
+        },
+        "bytes_hashed": 1147719
+      },
+      {
+        "path": "runs/v014-cumulative/evidence.sha256",
+        "counts": {
+          "verified": 19646,
+          "sealed_skipped": 146
+        },
+        "bytes_hashed": 11078020820
+      },
+      {
+        "path": "runs/v015-multiverse/evidence.sha256",
+        "counts": {
+          "verified": 5330,
+          "sealed_skipped": 3
+        },
+        "bytes_hashed": 684887151
+      },
+      {
+        "path": "runs/v016-amplification/evidence.sha256",
+        "counts": {
+          "verified": 30616,
+          "sealed_skipped": 2
+        },
+        "bytes_hashed": 5552641953
+      },
+      {
+        "path": "runs/v017-construction/evidence.sha256",
+        "counts": {
+          "verified": 8225,
+          "sealed_skipped": 2
+        },
+        "bytes_hashed": 5146939887
+      },
+      {
+        "path": "runs/v018-theory/evidence.sha256",
+        "counts": {
+          "verified": 4099
+        },
+        "bytes_hashed": 16160241
+      },
+      {
+        "path": "runs/v019-repair/evidence.sha256",
+        "counts": {
+          "verified": 501,
+          "sealed_skipped": 1
+        },
+        "bytes_hashed": 51655510
+      },
+      {
+        "path": "runs/v019-repair-corrected/evidence.sha256",
+        "counts": {
+          "verified": 690,
+          "sealed_skipped": 1
+        },
+        "bytes_hashed": 51581049
+      },
+      {
+        "path": "runs/v020-factory/evidence.sha256",
+        "counts": {
+          "verified": 1333,
+          "sealed_skipped": 2
+        },
+        "bytes_hashed": 92251635
+      },
+      {
+        "path": "runs/v021-agent/evidence.sha256",
+        "counts": {
+          "verified": 2561,
+          "sealed_skipped": 1
+        },
+        "bytes_hashed": 55926095
+      },
+      {
+        "path": "runs/v022-experience/evidence.sha256",
+        "counts": {
+          "verified": 7376,
+          "sealed_skipped": 1
+        },
+        "bytes_hashed": 6121235452
+      },
+      {
+        "path": "runs/v023-strategies/evidence.sha256",
+        "counts": {
+          "verified": 4600,
+          "sealed_skipped": 1
+        },
+        "bytes_hashed": 134391378
+      },
+      {
+        "path": "runs/v024-landmarks/evidence.sha256",
+        "counts": {
+          "verified": 1590,
+          "sealed_skipped": 1
+        },
+        "bytes_hashed": 187803363
+      },
+      {
+        "path": "runs/v025-forensics/evidence.sha256",
+        "counts": {
+          "verified": 679
+        },
+        "bytes_hashed": 5086817
+      },
+      {
+        "path": "runs/v027-calibration/evidence.sha256",
+        "counts": {
+          "verified": 41
+        },
+        "bytes_hashed": 229868
+      },
+      {
+        "path": "runs/v027-calibration-checked/evidence.sha256",
+        "counts": {
+          "verified": 254
+        },
+        "bytes_hashed": 710515
+      },
+      {
+        "path": "runs/v028-opportunity/evidence.sha256",
+        "counts": {
+          "verified": 591
+        },
+        "bytes_hashed": 1902207
+      },
+      {
+        "path": "runs/v081-witness/evidence.sha256",
+        "counts": {
+          "verified": 1882
+        },
+        "bytes_hashed": 48567796
+      }
+    ]
+  },
+  "historical_markdown_link_inventory": {
+    "archive_present_local": 252,
+    "archive_untracked": 324
+  }
+}

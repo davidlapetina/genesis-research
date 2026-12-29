@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "sources": [
+    "runs/v053-comparison/I-12/evidence/study.json",
+    "runs/v053-comparison/I-29/evidence/study.json",
+    "runs/v054-pilot/I-coverage-102/evidence/study.json",
+    "runs/v054-pilot/I-coverage-105/evidence/study.json"
+  ],
+  "capPerSource": 4,
+  "selection": "first offered typed property per property phase, include empty and unresolved states in enrollment totals",
+  "typedProofWork": 192,
+  "guidedSteps": 5,
+  "nativeSubmissionsPerGoalPerCondition": 1,
+  "policy": "symbolic proof search versus a typed-model action prefix and the same residual symbolic search. No reference proof input or live promotion.",
+  "scope": "historical autonomous states never used in model fitting, exploratory bounded bridge"
+}

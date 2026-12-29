@@ -1,0 +1,16 @@
+{
+  "seed": 0,
+  "rounds": 1,
+  "definitionsPerRound": 1,
+  "termSize": 5,
+  "terms": 4500,
+  "candidatesPerRound": 60,
+  "proofsPerRound": 6,
+  "rewriteSteps": 28,
+  "rewriteSize": 70,
+  "recursionLimit": 35,
+  "valueLimit": 120,
+  "verificationMillis": 5000,
+  "runMillis": 120000,
+  "leanHeartbeats": 200000
+}

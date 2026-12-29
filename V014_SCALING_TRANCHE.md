@@ -1,0 +1,3 @@
+# v0.14 continuation tranches
+
+Estimate storage and aggregate wall time from the first whole worker wave beyond 100,000 fresh roots. Keep a 5 GiB free-space reserve. If diversity, throughput, storage and the 150-minute aggregate collection cap qualify one million roots, run the million-root schedule. If diversity and throughput qualify but the full projection exceeds available resources, register a local cap of 250,000 fresh roots under the same retention and time policy. Stop if that smaller projection also exceeds the budget. The immutable first-tranche inventory anchors either decision. Post-tranche success on unplanted conjectures plays no role.

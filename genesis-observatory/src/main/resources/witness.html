@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Genesis · Witness diagnostics</title>
+<style>
+:root{color-scheme:light;--surface:#fff;--line:#cbd7d1;--ink:#172a27;--accent:#185d4c;--sub:#43554e}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f4f7f3;font:1rem/1.5 system-ui,sans-serif}
+main{width:min(72rem,100%);margin:auto;padding:2rem clamp(1rem,4vw,3rem)}header{border-bottom:1px solid var(--line);margin-bottom:1.75rem}h1{font-size:clamp(2rem,4vw,3.35rem);line-height:1.14;margin:.25rem 0}h2{font-size:1.4rem}.muted{color:var(--sub)}
+.controls,.facts{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}label{display:grid;font-size:.85rem}select{font:inherit;padding:.45rem;background:white;border:1px solid #718a81;border-radius:.3rem;color:var(--ink)}
+article,.source{background:var(--surface);border:1px solid var(--line);border-radius:.5rem;padding:1rem;margin:.75rem 0}.facts span{background:#e5eee7;padding:.25rem .55rem;border-radius:.25rem}
+.formula,code{font-family:ui-monospace,monospace;overflow-wrap:anywhere}summary{cursor:pointer}a{color:var(--accent);text-underline-offset:.18em}
+.tree{border-left:2px solid #a1b9ad;padding-left:1rem;margin:.5rem}.details{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:.75rem}
+</style>
+<main><header><p class="muted">GENESIS OBSERVATORY / v0.8.1</p><h1>Witness diagnostics</h1><p>Inspect the original candidate order, the supplied diagnostic expressions, and the proof obligations that remained open.</p></header>
+<div id="totals" class="facts"></div>
+<section><h2>Archived development targets</h2><div class="controls"><label>World<select id="world"></select></label><label>Candidate type<select id="reason"></select></label></div><p id="count" role="status"></p><div id="rows"></div></section>
+<section><h2>Acquired knowledge and later reuse</h2><p id="reuse"></p></section>
+</main>
+<script id="data" type="application/json">/*WITNESS_DATA*/</script>
+<script>
+const data=JSON.parse(document.querySelector('#data').textContent)
+const by=id=>document.getElementById(id)
+function el(tag,text,parent){const n=document.createElement(tag);if(text!=null)n.textContent=text;if(parent)parent.append(n);return n}
+function atom(term){return term.node==='variable'?'v'+term.index:term.node==='application'?'operation c'+term.function:'constructor '+term.sort+'.'+term.ordinal}
+function tree(term,parent){
+  if(!term.args?.length){el('span',atom(term),parent);return}
+  const node=el('details',null,parent);node.className='tree'
+  el('summary',atom(term),node)
+  const children=el('ul',null,node)
+  for(const arg of term.args)tree(arg,el('li',null,children))
+}
+function trial(label,attempt,parent){
+  if(!attempt)return
+  const p=el('p',label+' · '+attempt.status.replaceAll('_',' ').toLowerCase()+' · '+(attempt.work??attempt.typed?.work??0)+' work ',parent)
+  if(attempt.certificateHref){const link=el('a','Lean certificate',p);link.href=attempt.certificateHref}
+}
+const summary=data.summary
+for(const x of [summary.targets+' targets',summary.originalAttempts+' original attempts',summary.oracleCandidates+' forced candidates',
+  summary.verifiedTargets+' verified targets'])el('span',x,by('totals'))
+by('reuse').textContent=summary.verifiedTargets?'The historical diagnostic is separate from knowledge reuse.' :
+  'The diagnostic produced no newly verified existential theorem. No later reuse campaign ran.'
+for(const [id,values] of [['world',data.rows.map(x=>String(x.family))],['reason',data.rows.flatMap(x=>x.sources.map(s=>s.missed))]]){
+  el('option','All',by(id)).value=''
+  for(const value of [...new Set(values)].sort())el('option',value.replaceAll('_',' ').toLowerCase(),by(id)).value=value
+  by(id).addEventListener('change',render)
+}
+function render(){
+  const target=by('rows');target.replaceChildren()
+  const rows=data.rows.filter(r=>(!by('world').value||by('world').value===String(r.family))&&
+    (!by('reason').value||r.sources.some(s=>s.missed===by('reason').value)))
+  by('count').textContent=rows.length+' targets'
+  for(const row of rows){
+    const card=el('article',null,target)
+    el('h3',row.family+' · Epoch '+(row.epoch+1),card)
+    el('p',row.label,card).className='formula'
+    el('p','Witness sort c'+row.requiredSort+' · '+row.attempted.length+' / '+row.menu.length+' candidates tried · '+row.originalWork+' work',card)
+    const menu=el('details',null,card)
+    el('summary','Frozen candidate order',menu)
+    const list=el('ol',null,menu)
+    for(const [index,term] of row.menu.entries()){
+      const li=el('li',index<row.attempted.length?'Attempted · bounded unresolved':'Unattempted',list)
+      tree(term,li)
+    }
+    const grid=el('div',null,card);grid.className='details'
+    for(const [index,source] of row.sources.entries()){
+      const box=el('div',null,grid);box.className='source'
+      el('h4','Diagnostic expression '+(index+1),box)
+      el('p',source.label,box).className='formula'
+      el('p','Depth '+source.depth+' · '+source.size+' AST nodes',box)
+      tree(source.term,box)
+      trial('Matched cap',source.matched,box);trial('Higher cap',source.extended,box)
+      if(source.residual){
+        el('p',source.residual.label,box).className='formula'
+        trial('Residual equality search',source.residual,box)
+        if(source.residual.fallback)el('p','Portfolio · '+source.residual.fallback.work+' work'+
+          (source.residual.fallback.cutoff?' · search cutoff':''),box)
+      }
+    }
+  }
+}
+render()
+</script>
+</html>

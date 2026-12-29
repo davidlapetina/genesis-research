@@ -1,0 +1,9 @@
+# v0.18 limitations and next experiment
+
+The current symbolic prover uses bounded first-order rewriting and explicit single structural induction. It can generalize other variables and consume both subtree hypotheses. Nested induction across different recursive carriers and inference of arbitrary law systems over arbitrary carriers remain open. The relation model has two elements, and the logic path handles one constructive existential with a bounded grammar sampler. Negated existential conjectures have no dedicated proof-generating skeptic.
+
+The observed gains arise on arithmetic goals under the same underlying operation definitions. Matching raw observations across typed terms produced repeated and easy goals. In the calibration panel, arithmetic and lists were at floor and finite algebra and relations were near ceiling. The report therefore preserves evidence that the stored lemmas were needed under this search configuration and leaves broad scientific qualification closed.
+
+The frozen model's existing vocabulary and certificate format lacked compatible actions for the new territories. The present trajectory inventory does not include sufficient independent data for history-conditioned training, larger model experiments or reinforcement learning. A certificate dependency can show use, and the paired outcomes and isolated ablations are required to establish downstream necessity in the measured solver.
+
+The justified next milestone is a prospectively screened benchmark with independently generated operation lineages and an explicit nested-induction baseline. Reserve a distinct acquisition cohort and require repair examples from at least two non-equivalent mechanisms before running a small learned selection comparison. No additional proof-root scaling or reinforcement-learning campaign is supported by this pilot.

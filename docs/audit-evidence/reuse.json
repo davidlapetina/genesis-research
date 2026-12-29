@@ -1,0 +1,3005 @@
+{
+  "family-18-0-export": {
+    "decisions": 202,
+    "statuses": {
+      "VERIFIED": 49,
+      "UNPROVED": 44,
+      "EMPIRICALLY_FILTERED": 11,
+      "REDUNDANCY_FILTERED": 82,
+      "EVALUATION_BOUND": 16
+    },
+    "admissions": {
+      "GENERATED_DEFINITION": 20,
+      "THEOREM": 17,
+      "ABSTRACTION_USE": 4,
+      "DERIVED_PROPOSITION": 7,
+      "GENERALIZATION": 1
+    },
+    "crossEpoch": 90,
+    "distinctEdges": 90,
+    "creditsByKind": {
+      "direct_body": 54,
+      "direct_type_only": 11,
+      "transitive_only": 25,
+      "theorem_direct_body": 11
+    },
+    "predecessorFrequency": [
+      [
+        "Genesis.f1",
+        42
+      ],
+      [
+        "Genesis.f5",
+        14
+      ],
+      [
+        "Genesis.f16",
+        6
+      ],
+      [
+        "Genesis.f3",
+        4
+      ],
+      [
+        "Genesis.t1",
+        3
+      ],
+      [
+        "Genesis.t2",
+        3
+      ],
+      [
+        "Genesis.c1001",
+        2
+      ],
+      [
+        "Genesis.t4",
+        2
+      ],
+      [
+        "Genesis.c2004",
+        2
+      ],
+      [
+        "Genesis.t6",
+        2
+      ],
+      [
+        "Genesis.c1002",
+        1
+      ],
+      [
+        "Genesis.c1003",
+        1
+      ],
+      [
+        "Genesis.c1004",
+        1
+      ],
+      [
+        "Genesis.c2006",
+        1
+      ],
+      [
+        "Genesis.c2007",
+        1
+      ],
+      [
+        "Genesis.t8",
+        1
+      ],
+      [
+        "Genesis.c3006",
+        1
+      ],
+      [
+        "Genesis.c4004",
+        1
+      ],
+      [
+        "Genesis.c4005",
+        1
+      ],
+      [
+        "Genesis.c4006",
+        1
+      ]
+    ],
+    "directTheoremPredecessorFrequency": [
+      [
+        "Genesis.t1",
+        3
+      ],
+      [
+        "Genesis.t2",
+        3
+      ],
+      [
+        "Genesis.t4",
+        2
+      ],
+      [
+        "Genesis.t6",
+        2
+      ],
+      [
+        "Genesis.t8",
+        1
+      ]
+    ],
+    "equality": [
+      {
+        "event": 3,
+        "epoch": 1,
+        "method": "induction",
+        "proofSteps": 20,
+        "proofNodes": 24,
+        "exprNodes": 6,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.z",
+          "Genesis.f1"
+        ],
+        "name": "Genesis.t1",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 13,
+        "epoch": 2,
+        "method": "induction",
+        "proofSteps": 20,
+        "proofNodes": 24,
+        "exprNodes": 7,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1",
+          "Genesis.f3",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1",
+          "Genesis.f3"
+        ],
+        "name": "Genesis.t2",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 16,
+        "epoch": 2,
+        "method": "induction",
+        "proofSteps": 20,
+        "proofNodes": 27,
+        "exprNodes": 7,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1",
+          "Genesis.f3",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1",
+          "Genesis.f3"
+        ],
+        "name": "Genesis.t3",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 17,
+        "epoch": 2,
+        "method": "induction",
+        "proofSteps": 21,
+        "proofNodes": 29,
+        "exprNodes": 8,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.f1"
+        ],
+        "name": "Genesis.t4",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 21,
+        "epoch": 2,
+        "method": "induction",
+        "proofSteps": 16,
+        "proofNodes": 24,
+        "exprNodes": 8,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1",
+          "Genesis.f3",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.f3"
+        ],
+        "name": "Genesis.t5",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 40,
+        "epoch": 3,
+        "method": "induction",
+        "proofSteps": 16,
+        "proofNodes": 24,
+        "exprNodes": 8,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1",
+          "Genesis.f5",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.f5"
+        ],
+        "name": "Genesis.t6",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 43,
+        "epoch": 3,
+        "method": "induction",
+        "proofSteps": 15,
+        "proofNodes": 22,
+        "exprNodes": 8,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.f1"
+        ],
+        "name": "Genesis.t7",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 53,
+        "epoch": 3,
+        "method": "induction",
+        "proofSteps": 20,
+        "proofNodes": 29,
+        "exprNodes": 8,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1"
+        ],
+        "name": "Genesis.t8",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 54,
+        "epoch": 3,
+        "method": "induction",
+        "proofSteps": 17,
+        "proofNodes": 26,
+        "exprNodes": 8,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1"
+        ],
+        "name": "Genesis.t9",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 84,
+        "epoch": 4,
+        "method": "induction",
+        "proofSteps": 17,
+        "proofNodes": 27,
+        "exprNodes": 8,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f16",
+          "Genesis.f5",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.f16"
+        ],
+        "name": "Genesis.t10",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 107,
+        "epoch": 4,
+        "method": "induction",
+        "proofSteps": 26,
+        "proofNodes": 36,
+        "exprNodes": 8,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1"
+        ],
+        "name": "Genesis.t11",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 109,
+        "epoch": 4,
+        "method": "induction",
+        "proofSteps": 20,
+        "proofNodes": 26,
+        "exprNodes": 8,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1"
+        ],
+        "name": "Genesis.t12",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 117,
+        "epoch": 4,
+        "method": "induction",
+        "proofSteps": 20,
+        "proofNodes": 30,
+        "exprNodes": 8,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1",
+          "Genesis.f16",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1",
+          "Genesis.f16"
+        ],
+        "name": "Genesis.t13",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 147,
+        "epoch": 5,
+        "method": "induction",
+        "proofSteps": 15,
+        "proofNodes": 24,
+        "exprNodes": 6,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f16",
+          "Genesis.f32",
+          "Genesis.f5",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.z",
+          "Genesis.f16",
+          "Genesis.f32"
+        ],
+        "name": "Genesis.t14",
+        "definitional": true,
+        "axioms": []
+      },
+      {
+        "event": 176,
+        "epoch": 5,
+        "method": "induction",
+        "proofSteps": 15,
+        "proofNodes": 33,
+        "exprNodes": 8,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f16",
+          "Genesis.f32",
+          "Genesis.f5",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f16",
+          "Genesis.f32"
+        ],
+        "name": "Genesis.t15",
+        "definitional": true,
+        "axioms": []
+      },
+      {
+        "event": 178,
+        "epoch": 5,
+        "method": "induction",
+        "proofSteps": 16,
+        "proofNodes": 27,
+        "exprNodes": 8,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f16",
+          "Genesis.f32",
+          "Genesis.f5",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f16",
+          "Genesis.f32"
+        ],
+        "name": "Genesis.t16",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 196,
+        "epoch": 5,
+        "method": "induction",
+        "proofSteps": 20,
+        "proofNodes": 27,
+        "exprNodes": 8,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1",
+          "Genesis.f5",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1",
+          "Genesis.f5"
+        ],
+        "name": "Genesis.t17",
+        "definitional": false,
+        "axioms": []
+      }
+    ],
+    "edges": [
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.f3",
+        "childEvent": 11,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t2",
+        "childEvent": 13,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t3",
+        "childEvent": 16,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t4",
+        "childEvent": 17,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t5",
+        "childEvent": 21,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c2001",
+        "childEvent": 22,
+        "mode": "direct_type_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c2002",
+        "childEvent": 23,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c2003",
+        "childEvent": 24,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c2004",
+        "childEvent": 25,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c2006",
+        "childEvent": 26,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c2007",
+        "childEvent": 27,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.f5",
+        "childEvent": 32,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t6",
+        "childEvent": 40,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t7",
+        "childEvent": 43,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t8",
+        "childEvent": 53,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t9",
+        "childEvent": 54,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c3001",
+        "childEvent": 55,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c3002",
+        "childEvent": 56,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c3003",
+        "childEvent": 57,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c3004",
+        "childEvent": 58,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c3006",
+        "childEvent": 59,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c3503",
+        "childEvent": 62,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.f16",
+        "childEvent": 75,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t10",
+        "childEvent": 84,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t11",
+        "childEvent": 107,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t12",
+        "childEvent": 109,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t13",
+        "childEvent": 117,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c4002",
+        "childEvent": 118,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c4004",
+        "childEvent": 119,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c4005",
+        "childEvent": 120,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c4006",
+        "childEvent": 121,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.f32",
+        "childEvent": 142,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t14",
+        "childEvent": 147,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t15",
+        "childEvent": 176,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t16",
+        "childEvent": 178,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t17",
+        "childEvent": 196,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c5002",
+        "childEvent": 197,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c5003",
+        "childEvent": 198,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c5004",
+        "childEvent": 199,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c5006",
+        "childEvent": 200,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c5007",
+        "childEvent": 201,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c5008",
+        "childEvent": 202,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.t1",
+        "originEvent": 3,
+        "child": "Genesis.c2001",
+        "childEvent": 22,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t1",
+        "originEvent": 3,
+        "child": "Genesis.c2002",
+        "childEvent": 23,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t1",
+        "originEvent": 3,
+        "child": "Genesis.c2003",
+        "childEvent": 24,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.c1001",
+        "originEvent": 5,
+        "child": "Genesis.c2001",
+        "childEvent": 22,
+        "mode": "direct_type_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.c1001",
+        "originEvent": 5,
+        "child": "Genesis.c2002",
+        "childEvent": 23,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.c1002",
+        "originEvent": 6,
+        "child": "Genesis.c2003",
+        "childEvent": 24,
+        "mode": "direct_type_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.c1003",
+        "originEvent": 7,
+        "child": "Genesis.c2008",
+        "childEvent": 28,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.c1004",
+        "originEvent": 8,
+        "child": "Genesis.c2008",
+        "childEvent": 28,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 11,
+        "child": "Genesis.c3001",
+        "childEvent": 55,
+        "mode": "direct_type_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 11,
+        "child": "Genesis.c3002",
+        "childEvent": 56,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 11,
+        "child": "Genesis.c3006",
+        "childEvent": 59,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 11,
+        "child": "Genesis.c4002",
+        "childEvent": 118,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.t2",
+        "originEvent": 13,
+        "child": "Genesis.c3001",
+        "childEvent": 55,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t2",
+        "originEvent": 13,
+        "child": "Genesis.c3002",
+        "childEvent": 56,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t2",
+        "originEvent": 13,
+        "child": "Genesis.c4002",
+        "childEvent": 118,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t4",
+        "originEvent": 17,
+        "child": "Genesis.c3003",
+        "childEvent": 57,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t4",
+        "originEvent": 17,
+        "child": "Genesis.c3004",
+        "childEvent": 58,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.c2004",
+        "originEvent": 25,
+        "child": "Genesis.c3001",
+        "childEvent": 55,
+        "mode": "direct_type_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.c2004",
+        "originEvent": 25,
+        "child": "Genesis.c3002",
+        "childEvent": 56,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.c2006",
+        "originEvent": 26,
+        "child": "Genesis.c3003",
+        "childEvent": 57,
+        "mode": "direct_type_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.c2007",
+        "originEvent": 27,
+        "child": "Genesis.c3004",
+        "childEvent": 58,
+        "mode": "direct_type_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f5",
+        "originEvent": 32,
+        "child": "Genesis.f16",
+        "childEvent": 75,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f5",
+        "originEvent": 32,
+        "child": "Genesis.t10",
+        "childEvent": 84,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f5",
+        "originEvent": 32,
+        "child": "Genesis.t13",
+        "childEvent": 117,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f5",
+        "originEvent": 32,
+        "child": "Genesis.c4005",
+        "childEvent": 120,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f5",
+        "originEvent": 32,
+        "child": "Genesis.c4006",
+        "childEvent": 121,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f5",
+        "originEvent": 32,
+        "child": "Genesis.f32",
+        "childEvent": 142,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f5",
+        "originEvent": 32,
+        "child": "Genesis.t14",
+        "childEvent": 147,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f5",
+        "originEvent": 32,
+        "child": "Genesis.t15",
+        "childEvent": 176,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f5",
+        "originEvent": 32,
+        "child": "Genesis.t16",
+        "childEvent": 178,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f5",
+        "originEvent": 32,
+        "child": "Genesis.t17",
+        "childEvent": 196,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f5",
+        "originEvent": 32,
+        "child": "Genesis.c5003",
+        "childEvent": 198,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f5",
+        "originEvent": 32,
+        "child": "Genesis.c5004",
+        "childEvent": 199,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f5",
+        "originEvent": 32,
+        "child": "Genesis.c5007",
+        "childEvent": 201,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f5",
+        "originEvent": 32,
+        "child": "Genesis.c5008",
+        "childEvent": 202,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.t6",
+        "originEvent": 40,
+        "child": "Genesis.c5003",
+        "childEvent": 198,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t6",
+        "originEvent": 40,
+        "child": "Genesis.c5004",
+        "childEvent": 199,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t8",
+        "originEvent": 53,
+        "child": "Genesis.c5002",
+        "childEvent": 197,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.c3006",
+        "originEvent": 59,
+        "child": "Genesis.c4002",
+        "childEvent": 118,
+        "mode": "direct_type_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f16",
+        "originEvent": 75,
+        "child": "Genesis.f32",
+        "childEvent": 142,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f16",
+        "originEvent": 75,
+        "child": "Genesis.t14",
+        "childEvent": 147,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f16",
+        "originEvent": 75,
+        "child": "Genesis.t15",
+        "childEvent": 176,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f16",
+        "originEvent": 75,
+        "child": "Genesis.t16",
+        "childEvent": 178,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f16",
+        "originEvent": 75,
+        "child": "Genesis.c5007",
+        "childEvent": 201,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f16",
+        "originEvent": 75,
+        "child": "Genesis.c5008",
+        "childEvent": 202,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.c4004",
+        "originEvent": 119,
+        "child": "Genesis.c5002",
+        "childEvent": 197,
+        "mode": "direct_type_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.c4005",
+        "originEvent": 120,
+        "child": "Genesis.c5003",
+        "childEvent": 198,
+        "mode": "direct_type_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.c4006",
+        "originEvent": 121,
+        "child": "Genesis.c5004",
+        "childEvent": 199,
+        "mode": "direct_type_only",
+        "theorem": false
+      }
+    ]
+  },
+  "family-25-0-export": {
+    "decisions": 204,
+    "statuses": {
+      "VERIFIED": 39,
+      "EMPIRICALLY_FILTERED": 9,
+      "REDUNDANCY_FILTERED": 128,
+      "COUNTEREXAMPLE": 7,
+      "EVALUATION_BOUND": 20,
+      "UNPROVED": 1
+    },
+    "admissions": {
+      "GENERATED_DEFINITION": 17,
+      "THEOREM": 14,
+      "ABSTRACTION_USE": 4,
+      "DERIVED_PROPOSITION": 4
+    },
+    "crossEpoch": 120,
+    "distinctEdges": 120,
+    "creditsByKind": {
+      "direct_body": 58,
+      "transitive_only": 56,
+      "theorem_direct_body": 16,
+      "direct_type_only": 6,
+      "theorem_transitive_only": 3
+    },
+    "predecessorFrequency": [
+      [
+        "Genesis.f1",
+        34
+      ],
+      [
+        "Genesis.f3",
+        28
+      ],
+      [
+        "Genesis.f7",
+        21
+      ],
+      [
+        "Genesis.f14",
+        8
+      ],
+      [
+        "Genesis.t7",
+        5
+      ],
+      [
+        "Genesis.t1",
+        4
+      ],
+      [
+        "Genesis.t3",
+        4
+      ],
+      [
+        "Genesis.t2",
+        2
+      ],
+      [
+        "Genesis.c2001",
+        2
+      ],
+      [
+        "Genesis.t8",
+        2
+      ],
+      [
+        "Genesis.t9",
+        2
+      ],
+      [
+        "Genesis.c4004",
+        2
+      ],
+      [
+        "Genesis.c1001",
+        1
+      ],
+      [
+        "Genesis.c1002",
+        1
+      ],
+      [
+        "Genesis.c2002",
+        1
+      ],
+      [
+        "Genesis.c2003",
+        1
+      ],
+      [
+        "Genesis.c4005",
+        1
+      ],
+      [
+        "Genesis.c4006",
+        1
+      ]
+    ],
+    "directTheoremPredecessorFrequency": [
+      [
+        "Genesis.t1",
+        4
+      ],
+      [
+        "Genesis.t3",
+        4
+      ],
+      [
+        "Genesis.t2",
+        2
+      ],
+      [
+        "Genesis.t7",
+        2
+      ],
+      [
+        "Genesis.t8",
+        2
+      ],
+      [
+        "Genesis.t9",
+        2
+      ]
+    ],
+    "equality": [
+      {
+        "event": 7,
+        "epoch": 2,
+        "method": "induction",
+        "proofSteps": 17,
+        "proofNodes": 28,
+        "exprNodes": 8,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1",
+          "Genesis.f3",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.f3"
+        ],
+        "name": "Genesis.t1",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 8,
+        "epoch": 2,
+        "method": "induction",
+        "proofSteps": 16,
+        "proofNodes": 23,
+        "exprNodes": 8,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.f1"
+        ],
+        "name": "Genesis.t2",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 27,
+        "epoch": 3,
+        "method": "induction",
+        "proofSteps": 19,
+        "proofNodes": 28,
+        "exprNodes": 8,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f3",
+          "Genesis.f7",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.f7"
+        ],
+        "name": "Genesis.t3",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 62,
+        "epoch": 3,
+        "method": "induction",
+        "proofSteps": 34,
+        "proofNodes": 102,
+        "exprNodes": 10,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1",
+          "Genesis.f3",
+          "Genesis.t1",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.f3"
+        ],
+        "name": "Genesis.t4",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 63,
+        "epoch": 3,
+        "method": "induction",
+        "proofSteps": 29,
+        "proofNodes": 72,
+        "exprNodes": 10,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1",
+          "Genesis.t2",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.f1"
+        ],
+        "name": "Genesis.t5",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 64,
+        "epoch": 3,
+        "method": "induction",
+        "proofSteps": 36,
+        "proofNodes": 102,
+        "exprNodes": 10,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f1",
+          "Genesis.f3",
+          "Genesis.t2",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.f1",
+          "Genesis.f3"
+        ],
+        "name": "Genesis.t6",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 84,
+        "epoch": 4,
+        "method": "induction",
+        "proofSteps": 23,
+        "proofNodes": 28,
+        "exprNodes": 8,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f14",
+          "Genesis.f7",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.f14"
+        ],
+        "name": "Genesis.t7",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 88,
+        "epoch": 4,
+        "method": "induction",
+        "proofSteps": 24,
+        "proofNodes": 33,
+        "exprNodes": 8,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f14",
+          "Genesis.f3",
+          "Genesis.f7",
+          "Genesis.t7",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f14",
+          "Genesis.f7"
+        ],
+        "name": "Genesis.t8",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 93,
+        "epoch": 4,
+        "method": "induction",
+        "proofSteps": 25,
+        "proofNodes": 33,
+        "exprNodes": 8,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f14",
+          "Genesis.f3",
+          "Genesis.f7",
+          "Genesis.t7",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f14",
+          "Genesis.f7"
+        ],
+        "name": "Genesis.t9",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 103,
+        "epoch": 4,
+        "method": "induction",
+        "proofSteps": 24,
+        "proofNodes": 32,
+        "exprNodes": 8,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f14",
+          "Genesis.f3",
+          "Genesis.f7",
+          "Genesis.t9",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f14",
+          "Genesis.f7"
+        ],
+        "name": "Genesis.t10",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 134,
+        "epoch": 5,
+        "method": "induction",
+        "proofSteps": 25,
+        "proofNodes": 25,
+        "exprNodes": 6,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f14",
+          "Genesis.f3",
+          "Genesis.f7",
+          "Genesis.t9",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.z",
+          "Genesis.f14",
+          "Genesis.f7"
+        ],
+        "name": "Genesis.t11",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 141,
+        "epoch": 5,
+        "method": "induction",
+        "proofSteps": 27,
+        "proofNodes": 26,
+        "exprNodes": 8,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f34",
+          "Genesis.f7",
+          "Genesis.t3",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.f34"
+        ],
+        "name": "Genesis.t12",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 142,
+        "epoch": 5,
+        "method": "induction",
+        "proofSteps": 32,
+        "proofNodes": 39,
+        "exprNodes": 8,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f14",
+          "Genesis.f3",
+          "Genesis.f7",
+          "Genesis.t7",
+          "Genesis.t8",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f14",
+          "Genesis.f7"
+        ],
+        "name": "Genesis.t13",
+        "definitional": false,
+        "axioms": []
+      },
+      {
+        "event": 199,
+        "epoch": 5,
+        "method": "induction",
+        "proofSteps": 44,
+        "proofNodes": 63,
+        "exprNodes": 9,
+        "valueRefs": [
+          "Eq",
+          "Eq.refl",
+          "Eq.symm",
+          "Eq.trans",
+          "Genesis.U",
+          "Genesis.U.rec",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f14",
+          "Genesis.f3",
+          "Genesis.f7",
+          "Genesis.t9",
+          "congrArg",
+          "letFun",
+          "rfl"
+        ],
+        "unsafe": false,
+        "typeRefs": [
+          "Eq",
+          "Genesis.U",
+          "Genesis.U.s",
+          "Genesis.U.z",
+          "Genesis.f14",
+          "Genesis.f7"
+        ],
+        "name": "Genesis.t14",
+        "definitional": false,
+        "axioms": []
+      }
+    ],
+    "edges": [
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.f3",
+        "childEvent": 6,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t1",
+        "childEvent": 7,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t2",
+        "childEvent": 8,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c2002",
+        "childEvent": 16,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c2003",
+        "childEvent": 17,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.f7",
+        "childEvent": 24,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t3",
+        "childEvent": 27,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t4",
+        "childEvent": 62,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t5",
+        "childEvent": 63,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t6",
+        "childEvent": 64,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c3001",
+        "childEvent": 65,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c3002",
+        "childEvent": 66,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c3003",
+        "childEvent": 67,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.f14",
+        "childEvent": 77,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t7",
+        "childEvent": 84,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t8",
+        "childEvent": 88,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t9",
+        "childEvent": 93,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t10",
+        "childEvent": 103,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c4001",
+        "childEvent": 104,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c4004",
+        "childEvent": 105,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c4005",
+        "childEvent": 106,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c4006",
+        "childEvent": 107,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.f34",
+        "childEvent": 130,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t11",
+        "childEvent": 134,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t12",
+        "childEvent": 141,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t13",
+        "childEvent": 142,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.t14",
+        "childEvent": 199,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c5001",
+        "childEvent": 200,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c5002",
+        "childEvent": 201,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c5003",
+        "childEvent": 202,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c5004",
+        "childEvent": 203,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c5005",
+        "childEvent": 204,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c5006",
+        "childEvent": 205,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f1",
+        "originEvent": 1,
+        "child": "Genesis.c5007",
+        "childEvent": 206,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.c1001",
+        "originEvent": 2,
+        "child": "Genesis.c2004",
+        "childEvent": 18,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.c1002",
+        "originEvent": 3,
+        "child": "Genesis.c2004",
+        "childEvent": 18,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.f7",
+        "childEvent": 24,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.t3",
+        "childEvent": 27,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.t4",
+        "childEvent": 62,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.t6",
+        "childEvent": 64,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.c3001",
+        "childEvent": 65,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.c3002",
+        "childEvent": 66,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.c3003",
+        "childEvent": 67,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.f14",
+        "childEvent": 77,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.t7",
+        "childEvent": 84,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.t8",
+        "childEvent": 88,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.t9",
+        "childEvent": 93,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.t10",
+        "childEvent": 103,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.c4001",
+        "childEvent": 104,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.c4004",
+        "childEvent": 105,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.c4005",
+        "childEvent": 106,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.c4006",
+        "childEvent": 107,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.f34",
+        "childEvent": 130,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.t11",
+        "childEvent": 134,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.t12",
+        "childEvent": 141,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.t13",
+        "childEvent": 142,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.t14",
+        "childEvent": 199,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.c5001",
+        "childEvent": 200,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.c5002",
+        "childEvent": 201,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.c5003",
+        "childEvent": 202,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.c5004",
+        "childEvent": 203,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.c5005",
+        "childEvent": 204,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.c5006",
+        "childEvent": 205,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f3",
+        "originEvent": 6,
+        "child": "Genesis.c5007",
+        "childEvent": 206,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.t1",
+        "originEvent": 7,
+        "child": "Genesis.t4",
+        "childEvent": 62,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t1",
+        "originEvent": 7,
+        "child": "Genesis.c3001",
+        "childEvent": 65,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t1",
+        "originEvent": 7,
+        "child": "Genesis.c3002",
+        "childEvent": 66,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t1",
+        "originEvent": 7,
+        "child": "Genesis.c3003",
+        "childEvent": 67,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t2",
+        "originEvent": 8,
+        "child": "Genesis.t5",
+        "childEvent": 63,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t2",
+        "originEvent": 8,
+        "child": "Genesis.t6",
+        "childEvent": 64,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.c2001",
+        "originEvent": 15,
+        "child": "Genesis.c3001",
+        "childEvent": 65,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.c2001",
+        "originEvent": 15,
+        "child": "Genesis.c4001",
+        "childEvent": 104,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.c2002",
+        "originEvent": 16,
+        "child": "Genesis.c3002",
+        "childEvent": 66,
+        "mode": "direct_type_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.c2003",
+        "originEvent": 17,
+        "child": "Genesis.c3003",
+        "childEvent": 67,
+        "mode": "direct_type_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f7",
+        "originEvent": 24,
+        "child": "Genesis.f14",
+        "childEvent": 77,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f7",
+        "originEvent": 24,
+        "child": "Genesis.t7",
+        "childEvent": 84,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f7",
+        "originEvent": 24,
+        "child": "Genesis.t8",
+        "childEvent": 88,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f7",
+        "originEvent": 24,
+        "child": "Genesis.t9",
+        "childEvent": 93,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f7",
+        "originEvent": 24,
+        "child": "Genesis.t10",
+        "childEvent": 103,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f7",
+        "originEvent": 24,
+        "child": "Genesis.c4001",
+        "childEvent": 104,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f7",
+        "originEvent": 24,
+        "child": "Genesis.c4004",
+        "childEvent": 105,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f7",
+        "originEvent": 24,
+        "child": "Genesis.c4005",
+        "childEvent": 106,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f7",
+        "originEvent": 24,
+        "child": "Genesis.c4006",
+        "childEvent": 107,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f7",
+        "originEvent": 24,
+        "child": "Genesis.f34",
+        "childEvent": 130,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f7",
+        "originEvent": 24,
+        "child": "Genesis.t11",
+        "childEvent": 134,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f7",
+        "originEvent": 24,
+        "child": "Genesis.t12",
+        "childEvent": 141,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f7",
+        "originEvent": 24,
+        "child": "Genesis.t13",
+        "childEvent": 142,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f7",
+        "originEvent": 24,
+        "child": "Genesis.t14",
+        "childEvent": 199,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f7",
+        "originEvent": 24,
+        "child": "Genesis.c5001",
+        "childEvent": 200,
+        "mode": "direct_type_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f7",
+        "originEvent": 24,
+        "child": "Genesis.c5002",
+        "childEvent": 201,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f7",
+        "originEvent": 24,
+        "child": "Genesis.c5003",
+        "childEvent": 202,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f7",
+        "originEvent": 24,
+        "child": "Genesis.c5004",
+        "childEvent": 203,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f7",
+        "originEvent": 24,
+        "child": "Genesis.c5005",
+        "childEvent": 204,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f7",
+        "originEvent": 24,
+        "child": "Genesis.c5006",
+        "childEvent": 205,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f7",
+        "originEvent": 24,
+        "child": "Genesis.c5007",
+        "childEvent": 206,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.t3",
+        "originEvent": 27,
+        "child": "Genesis.c4001",
+        "childEvent": 104,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t3",
+        "originEvent": 27,
+        "child": "Genesis.t12",
+        "childEvent": 141,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t3",
+        "originEvent": 27,
+        "child": "Genesis.c5003",
+        "childEvent": 202,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t3",
+        "originEvent": 27,
+        "child": "Genesis.c5004",
+        "childEvent": 203,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.f14",
+        "originEvent": 77,
+        "child": "Genesis.t11",
+        "childEvent": 134,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f14",
+        "originEvent": 77,
+        "child": "Genesis.t13",
+        "childEvent": 142,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f14",
+        "originEvent": 77,
+        "child": "Genesis.t14",
+        "childEvent": 199,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f14",
+        "originEvent": 77,
+        "child": "Genesis.c5001",
+        "childEvent": 200,
+        "mode": "transitive_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f14",
+        "originEvent": 77,
+        "child": "Genesis.c5002",
+        "childEvent": 201,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f14",
+        "originEvent": 77,
+        "child": "Genesis.c5005",
+        "childEvent": 204,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f14",
+        "originEvent": 77,
+        "child": "Genesis.c5006",
+        "childEvent": 205,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.f14",
+        "originEvent": 77,
+        "child": "Genesis.c5007",
+        "childEvent": 206,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.t7",
+        "originEvent": 84,
+        "child": "Genesis.t11",
+        "childEvent": 134,
+        "mode": "transitive_only",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t7",
+        "originEvent": 84,
+        "child": "Genesis.t13",
+        "childEvent": 142,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t7",
+        "originEvent": 84,
+        "child": "Genesis.t14",
+        "childEvent": 199,
+        "mode": "transitive_only",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t7",
+        "originEvent": 84,
+        "child": "Genesis.c5001",
+        "childEvent": 200,
+        "mode": "transitive_only",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t7",
+        "originEvent": 84,
+        "child": "Genesis.c5002",
+        "childEvent": 201,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t8",
+        "originEvent": 88,
+        "child": "Genesis.t13",
+        "childEvent": 142,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t8",
+        "originEvent": 88,
+        "child": "Genesis.c5001",
+        "childEvent": 200,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t9",
+        "originEvent": 93,
+        "child": "Genesis.t11",
+        "childEvent": 134,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.t9",
+        "originEvent": 93,
+        "child": "Genesis.t14",
+        "childEvent": 199,
+        "mode": "direct_body",
+        "theorem": true
+      },
+      {
+        "origin": "Genesis.c4004",
+        "originEvent": 105,
+        "child": "Genesis.c5001",
+        "childEvent": 200,
+        "mode": "direct_type_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.c4004",
+        "originEvent": 105,
+        "child": "Genesis.c5002",
+        "childEvent": 201,
+        "mode": "direct_body",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.c4005",
+        "originEvent": 106,
+        "child": "Genesis.c5003",
+        "childEvent": 202,
+        "mode": "direct_type_only",
+        "theorem": false
+      },
+      {
+        "origin": "Genesis.c4006",
+        "originEvent": 107,
+        "child": "Genesis.c5004",
+        "childEvent": 203,
+        "mode": "direct_type_only",
+        "theorem": false
+      }
+    ]
+  }
+}

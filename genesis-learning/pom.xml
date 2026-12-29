@@ -1,0 +1,51 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.genesis</groupId>
+  <artifactId>genesis-learning</artifactId>
+  <version>0.5.1</version>
+  <properties>
+    <maven.compiler.release>21</maven.compiler.release>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <djl>0.34.0</djl>
+    <torch>2.7.1</torch>
+    <torch.artifact>pytorch-native-cpu</torch.artifact>
+    <torch.platform>linux-x86_64</torch.platform>
+  </properties>
+  <dependencies>
+    <dependency><groupId>ai.djl</groupId><artifactId>api</artifactId><version>${djl}</version></dependency>
+    <dependency><groupId>ai.djl.pytorch</groupId><artifactId>pytorch-engine</artifactId><version>${djl}</version><scope>runtime</scope></dependency>
+    <dependency><groupId>ai.djl.pytorch</groupId><artifactId>pytorch-jni</artifactId><version>${torch}-${djl}</version><scope>runtime</scope></dependency>
+    <dependency><groupId>ai.djl.pytorch</groupId><artifactId>${torch.artifact}</artifactId><version>${torch}</version><classifier>${torch.platform}</classifier><scope>runtime</scope></dependency>
+    <dependency><groupId>com.fasterxml.jackson.core</groupId><artifactId>jackson-databind</artifactId><version>2.21.8</version></dependency>
+    <dependency><groupId>org.bouncycastle</groupId><artifactId>bcprov-jdk18on</artifactId><version>1.82</version></dependency>
+    <dependency><groupId>org.junit.jupiter</groupId><artifactId>junit-jupiter</artifactId><version>5.13.4</version><scope>test</scope></dependency>
+  </dependencies>
+  <profiles>
+    <profile><id>mac-arm</id><activation><os><family>mac</family><arch>aarch64</arch></os></activation>
+      <properties><torch.platform>osx-aarch64</torch.platform></properties></profile>
+    <profile><id>linux-arm</id><activation><os><name>Linux</name><arch>aarch64</arch></os></activation>
+      <properties><torch.platform>linux-aarch64</torch.platform></properties></profile>
+    <profile><id>cuda</id><properties><torch.artifact>pytorch-native-cu128</torch.artifact></properties></profile>
+  </profiles>
+  <build>
+    <finalName>genesis-learning</finalName>
+    <plugins>
+      <plugin><artifactId>maven-compiler-plugin</artifactId><version>3.14.1</version></plugin>
+      <plugin><artifactId>maven-surefire-plugin</artifactId><version>3.5.4</version></plugin>
+      <plugin>
+        <artifactId>maven-shade-plugin</artifactId><version>3.6.2</version>
+        <executions><execution><phase>package</phase><goals><goal>shade</goal></goals>
+          <configuration>
+            <createDependencyReducedPom>false</createDependencyReducedPom>
+            <filters><filter><artifact>*:*</artifact><excludes><exclude>META-INF/*.SF</exclude><exclude>META-INF/*.RSA</exclude><exclude>META-INF/*.DSA</exclude></excludes></filter></filters>
+            <transformers>
+              <transformer implementation="org.apache.maven.plugins.shade.resource.ServicesResourceTransformer"/>
+              <transformer implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer"><mainClass>genesis.learning.Main</mainClass></transformer>
+            </transformers>
+          </configuration>
+        </execution></executions>
+      </plugin>
+    </plugins>
+  </build>
+</project>

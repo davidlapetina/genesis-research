@@ -1,0 +1,3 @@
+# v0.12 capacity extension
+
+Register after the primary 1.05M validation curves and before fitting either extension size. Preserve the selected development proof policy. Use the same full training pool, seed, batch sampling, curriculum widening, loss weights, and validation selection dataset. Width 320 and four layers form the roughly 5M arm. Run the same 3,072-step schedule, with a 10-minute cap and progress checkpoints every 256 updates. Width 640 and four layers form the roughly 20M arm. Run a 32-update hardware profile only. Record measured elapsed time and checkpoint storage. The 20M profile is not a comparable pretraining result and does not qualify for proof scoring. No final evaluation cohort is opened.

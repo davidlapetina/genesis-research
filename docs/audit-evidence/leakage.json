@@ -1,0 +1,111 @@
+{
+  "cycle-001": [
+    {
+      "variants": [
+        21
+      ],
+      "overlapKeys": [
+        "960b74696b3b8e162a5410e85a4e5b3a57d9594b75b70d265ce61008639c788b"
+      ],
+      "included": false,
+      "universes": 1
+    },
+    {
+      "variants": [
+        22
+      ],
+      "overlapKeys": [
+        "ba5739c107ed2687696e7362f0c32970052778ed0a05572d827ac2083db03231",
+        "c8a6ab300fb75b4e671b4841525428025d7cbcb9950e5a35643bf85ccd6de399"
+      ],
+      "included": false,
+      "universes": 1
+    }
+  ],
+  "cycle-002": [
+    {
+      "variants": [
+        23
+      ],
+      "overlapKeys": [
+        "a10d4f0755e4d49d9a3a5b61e1eae701f46cf541dd0e9e1cb0e2a62540fa0d9d",
+        "ba5739c107ed2687696e7362f0c32970052778ed0a05572d827ac2083db03231"
+      ],
+      "included": false,
+      "universes": 1
+    },
+    {
+      "variants": [
+        24
+      ],
+      "overlapKeys": [
+        "960b74696b3b8e162a5410e85a4e5b3a57d9594b75b70d265ce61008639c788b"
+      ],
+      "included": false,
+      "universes": 1
+    }
+  ],
+  "cycle-003": [
+    {
+      "variants": [
+        26
+      ],
+      "overlapKeys": [
+        "a10d4f0755e4d49d9a3a5b61e1eae701f46cf541dd0e9e1cb0e2a62540fa0d9d",
+        "ba5739c107ed2687696e7362f0c32970052778ed0a05572d827ac2083db03231"
+      ],
+      "included": false,
+      "universes": 1
+    },
+    {
+      "variants": [
+        27
+      ],
+      "overlapKeys": [
+        "960b74696b3b8e162a5410e85a4e5b3a57d9594b75b70d265ce61008639c788b"
+      ],
+      "included": false,
+      "universes": 1
+    }
+  ],
+  "cycle-004": [
+    {
+      "variants": [
+        28,
+        29
+      ],
+      "overlapKeys": [
+        "a10d4f0755e4d49d9a3a5b61e1eae701f46cf541dd0e9e1cb0e2a62540fa0d9d",
+        "ba5739c107ed2687696e7362f0c32970052778ed0a05572d827ac2083db03231",
+        "c8a6ab300fb75b4e671b4841525428025d7cbcb9950e5a35643bf85ccd6de399"
+      ],
+      "included": false,
+      "universes": 2
+    }
+  ],
+  "cycle-005": [
+    {
+      "variants": [
+        30
+      ],
+      "overlapKeys": [
+        "960b74696b3b8e162a5410e85a4e5b3a57d9594b75b70d265ce61008639c788b"
+      ],
+      "included": false,
+      "universes": 1
+    },
+    {
+      "variants": [
+        31
+      ],
+      "overlapKeys": [
+        "465dd97563fc2b804776b74f9db4483c39388403037816739ff971e7a5f0c4a8",
+        "ba5739c107ed2687696e7362f0c32970052778ed0a05572d827ac2083db03231",
+        "c8a6ab300fb75b4e671b4841525428025d7cbcb9950e5a35643bf85ccd6de399",
+        "s(v0)=v1"
+      ],
+      "included": false,
+      "universes": 1
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "cycle": "cycle-001",
+    "architecture": "LINEAR",
+    "weights": "53ab9f4cdeae4768008f91482a51d28ccb350b62781cd317faf0914703c37e58",
+    "parent": null,
+    "dataset": "8928f6d7210ef95ff72f8382948b12aa2db4defed013d5a6dc6f45a7a36cd2a1",
+    "seed": 405,
+    "initialization": "random",
+    "updates": 56
+  },
+  {
+    "cycle": "cycle-001",
+    "architecture": "MLP",
+    "weights": "a51e3d7d3c177c9494c29be602c33954cc2201a14f6b0cd4c4f8571f73554e42",
+    "parent": null,
+    "dataset": "8928f6d7210ef95ff72f8382948b12aa2db4defed013d5a6dc6f45a7a36cd2a1",
+    "seed": 405,
+    "initialization": "random",
+    "updates": 56
+  },
+  {
+    "cycle": "cycle-001",
+    "architecture": "TYPED",
+    "weights": "2f68bc53910b36e2714d057bda31d6fe3309289f5863ded3bf4c30f096a8aae5",
+    "parent": null,
+    "dataset": "8928f6d7210ef95ff72f8382948b12aa2db4defed013d5a6dc6f45a7a36cd2a1",
+    "seed": 405,
+    "initialization": "random",
+    "updates": 56
+  },
+  {
+    "cycle": "cycle-002",
+    "architecture": "LINEAR",
+    "weights": "bb46564b58449389064799ed214a6c59dd4265f127c2b4b8860a8154a2bc5694",
+    "parent": "53ab9f4cdeae4768008f91482a51d28ccb350b62781cd317faf0914703c37e58",
+    "dataset": "3d6996eb62b89538b9aee097dd421df96c55410c89814586309016c8dee8399b",
+    "seed": 406,
+    "initialization": "warm-start-with-fresh-optimizer",
+    "updates": 40
+  },
+  {
+    "cycle": "cycle-002",
+    "architecture": "MLP",
+    "weights": "205d50d6fe2df4052e69e7ecfe5a88dde446d094658c461a328dfe7952a27a27",
+    "parent": "a51e3d7d3c177c9494c29be602c33954cc2201a14f6b0cd4c4f8571f73554e42",
+    "dataset": "3d6996eb62b89538b9aee097dd421df96c55410c89814586309016c8dee8399b",
+    "seed": 406,
+    "initialization": "warm-start-with-fresh-optimizer",
+    "updates": 40
+  },
+  {
+    "cycle": "cycle-002",
+    "architecture": "TYPED",
+    "weights": "e465ead58bf55ec2c6b789c967245c6b1afbd1371d6332dd9bad6c3c99b199d2",
+    "parent": "2f68bc53910b36e2714d057bda31d6fe3309289f5863ded3bf4c30f096a8aae5",
+    "dataset": "3d6996eb62b89538b9aee097dd421df96c55410c89814586309016c8dee8399b",
+    "seed": 406,
+    "initialization": "warm-start-with-fresh-optimizer",
+    "updates": 40
+  },
+  {
+    "cycle": "cycle-003",
+    "architecture": "LINEAR",
+    "weights": "695de1e801eee1975b5c4933f28dc7826774bae5939879377d4327977567947f",
+    "parent": "bb46564b58449389064799ed214a6c59dd4265f127c2b4b8860a8154a2bc5694",
+    "dataset": "0550fcddd8a8eb630f2dcb7df52b1d2a3ac8b156dbe5e50d76da56639c363d47",
+    "seed": 407,
+    "initialization": "warm-start-with-fresh-optimizer",
+    "updates": 40
+  },
+  {
+    "cycle": "cycle-003",
+    "architecture": "MLP",
+    "weights": "3e5fd449b9fe01409e58478a7527656611d06850429e3c988a6abf968208eab9",
+    "parent": "205d50d6fe2df4052e69e7ecfe5a88dde446d094658c461a328dfe7952a27a27",
+    "dataset": "0550fcddd8a8eb630f2dcb7df52b1d2a3ac8b156dbe5e50d76da56639c363d47",
+    "seed": 407,
+    "initialization": "warm-start-with-fresh-optimizer",
+    "updates": 40
+  },
+  {
+    "cycle": "cycle-003",
+    "architecture": "TYPED",
+    "weights": "33b0575ea82c275b11b6853ac448afe90d86dea31c283a82d4af62ef6e1c34b6",
+    "parent": "e465ead58bf55ec2c6b789c967245c6b1afbd1371d6332dd9bad6c3c99b199d2",
+    "dataset": "0550fcddd8a8eb630f2dcb7df52b1d2a3ac8b156dbe5e50d76da56639c363d47",
+    "seed": 407,
+    "initialization": "warm-start-with-fresh-optimizer",
+    "updates": 40
+  },
+  {
+    "cycle": "cycle-004",
+    "architecture": "LINEAR",
+    "weights": "4d33985a95b8707affc75d84002b3d1bbb8706af9828801c3436fe46fcb026a5",
+    "parent": "695de1e801eee1975b5c4933f28dc7826774bae5939879377d4327977567947f",
+    "dataset": "0550fcddd8a8eb630f2dcb7df52b1d2a3ac8b156dbe5e50d76da56639c363d47",
+    "seed": 408,
+    "initialization": "warm-start-with-fresh-optimizer",
+    "updates": 40
+  },
+  {
+    "cycle": "cycle-004",
+    "architecture": "MLP",
+    "weights": "c652e6731a5c5530303123b5ba2e1ab1e7a216299adc844c022a451a0384d31d",
+    "parent": "3e5fd449b9fe01409e58478a7527656611d06850429e3c988a6abf968208eab9",
+    "dataset": "0550fcddd8a8eb630f2dcb7df52b1d2a3ac8b156dbe5e50d76da56639c363d47",
+    "seed": 408,
+    "initialization": "warm-start-with-fresh-optimizer",
+    "updates": 40
+  },
+  {
+    "cycle": "cycle-004",
+    "architecture": "TYPED",
+    "weights": "7f88f23e366f9018d952dcabda96adc35f058b4f62328d28fbed870e9aac9c73",
+    "parent": "33b0575ea82c275b11b6853ac448afe90d86dea31c283a82d4af62ef6e1c34b6",
+    "dataset": "0550fcddd8a8eb630f2dcb7df52b1d2a3ac8b156dbe5e50d76da56639c363d47",
+    "seed": 408,
+    "initialization": "warm-start-with-fresh-optimizer",
+    "updates": 40
+  },
+  {
+    "cycle": "cycle-005",
+    "architecture": "LINEAR",
+    "weights": "a25e7a36e45256869e425a503e77cf960a19c5426ab4378b6e257aa1bb74a93f",
+    "parent": "4d33985a95b8707affc75d84002b3d1bbb8706af9828801c3436fe46fcb026a5",
+    "dataset": "0550fcddd8a8eb630f2dcb7df52b1d2a3ac8b156dbe5e50d76da56639c363d47",
+    "seed": 409,
+    "initialization": "warm-start-with-fresh-optimizer",
+    "updates": 40
+  },
+  {
+    "cycle": "cycle-005",
+    "architecture": "MLP",
+    "weights": "8d3e9f44f78b17dbd5d3a8121e3a7ff0ff93bc39882793bc8ab98d13580d8acf",
+    "parent": "c652e6731a5c5530303123b5ba2e1ab1e7a216299adc844c022a451a0384d31d",
+    "dataset": "0550fcddd8a8eb630f2dcb7df52b1d2a3ac8b156dbe5e50d76da56639c363d47",
+    "seed": 409,
+    "initialization": "warm-start-with-fresh-optimizer",
+    "updates": 40
+  },
+  {
+    "cycle": "cycle-005",
+    "architecture": "TYPED",
+    "weights": "746ba610f8368f09edf34c874381d85f98f7f4a5bf48755076f2433348ab7a10",
+    "parent": "7f88f23e366f9018d952dcabda96adc35f058b4f62328d28fbed870e9aac9c73",
+    "dataset": "0550fcddd8a8eb630f2dcb7df52b1d2a3ac8b156dbe5e50d76da56639c363d47",
+    "seed": 409,
+    "initialization": "warm-start-with-fresh-optimizer",
+    "updates": 40
+  }
+]

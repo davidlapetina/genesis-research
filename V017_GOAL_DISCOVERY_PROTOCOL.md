@@ -1,0 +1,9 @@
+# v0.17 goal-driven discovery registration
+
+The research laboratory accepts Genesis typed prefix propositions and registered environments. It elaborates approved syntax to the existing proposition AST and rejects malformed, out-of-scope or unsupported submissions before starting a campaign. The budget caps attempts, reasoning inspections, elapsed time and native checking. Local projects retain immutable goal commitments, trial events, intermediate receipts, and checkpointed round counters. No submitted text becomes executable Lean source.
+
+Represent the objective and typed focus explicitly. Present declared environment information and bounded token summaries of proof obstacles, previous attempts and verified discoveries. The initial constructor is supervised on independently checked hidden constructions. Observe structured outcomes and potential reward labels. Weight-based reinforcement learning remains closed unless independent evidence qualifies a useful reward signal and a separate campaign is authorized.
+
+Compare conventional symbolic search, frozen neural proof search, untargeted exploration, targeted construction, and targeted construction with a separately frozen verified memory. Use seed 172103 for discovery and seed 172207 for independent downstream challenges, with at most 18 development worlds and six candidate goals per world. Preserve only closed, noncircular, independently checked intermediates. Recheck before reuse. Classify solvable, frontier and beyond-budget challenges by measured dual search allowances on development tasks only. Unknown remains unknown.
+
+The initial laboratory exposes submit, bounded run, pause/resume and inspection. Full autonomous scientific qualification still requires the construction gate in the parent protocol. Keep memory changes and weight changes independent.

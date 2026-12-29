@@ -1,0 +1,9 @@
+# v0.24 limitations
+
+The v0.23 problems were previously opened and form a diagnostic cohort. Oracle interventions use recorded proof structure. Their results cannot qualify generalization or autonomous discovery. The expressivity result concerns explicit proof terms under the pinned foundation. It does not show that the old strategy language produces those proof terms from primitives or that all mathematical theories are expressible under the current interface.
+
+The newly generated programs are previously unseen conservative recursive definitions from the sequence and tree generator families. This tests within-grammar transfer. Horizon counts belong to the independently audited proof decomposition; an alternative proof can use fewer facts. Target expression size and reference horizon are both retained. Horizon is not an independently randomized treatment and causal claims about length are unwarranted.
+
+The graph works on a bounded fragment of first-order equality. Its execution budget can miss a good plan or fail to prove a correct candidate. Induction uses the existing recursor primitives. Candidate equations come from a small typed proposal grammar and failed-branch expressions. Ground evaluation filters mismatches in sampled inputs and supplies no positive proof label. A supplied theorem ablation removes any dependent supplied facts. Its result shows an effect under bounded execution and within that library, not logical indispensability.
+
+Elapsed wall time includes construction, search and native verification. The legacy portfolio counts primitive inference work, while the new executor counts rewrite rule tests and search expansions. The counts cannot be summed as equal units across engines. Memoization withholding tests rebuilding for a single goal under the same deadline. It does not establish a benefit from cross-problem memory or trained weights.

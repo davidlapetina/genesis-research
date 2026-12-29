@@ -1,0 +1,5 @@
+# v0.15 primary continuation schedule
+
+Allocate one eighth of example draws to v0.12, three eighths to v0.13 and one half to v0.14. Within each source allocate approximately one quarter to Fold and three quarters to mixed-sort exercises through deterministic cyclic selection. Shuffle independently within source-and-environment shard queues and within each admitted shard. Traverse without replacement until that queue wraps. Report all proof mechanisms observed and distinct rows. Retain the v0.12 transformer objective with weight 1 on proof tokens and 0.25 on context tokens.
+
+Use the archived v0.14 synthetic round-99 checkpoint. Save optimizer checkpoints at 0, 3,072, 6,144, 9,216 and 12,288 updates or at the last safely completed update. The fixed token-validation sample uses 128 archived v0.13 development validation rows. Fresh proof-level panels contain four goals per lineage, across eight lineages each. The two frozen references and specified checkpoints use matching computational budgets. The machine time and free storage caps in the main registration continue to apply.

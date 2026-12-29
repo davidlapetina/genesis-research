@@ -1,0 +1,7 @@
+# v0.16 closed-premise transfer probe
+
+This supplemental audit investigates whether the existing inferred interpreter can use grounded facts in new finite mathematical structures. Use a seed of 162613 to construct eighteen independently generated carriers of three, four or five points with two unary operations and two observed predicates. Commit source procedure identities before this stage. Retain at most eighteen computed premise facts per destination, construct explicit proofs and verify the whole premise bank in Lean. Freeze each verified destination bank before sampling downstream goals, using independent goal seed 162809.
+
+Sample two equality targets, two predicate targets and two constructive existential targets per world, excluding exact bank targets. Give optimized primitive inference and transfer the same bank and the same configured search cap. The target-sampling code uses the formal term grammar and receives no truth labels or reference derivations. The interpreter must bind procedure parameters and discharge its required premises from checked closed facts. Independently audit the completed proof and its transitive dependencies. Record unresolved goals without truth labels.
+
+The probe measures scope discharge separately from the principal withholding benchmark. If a checked transferred proof references the source procedure and closed destination facts, report grounded applicability. Compare proof reach and work separately. The probe makes no claim of external mathematical novelty, arbitrary premise synthesis or inductive transfer.

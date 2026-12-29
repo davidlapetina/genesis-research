@@ -1,0 +1,3 @@
+# Locked curriculum comparison
+
+The final comparison uses all 48 sealed tasks from six task-generation groups, once. The primary endpoint is exact Lean-verified proof completions under the common action budget. Report paired per-group results and the exact one-sided sign test for typed versus symbolic among non-tied groups. Treat typed versus linear and random as baseline comparisons. Report task depths up to eight, direct premise, congruence and verified-lemma usage, proof actions, native checks and real execution cost separately. Carrier recipe novelty is reported separately from target novelty. Group estimates share generative mechanisms and the statistical interpretation is bounded to this registration.

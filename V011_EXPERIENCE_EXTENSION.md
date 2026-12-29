@@ -1,0 +1,7 @@
+# v0.11 exploratory experience extension
+
+This separately registered development extension does not alter pretraining, the protected evaluation reservation or checkpoint selection. It uses no external inputs. Run up to 96 unplanted targets in 12 new seed lineages rooted at 110821 and up to 24 reusable-theorem conjunction compositions rooted at 110913. Screen against current discovery, validation, development and reserved statement keys before attempting them. Compose two independently certified equality theorem instances and keep their mathematical dependencies explicit.
+
+The unplanted target generator draws hypotheses and goal independently from the approved grammar, with no reference proof. Try the approved grounded prover at 96 primitive work units and 100 ms per search, with and without the selected usefulness library. A small fixed sample of concrete unary-constructor assignments may supply counterexamples. A search timeout is censored and unresolved. No test establishes truth from sampled valuations.
+
+Extract at most two nonreflexive, nonrepeated completed equality subderivations per unsuccessful target, capped at 64 distinct statements. Close their exact scope, submit new explicit certificates to pinned Lean and retain only audited results. Keep model-acquisition supervision separate from this exploratory verified corpus. Report reference-free closure, genuine stored-theorem use, censored work and fragments independently. No subsequent weight update is authorized by this extension.

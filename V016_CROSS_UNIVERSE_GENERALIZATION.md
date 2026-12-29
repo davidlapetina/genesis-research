@@ -1,0 +1,11 @@
+# v0.16 cross-universe generalization
+
+The frozen source uses a generic carrier and typed local inference structure. Separate destination families instantiate it with recursive observers on the original inductive carrier, finite operations, and finite carriers with explicit scoped predicates. The interpretation algorithm receives an exact goal and local context. It binds the carrier, enumerates applicable typed operation and predicate assignments by matching goal and premise structure, and constructs the checked call only if the corresponding scoped premises are available. The destination mapping is produced by typed matching for each target.
+
+The source and local discovery catalogs were committed before the 144 destination goals were generated. Transferred procedure dependencies appeared in 11 recursive, ten algebraic and 12 predicate-family proofs. All four arms solved 36 of 48 targets in each family. Rewriting and conditional transport reached their ceilings in this cohort. The witness stream closed 36 of 72, with the remaining constructive tasks unresolved by all arms. These establish typed transfer inside the shared fragment. They leave transfer into a fundamentally different proof calculus and open-ended mathematical analogy unqualified.
+
+Premise warrants in this experiment are verified local hypotheses. The benchmark does not establish automatic synthesis of new ambient axioms or arbitrary global premises. The recursion family uses conservative recursor definitions. Induction as an independent search operation for transferred procedures was not qualified here.
+
+[Source and calibration freeze](runs/v016-amplification/abstraction/frozen.json) · [Destination cohort](runs/v016-amplification/abstraction/cohort.json)
+
+A separate probe generated 18 closed finite worlds of three, four or five points. Lean checked each destination's computed premise bank before the downstream goals were sampled. Primitive inference and transfer each established 21 of 108 independently sampled targets. One verified destination theorem referenced both a source procedure and closed facts from its new carrier. This qualifies a narrow instance of interpretation with proven premises and does not change the reach comparison. [Probe registration](V016_CLOSED_TRANSFER_PROBE.md) · [Closed transfer evidence](runs/v016-amplification/closed-transfer.json)

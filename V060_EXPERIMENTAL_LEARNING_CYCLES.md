@@ -1,0 +1,5 @@
+# v0.6 experimental learning cycles
+
+**Cycles executed: 0.** The opportunity gate found no state with competing useful actions. Training, checkpoint updates, and experimental research cycles remained closed under the registered rule. The frozen model retained its prior exposure ledger. Discovery replay did not feed declarations or observations into production or training.
+
+There is no cycle evidence for improvement due to model weights, additional knowledge, expanded search or new proof actions. The development replay used fixed verified prefixes, the same native dependency checks, and independently bounded proof attempts. The Observatory displays the historical curriculum result, development coverage, symbolic outcomes, and checked rewrite examples. Model-generated proof trajectories and learning curves across research cycles remain unavailable. [Opportunity gate](profiles/v060-diagnostic-gate.json) · [Observatory](runs/v060-transfer/report-final/observatory.html) · [Acceptance decisions](GENESIS_V060_VALIDATION.md)

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "historicalSources": ["runs/v053-comparison/I-12/evidence", "runs/v053-comparison/I-29/evidence"],
+  "stage": 3,
+  "slots": [0],
+  "workLimits": [8, 24, 64],
+  "nativeSubmissionsPerCondition": 1,
+  "perSubmissionMillis": 5000,
+  "schemaCharge": "one unit for each candidate schema inspected plus one for joint checked diagram lookup and binding",
+  "order": "alternate first condition by source and cap index",
+  "interpretation": "Historical lab replay on a carrier constructed after the schema. No prospective evaluation evidence or training eligibility."
+}

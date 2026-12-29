@@ -1,0 +1,5 @@
+# v0.11 developmental capacity and representation extension
+
+Registered after the initial small and medium validation curves and before fitting either extension arm. The original guided-proof selection remains frozen. Both arms use the archived 10,646-position full pool, the 1,303-position held-out validation pool, seed 110679, the same sampled minibatch order, Adam configuration and checkpoints at updates 0, 128, 512 and 1,024. The combined extension cap is ten minutes.
+
+The first arm keeps the 108,494-parameter architecture and zeroes parent and binding message channels in both training and validation. It tests the contribution of the supplied relations under the same parameter allocation and initialization. The second keeps the full graph features and uses widths 128 and 2,200 to investigate the requested four-to-eight-million parameter scale. Compare fixed-step validation outputs and elapsed time. These are exploratory comparisons within one seed and never alter the sealed scientific reservation. Do not select a new proof-guidance policy from these outcomes.

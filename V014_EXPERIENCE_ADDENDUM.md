@@ -1,0 +1,7 @@
+# v0.14 experience and knowledge probes
+
+Register a follow-up acquisition probe before observing its outcomes. Use the first two novel verified neural-forward roots per completed cycle-one lineage. Independently check the saved certificate hashes and keep the source theorem and its proof outside the prover's inputs. Propose a generalized question by dropping one scoped premise. If both retained-premise variants are duplicates, keep the lineage short and report the count. Keep the original two guided versus uniform cycles and their outcomes unchanged.
+
+Measure attributable library usefulness separately. Select at most one novel forward root from each of the eight cycle-one neural lineages and construct a fresh congruence goal. Recheck the root with Lean on its conservative basis. Compare the same bounded symbolic prover with and without access to the theorem. Verify the proposed downstream proofs independently. This perturbation diagnoses mathematical reuse on a planted task. It does not enter the conjecture stream or the weight-learning gate without a separate registered result.
+
+For conjecture diagnostics, enumerate up to three internally generated ground values at each universal binder and at most 64 closed assignments. Record a sample counterexample only when definitional normalization yields differing constructor values under true premises. Unsupported logical structures remain unknown. Sampled findings stay outside truth labels and proof rewards.

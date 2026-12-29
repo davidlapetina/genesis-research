@@ -1,0 +1,11 @@
+# v0.16 evolving mathematical instruction set
+
+The primitive graph language supports scoped hypotheses, equality symmetry and transitivity, congruence, predicate transport, and constructive witness introduction. Proof nodes carry typed conclusions and premise dependencies. Repeated connected subgraphs are indexed by a scope-normalized statement, contract and proof. This adapts dependency-based mining from TacMiner and proof-structure compression from Wernhard to Genesis's internally generated formal experience. [TacMiner](https://arxiv.org/abs/2503.24036) · [Wernhard](https://arxiv.org/abs/2602.15511v2)
+
+A dynamic procedure address is the SHA-256 digest of the normalized expanded recipe, including its contract. The invocation binder maps separate variable, operation and predicate slots and matches every local premise before emitting an explicit Lean application. The original source catalog admitted nine first-generation, 18 second-generation and 15 third-generation procedures after auditing their declared dependencies. Higher-generation bodies may call only procedures certified in earlier stages. The verifier still elaborates explicit proof terms under the original trust boundary.
+
+The source produced 223 independently checked derivations before downstream tasks were materialized. The comparison used 33 verified transfer calls, all to generation-two procedures. Generation-three construction therefore has native existence evidence without downstream leverage evidence. In this experiment we count expanded primitive inference separately from a procedure invocation.
+
+[Source catalog](runs/v016-amplification/abstraction/source/catalog.json) · [Dependency view](runs/v016-amplification/observatory.html)
+
+A separate closed-catalog probe refactored 691 of 695 independently acquired local proofs and certified every modified declaration. Generation-three procedures appeared in 155 refactored proofs. The stored inference-node count fell from 3,121 to 1,349. Complete source representation grew by 8,195 bytes after charging the shared procedure definitions. This demonstrates cross-catalog applicability and separates graph compression from storage and search benefit. [Probe registration](V016_COMPRESSION_PROBE.md) · [Refactoring evidence](runs/v016-amplification/refactoring.json)

@@ -1,0 +1,3 @@
+# v0.13 cohort construction recovery
+
+The first reservation stopped at acquisition lineage zero before any teacher, rollout or assessment outcome was generated. The finite familiar fold recipes could not supply enough statements after historical exposure screening. Preserve the seed schedule, cohort sizes, reward thresholds and assessment isolation. After 64 consecutive screened familiar draws for a slot, switch that slot to the registered parameterized forward derivation grammar. Reset the streak after each eligible root. Preserve the failed reservation directory. This is a generation recovery recorded before any policy outcomes were observed.

@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "core": "runs/v05-build/genesis.jar",
+  "observer": "runs/v05-build/genesis-observatory.jar",
+  "bootstrap": "runs/v04a-pilot-A8uBHiBW",
+  "confirmation": "runs/v05-confirmation/confirmation.json",
+  "protectedPilots": [
+    "runs/v04a-pilot-XhzCz1hI",
+    "runs/v04a-pilot-MrUFi2Kt",
+    "runs/v04a-family-replication",
+    "runs/v04a-pilot-DEPYT5bG"
+  ],
+  "exploration": [
+    {
+      "variant": 18,
+      "seed": 41018
+    },
+    {
+      "variant": 25,
+      "seed": 41025
+    }
+  ],
+  "evaluation": [
+    [
+      {
+        "variant": 21,
+        "seed": 71021
+      },
+      {
+        "variant": 22,
+        "seed": 71022
+      }
+    ],
+    [
+      {
+        "variant": 23,
+        "seed": 72023
+      },
+      {
+        "variant": 24,
+        "seed": 72024
+      }
+    ],
+    [
+      {
+        "variant": 26,
+        "seed": 73026
+      },
+      {
+        "variant": 27,
+        "seed": 73027
+      }
+    ],
+    [
+      {
+        "variant": 28,
+        "seed": 74028
+      },
+      {
+        "variant": 29,
+        "seed": 74029
+      }
+    ],
+    [
+      {
+        "variant": 30,
+        "seed": 75030
+      },
+      {
+        "variant": 31,
+        "seed": 75031
+      }
+    ]
+  ],
+  "cycles": 5,
+  "width": 8,
+  "states": 5,
+  "structuralStates": 2,
+  "epochs": 2,
+  "minutes": 35,
+  "processSeconds": 165,
+  "warmStart": true,
+  "minComponents": 2,
+  "minStarts": 8
+}

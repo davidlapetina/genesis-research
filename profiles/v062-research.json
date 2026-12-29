@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "track": "B-mathematical-transfer",
+  "recipeOrder": ["BINARY", "CONDITIONAL", "CROSS_PAIR", "PAYLOAD"],
+  "reservation": {
+    "train": {"firstFamily": 6210, "count": 24},
+    "validation": {"firstFamily": 6240, "count": 12},
+    "evaluation": {"firstFamily": 6260, "count": 4},
+    "test": {"firstFamily": 6270, "count": 4}
+  },
+  "seedStart": 6205000,
+  "seedStride": 103,
+  "stages": 4,
+  "collector": {"commandSeconds": 90, "javaHeapMiB": 256, "leanRssMiB": 1024, "storageMiB": 128, "conjecturesPerPhase": 6},
+  "observations": {"exhaustiveThrough": 5, "sampleAbove": 4, "salt": 6204821},
+  "objectiveA": {"symbolicWork": 384, "finiteMillis": 50, "nativeMillis": 8000, "maxInvestigationsPerDecision": 1},
+  "objectiveB": {"states": 32, "work": 4096, "path": 64, "exhaustiveThrough": 4, "sampleAbove": 4},
+  "opportunity": {
+    "conjectureTrain": 100, "conjectureValidation": 30, "conjectureDistinctTrain": 24, "conjectureDistinctValidation": 8,
+    "strategyTrain": 20, "strategyValidation": 8, "strategyDistinctTrain": 12, "strategyDistinctValidation": 4,
+    "recipesPerRole": 2
+  },
+  "classification": {
+    "informative": "At least one Lean-verified useful, nonredundant target and at least one investigated unsuccessful alternative in that frontier under the same allocation. Unknown, censored and unexecuted alternatives do not count as negative outcomes.",
+    "identity": "Definition-body-sensitive structural target keys normalize generated names and equality orientation. Group equal menus and shared target keys. Quarantine cross-role exact target collisions and previously exposed targets; report connected components separately. Recipe overlap can support Track B only after target and exposure audit.",
+    "utility": "A verified nondefinitional ordinary property absent from the known context and previously credited pool. Record structural relationships separately; later reuse requires a distinct checked continuation."
+  },
+  "training": {
+    "seed": 6209301, "epochs": 12, "width": 32,
+    "authorization": "One bounded research-only campaign requires the respective opportunity threshold, a qualified Track B target/exposure audit, and a sealed untouched evaluation manifest. Strict independence and production promotion gates are unchanged."
+  }
+}

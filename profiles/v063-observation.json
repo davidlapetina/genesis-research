@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "families": [
+    {"id":6310,"role":"train","seed":630041,"lower":["","","S","SS","U"],"upper":["","","PS","S","SP"]},
+    {"id":6311,"role":"train","seed":630053,"lower":["","","SS","SSS"],"upper":["","","PSS","UP","S"]},
+    {"id":6312,"role":"train","seed":630067,"lower":["","","U","SU"],"upper":["","","SSP","P","SS"]},
+    {"id":6313,"role":"train","seed":630077,"lower":["","","S","US","SSS"],"upper":["","","SPP","US","P"]},
+    {"id":6314,"role":"train","seed":630089,"lower":["","","","S","SUU"],"upper":["","","UPS","S","PP"]},
+    {"id":6315,"role":"train","seed":630101,"lower":["","","SUS","U","SS"],"upper":["","","PSP","P","SSS"]},
+    {"id":6340,"role":"validation","seed":630401,"lower":["","","SSU","S","U"],"upper":["","","SPS","UU","S"]},
+    {"id":6341,"role":"validation","seed":630413,"lower":["","","USS","S","UU"],"upper":["","","UUS","SS","PP"]},
+    {"id":6342,"role":"validation","seed":630427,"lower":["","","SU","S","USU"],"upper":["","","SPU","S","UPP"]},
+    {"id":6370,"role":"test","seed":630701,"lower":["","","S","SSU","UU"],"upper":["","","PUS","UP","SS"]},
+    {"id":6371,"role":"test","seed":630713,"lower":["","","UUS","SS","U"],"upper":["","","USP","P","SPS"]},
+    {"id":6372,"role":"test","seed":630727,"lower":["","","SU","SSU","UU"],"upper":["","","SSU","SP","P"]}
+  ],
+  "generation": {
+    "nodes": 7, "depth": 4, "calls": 3, "maxVariables": 2, "terms": 540, "perRootPerSize": 28,
+    "generationWork": 90000, "recursionDepth": 40, "valueNodes": 96, "cacheEntries": 4096,
+    "evaluationWork": 220000, "valueDepth": 3, "valuesPerSort": 16, "discoveryInputs": 4,
+    "challengeInputs": 12, "representatives": 7, "pairs": 48, "offers": 8, "frontierMillis": 2500
+  },
+  "investigation": {"proofWork":384,"nativeMillis":8000,"exhaustiveThrough":5,"sampleAbove":5,"salt":6302718},
+  "readiness": {"train":100,"validation":30,"distinctTrain":24,"distinctValidation":8,"lineagesPerRole":2,
+                "developmentTrain":6,"developmentCheck":1,"developmentCheckFamily":6315,"developmentEpochs":4,
+                "developmentSeed":6309301},
+  "scope": "Bounded three-arm feasibility. A and B share a base prefix. C extends that prefix with a registered typed construction schedule. The primary learning arm is C. Test targets are sealed without formal target investigations.",
+  "competition": "At least one independently Lean-verified nondefinitional conjecture and one bounded unresolved conjecture from the same screened, observationally plausible frontier. Counterexamples never qualify.",
+  "identity": "Definition-body-sensitive structural target keys plus transitive normalized operation bodies. Equal target keys or shared operation ancestry across roles quarantine the affected offers. Generic inference and foundational constructors may be shared. This does not certify semantic inequivalence.",
+  "productionPromotion": false
+}

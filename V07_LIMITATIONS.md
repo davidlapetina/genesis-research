@@ -1,0 +1,11 @@
+# v0.7 limitations
+
+- The result is a bounded equational result over generated recursive operations and one fixed symbolic prover. It says nothing about mathematical impossibility, completeness, broad mathematical originality or general theorem proving.
+- The corpus can improve the fixed engine. The run does not show neural invention or autonomous weight improvement. The frozen v0.6.6 unconditional control is not a goal-conditioned inventor.
+- The term and operation ancestry screens catch a useful class of overlaps but do not decide semantics. The coarse graph deliberately flags many structurally similar cases. The observed 85% cross-role risk is enough to close the gate, not evidence that 85% are interchangeable theorems.
+- Local proof frames retain assumptions and induction hypotheses. Promoted helpers must be proved under their own current statement. The initial symbolic inventor focuses on unconditional one- or two-binder equalities, uses the observed branch expressions, and does not synthesize arbitrary dependent or conditional propositions.
+- The trace projection samples what the existing deterministic prover reached. It does not store a saturation graph, complete enumeration of future rewrites, or proof of impossibility when no connector is found. Compact typed anti-unification and parameter introduction are bounded hypotheses.
+- Direct generalizations and indirect connectors both have Lean-backed interventions. The direct class can do little more than expose a useful substitution pattern, so the report separates it. Candidate finite mismatches are sampling results. The native negation path must stay inside the unchanged dependency allowlist.
+- The end-to-end proposal arm spent about 3.9 times the direct proof work and made many more native submissions while solving more goals. Improvements after the lemma is present do not imply net time savings after discovery costs.
+- The downstream probe repeated already exposed development goals in the same family. Only one of 18 trials enabled another goal. This establishes one level of verified reuse, with no evidence of longer chains or genuinely cross-family gains.
+- The development-only paired intervals describe the 18 enrolled contexts and fixed seeds. No masked model comparison or final-test estimate is available. The final-test and production gates stayed closed.

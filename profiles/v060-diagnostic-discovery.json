@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "familyReservations": {"601":"train","602":"validation","603":"train","604":"validation","651":"evaluation","652":"test"},
+  "activeFamilies": [601,602,603,604],
+  "seeds": {"601":6007013,"602":6007021,"603":6007031,"604":6007043,"651":6007511,"652":6007523},
+  "stages": 4,
+  "javaHeapMiB": 256,
+  "leanRssMiB": 1024,
+  "commandSeconds": 90,
+  "storageMiB": 128,
+  "budgets": {"types":1,"objects":4,"conjectures":3,"proofWork":384,"generalizations":1,"reuse":2,"sharedOffers":6,"executionPerState":2,"continuation":1},
+  "arms": {"I":"registered parameterized discovery grammar","J":"registered alternative signature grammar"},
+  "endpoints": ["all recorded frontiers", "all admissible ordinary property and follow-up claim offers"],
+  "baselineComparability": "Fixed discovery trajectories for development diagnostics; I and J are separate strata. Reserved families are seeds only, not qualified holdouts.",
+  "sampling": "601 and 602 use I; 603 and 604 use J. The diagnostic replays every admissible property offer and never changes the trajectory."
+}

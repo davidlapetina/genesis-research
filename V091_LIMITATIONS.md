@@ -1,0 +1,11 @@
+# v0.9.1 limitations
+
+- The observed gains are from one developmental proof-first lineage. All 18 tasks shared a training family and a generated operation fingerprint with new training contexts. Fresh statements after canonical screening can still admit related solutions.
+- The parser replays bounded prefixes and retains sibling obligations. It can classify the first detected type or applicability failure, but cannot infer a unique mathematical or modeling cause for a failed strategy.
+- The fixed-size input loses deep term and hypothesis details. Native Lean can check a finished program even when the learner representation aliases two states. A lower cross-entropy is not evidence that such ambiguities were resolved.
+- Search improvement outside this generator's families and operation ancestry is unmeasured. The direct solver and purely symbolic queue are bounded controls. Search states are comparable between queues, while symbolic proof work has its own units.
+- Program choices that time out or reach state and length limits remain censored. Typed progress and constructed witnesses do not by themselves prove propositions. The selected model supplied no complete corrected witness or unplanted proof in the fresh comparison.
+- The checkpoint selection panel had eight goals and two random initializations. The large proof-count gap between sampling and search is developmental. The representation and volume ablations do not identify a universal ranking of model inputs or quantities of data.
+- Independent Lean checks cover completed declarations and the selected closed subderivations. Open branches are checked by the Java typed interpreter and are never admitted as mathematical facts. The bounded prefix search does not share arbitrary semantically equivalent states.
+- Scientific track A supports a benefit within the registered mechanisms. It sampled three lineage clusters, contains only two Level 4 goals, and shares the underlying fold grammar with training. The cluster interval cannot establish transfer across mathematical domains. Track B is reserved with teacher verification and has no model outcomes. Track C has no qualified evaluation.
+- The auxiliary decay probe used a different scoped-example count and cannot isolate a regularization effect.

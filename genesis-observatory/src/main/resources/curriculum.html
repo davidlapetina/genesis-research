@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Genesis · Mathematical curriculum</title>
+<style>
+:root{color-scheme:light;--ink:#172a27;--line:#c8d6ce;--accent:#175f4f;--sub:#43554e}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f5f7f3;font:1rem/1.5 system-ui,sans-serif}
+main{width:min(72rem,100%);margin:auto;padding:2rem clamp(1rem,4vw,3rem)}header{border-bottom:1px solid var(--line);margin-bottom:1.75rem}h1{font-size:clamp(2rem,4vw,3.25rem);line-height:1.1;margin:.25rem 0}h2{font-size:1.4rem;margin-bottom:.3rem}.muted{color:var(--sub)}
+.controls,.facts,.graph{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}label{display:grid;font-size:.85rem}select{font:inherit;padding:.45rem;background:white;border:1px solid #718a81;border-radius:.3rem;color:var(--ink)}
+article,section.panel{background:white;border:1px solid var(--line);border-radius:.5rem;padding:1rem;margin:.75rem 0}.graph>div{flex:1;min-width:12rem;border-left:3px solid var(--accent);padding:.55rem;background:#edf5ee;overflow-wrap:anywhere}.facts span{background:#e5eee7;padding:.25rem .55rem;border-radius:.25rem}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:.45rem;border-bottom:1px solid var(--line)}.scroll{overflow-x:auto}summary{cursor:pointer}a{color:var(--accent);text-underline-offset:.18em}pre{white-space:pre-wrap;overflow-wrap:anywhere}code{overflow-wrap:anywhere}p{margin:.5rem 0 1rem}
+</style>
+<main><header><p class="muted">GENESIS OBSERVATORY / v0.7.1</p><h1>Mathematical curriculum</h1><p>Trace checked learning episodes and measure whether an acquired lemma helps a later target.</p></header>
+<section><h2>Generalization levels</h2><table><thead><tr><th>Track</th><th>Claim</th><th>Readiness</th></tr></thead><tbody id="levels"></tbody></table></section>
+<section><h2>Proof-first episodes</h2><div class="controls"><label>Role<select id="role"></select></label><label>Construction<select id="mechanism"></select></label><label>Intervention result<select id="status"></select></label></div><p id="count" role="status"></p><div id="episodes"></div></section>
+<section><h2>Unplanted target streams</h2><p class="muted">Direct portfolio and persistent symbolic invention start from the same knowledge and investigate the same targets.</p><div class="scroll"><table><thead><tr><th>Family</th><th>Targets</th><th>Direct solved</th><th>Memory solved</th><th>Direct work</th><th>Memory work</th><th>Acquisition work</th><th>Reused targets</th></tr></thead><tbody id="memory"></tbody></table></div><div id="transfers"></div></section>
+</main>
+<script id="data" type="application/json">/*CURRICULUM_DATA*/</script>
+<script>
+const data=JSON.parse(document.querySelector('#data').textContent)
+const by=id=>document.getElementById(id)
+function el(tag, text, parent){const node=document.createElement(tag);if(text!=null)node.textContent=text;if(parent)parent.append(node);return node}
+function row(values,parent){const tr=el('tr',null,parent);values.forEach(value=>el('td',value,tr))}
+function cert(trial,label,parent){if(!trial)return;const p=el('p',label+' · '+trial.status+' · '+trial.work+' work ',parent);if(trial.certificateHref){const link=el('a','Lean certificate',p);link.href=trial.certificateHref}}
+const roleData=data.summary.final
+row(['A','Within-mechanism',roleData.a_training_gate?'Training counts reached; prospective qualification pending':'Training gate not met'],by('levels'))
+row(['B','Compositional','Unqualified · reserved compounds'],by('levels'))
+row(['C','Strict transfer','Unqualified · original structural gate retained'],by('levels'))
+const filters={role:x=>x.role,mechanism:x=>x.descriptor.construction,status:x=>x.status}
+for(const [id,pick] of Object.entries(filters)){let input=by(id);el('option','All',input).value='';for(const choice of [...new Set(data.episodes.map(pick))].sort())el('option',choice,input);input.addEventListener('change',render)}
+function render(){
+  const parent=by('episodes');parent.replaceChildren()
+  const items=data.episodes.filter(x=>Object.entries(filters).every(([id,pick])=>!by(id).value||by(id).value===pick(x)))
+  by('count').textContent=items.length+' proof-first episodes'
+  for(const ep of items){
+    const card=el('article',null,parent)
+    el('h3',ep.family+' · '+ep.descriptor.construction,card)
+    const facts=el('div',null,card);facts.className='facts'
+    for(const fact of [ep.role,ep.status,'Depth '+ep.descriptor.depth,'Helper leaves '+ep.descriptor.nontrivialDependencyDepth])el('span',fact,facts)
+    const graph=el('div',null,card);graph.className='graph'
+    el('div','Visible verified corpus',graph);el('div','Withheld helper → '+ep.helperLabel,graph);el('div','Target → '+ep.targetLabel,graph)
+    const details=el('details',null,card)
+    el('summary','Proof obstacle and checked interventions',details)
+    if(ep.obstacle){
+      el('p',ep.obstacle.status+' · '+ep.obstacle.work+' work · '+ep.obstacle.remaining+' remaining',details)
+      for(const frame of ep.obstacle.frames)el('p',frame.disposition+' · '+(frame.constructor==null?'direct':'constructor '+frame.constructor)+' · '+(frame.residualLabel||frame.goalLabel)+' · '+frame.inductionHypotheses.length+' induction hypotheses',details)
+    }
+    for(const [key,label] of Object.entries({teaching:'Constructed target',without:'Withheld',portfolio:'Portfolio',acquisition:'Helper proved from visible corpus',with:'After adding helper',replay:'Independent replay'}))cert(ep[key],label,details)
+  }
+}
+render()
+for(const x of data.summary.memory)row([x.family,x.targets,...x.solved,...x.work,x.acquisitionAttemptWork,x.reused],by('memory'))
+for(const x of data.transfers){
+  const card=el('article',null,by('transfers'))
+  el('h3',x.family+' · '+x.target,card)
+  if(x.added!=null)el('p','Acquired helper c'+x.added,card)
+  if(x.reused.length)el('p',x.reused.map(a=>'c'+a).join(', ')+' → later target',card)
+  cert(x.withheld,'Withheld',card);cert(x.replay,'Replayed with memory',card)
+}
+</script>
+</html>

@@ -1,0 +1,7 @@
+# v0.9.2 hindsight learning
+
+Replay the failed search prefixes through the unchanged typed interpreter. Use only a completed scoped certificate, calculate its used hypotheses, reindex local references, close all remaining local assumptions and variables, and run independent Lean verification. Scoped proof positions in the proposed cut remain recoverable from the parent failed trace. The screen rejects duplicate statements and trivial candidates before supervised admission.
+
+Two cuts from unsuccessful target searches passed Lean, one from each acquisition stream. Each produced four informative token choices. Neither cut established its original full target. A qualification audit before outcome analysis found that both cuts retained one unused universal binder. The original filter removed unused assumptions but did not check universal variables. The eight positions therefore do not establish nontrivial novel hindsight experience.
+
+The exploratory hindsight checkpoint and results were preserved. Its proof-validation scores tied at steps 12 and 24, so its inclusion did not affect the shared choice of step 12. Its final outcome is excluded from evidence for hindsight-driven improvement. The current collector rejects vacuous binders before native submission. This correction did not trigger a new training round. [Qualification audit](runs/v092-expert/hindsight-qualification.json) · [Exploratory checkpoint](runs/v092-expert/update/hindsight-s12.json)

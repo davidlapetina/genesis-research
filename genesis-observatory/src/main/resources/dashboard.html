@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none';">
+<title>Genesis Observatory</title>
+<style>
+:root{color-scheme:light;--surface:#fff;--paper:#f2f4f3;--ink:#172b29;--muted:#4b625d;--line:#cbd6d1;--accent:#11654f}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header{background:#15352e;color:#fff;padding:1.75rem max(1.25rem,calc((100vw - 1200px)/2));border-bottom:5px solid #6dad93}
+header h1{font-size:clamp(1.65rem,4vw,2.7rem);font-weight:550;margin:0} header p{margin:.35rem 0 0;color:#d4e4dc}
+main{max-width:1230px;margin:auto;padding:1.2rem}nav{display:flex;gap:.45rem;flex-wrap:wrap;margin:1.15rem 0}
+button,select,input{font:inherit;color:inherit;background:#fff;border:1px solid var(--line);border-radius:.35rem;padding:.48rem .7rem}
+button{cursor:pointer}button[aria-selected=true],button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:white}
+:focus-visible{outline:2px solid #b05722;outline-offset:2px}
+.metric-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.65rem;margin:1rem 0}
+.metric{padding:.8rem;background:var(--surface);border:1px solid var(--line);border-radius:.45rem}
+.metric strong{display:block;font-size:1.65rem;font-weight:650}h2,h3{line-height:1.22}.work{display:grid;grid-template-columns:minmax(230px,1fr) minmax(0,2fr);gap:1rem}
+.list{max-height:70vh;overflow:auto;padding-right:.3rem}.list button,.lineage button{display:block;text-align:left;width:100%;margin-bottom:.25rem}
+.detail,.panel{background:var(--surface);padding:1rem;border:1px solid var(--line);border-radius:.45rem;min-width:0}
+#filters{display:flex;gap:.5rem;flex-wrap:wrap;margin:.6rem 0 1rem}#search{flex:1;min-width:10rem}code,pre{font:14px/1.55 ui-monospace,Menlo,monospace}
+pre{overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:#edf2ee;padding:.8rem;margin:.5rem 0}
+summary{cursor:pointer;font-weight:600;margin:.55rem 0}dl{display:grid;grid-template-columns:minmax(6rem,10rem) 1fr;gap:.25rem .55rem}dd{margin:0;overflow-wrap:anywhere}
+small,.quiet{color:var(--muted)}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:.45rem;border-bottom:1px solid var(--line);vertical-align:top}
+.lineage{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}.lineage div{min-width:0}.lineage button{overflow-wrap:anywhere}
+.diagram{position:relative;margin:1rem 0;padding:.6rem;min-height:8rem;border:1px solid var(--line);border-radius:.5rem;overflow:auto;background:#f4f8f6}
+.diagram-grid{position:relative;display:grid;grid-template-columns:1fr .8fr 1fr;gap:2.2rem;align-items:center;min-width:580px}
+.diagram-grid div{display:grid;gap:.35rem}.diagram button{position:relative;background:#fff;overflow-wrap:anywhere;font-size:.88rem}
+.diagram button[aria-pressed=true]{background:var(--accent);color:white}.diagram canvas{position:absolute;inset:0;pointer-events:none}
+.bar{background:#aacabd;height:.65rem;border-radius:.2rem;display:block;margin:.2rem 0 .4rem}h2{margin-top:0}
+@media(max-width:680px){.work,.lineage{grid-template-columns:1fr}.list{max-height:20rem}dl{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><h1>Genesis Observatory</h1><p>Verified discoveries, dependency lineage and policy history</p></header>
+<main>
+<label for="universe">Universe</label> <select id="universe"></select>
+<div id="metrics" class="metric-grid"></div>
+<nav id="tabs" aria-label="Report views" role="tablist"></nav>
+<section id="view" aria-live="polite"></section>
+</main>
+<script>
+'use strict';
+const data = /*PAYLOAD*/;
+let index=0, page='Discoveries', current='', query='', kind='', match='';
+const $=id=>document.getElementById(id);
+function tag(name,value,cls){const node=document.createElement(name);if(value!==undefined)node.textContent=String(value);if(cls)node.className=cls;return node;}
+function object(label,value){const d=tag('details');d.append(tag('summary',label),tag('pre',typeof value==='string'?value:JSON.stringify(value,null,2)));return d;}
+function pair(panel,label,value){if(value===undefined||value===null||value==='')return;panel.append(tag('dt',label),tag('dd',value));}
+function card(label,value){const d=tag('div',undefined,'metric');d.append(tag('strong',value??'—'),tag('span',label));return d;}
+function button(s,fn){const b=tag('button',s);b.type='button';b.onclick=fn;return b;}
+function inventory(){return data.universes[index]}
+function entries(){return new Map(inventory().entries.map(e=>[e.id,e]))}
+function link(id){const e=entries().get(id);return button(e?e.name:id,()=>{current=id;page='Lineage';render()});}
+function options(select,values){for(const [v,l] of values){const o=tag('option',l);o.value=v;select.append(o);}}
+function table(headers,rows){const t=tag('table');const h=tag('tr');headers.forEach(v=>h.append(tag('th',v)));t.append(h);rows.forEach(row=>{const r=tag('tr');row.forEach(v=>r.append(tag('td',v??'—')));t.append(r)});return t;}
+function header(u){
+ const m=u.metrics, verified=u.entries.filter(e=>e.verification==='VERIFIED');
+ $('metrics').replaceChildren(card('Definitions',m.definitions),card('Equality theorems',m.theorems),
+  card('Verified generalizations',verified.filter(x=>x.category==='GENERALIZATION').length),
+  card('Verified matches',verified.filter(x=>x.match?.status==='Formally verified equivalent').length),
+  card('Maximum dependency depth',m.maxDependencyDepth));
+}
+function detail(e){
+ const p=tag('section',undefined,'detail');
+ if(!e){p.append(tag('h2','Select a discovery'));return p;}
+ p.append(tag('h2',e.name),tag('pre',e.notation),tag('h3','Interpretation'),
+   tag('p',e.interpretation??'Foundational declaration or kernel constant.','quiet'));
+ const d=tag('dl');pair(d,'Status',e.verification);pair(d,'Classification',e.domain);pair(d,'Proof strategy',e.proof);
+ pair(d,'Discovery epoch',e.epoch);pair(d,'Event',e.event);pair(d,'Recorded time',e.discoveredAt||'Unavailable for this export');
+ pair(d,'Dependency depth',e.depth);pair(d,'Existing mathematics',e.match?.status);
+ pair(d,'Interpretation',e.match?.operationMapping);p.append(d);
+ if(e.lean)p.append(object('Original Lean declaration',e.lean),object('Interpreted symbols',e.symbols),
+  object('Lean verification input',e.certificate),object('Verifier diagnostics',e.diagnostics),object('Dependency audit',e.audit));
+ if(e.retrieval?.length)p.append(object('Typed retrieval and bounded ablations',e.retrieval));
+ if(e.match?.status&&e.match.status!=='Not assessed'){
+  if(e.match.source?.startsWith('https://github.com/')){
+   const external=tag('a',e.match.identifier??'External declaration');
+   external.href=e.match.source;external.target='_blank';external.rel='noopener noreferrer';
+   const citation=tag('p');citation.append(external);p.append(citation);
+  }
+  p.append(object('External comparison evidence',e.match));
+ }
+ p.append(button('Trace lineage',()=>{current=e.id;page='Lineage';render()}));return p;
+}
+function diagram(e, backward, forward){
+ const panel=tag('div',undefined,'diagram'), grid=tag('div',undefined,'diagram-grid'), canvas=tag('canvas');
+ canvas.setAttribute('aria-hidden','true');panel.setAttribute('aria-label','Immediate dependency graph');
+ const before=tag('div'),center=tag('div'),after=tag('div');
+ const upstream=[...new Set(backward.get(e.id)??[])].slice(0,8), downstream=[...new Set(forward.get(e.id)??[])].slice(0,8);
+ const left=upstream.map(id=>link(id)),right=downstream.map(id=>link(id));
+ const root=link(e.id);root.setAttribute('aria-pressed','true');
+ before.append(...left);center.append(root);after.append(...right);grid.append(before,center,after);panel.append(canvas,grid);
+ if(typeof canvas.getContext==='function'&&typeof requestAnimationFrame==='function'){
+  const paint=()=>{
+   if(!panel.isConnected)return;
+   const bounds=panel.getBoundingClientRect(),ctx=canvas.getContext('2d');if(!ctx)return;
+   const width=panel.scrollWidth,height=panel.scrollHeight;canvas.width=width;canvas.height=height;
+   const point=(b,side)=>{const box=b.getBoundingClientRect();return [box[side]-bounds.left+panel.scrollLeft,box.top+box.height/2-bounds.top];};
+   const arrow=(dep,user)=>{
+    const [x,y]=point(dep,'right'),[a,b]=point(user,'left'),m=(x+a)/2;
+    ctx.beginPath();ctx.moveTo(x,y);ctx.bezierCurveTo(m,y,m,b,a,b);ctx.stroke();
+    ctx.beginPath();ctx.moveTo(a-6,b-4);ctx.lineTo(a,b);ctx.lineTo(a-6,b+4);ctx.stroke();
+   };
+   ctx.strokeStyle='#5e8b7b';ctx.lineWidth=1.5;left.forEach(b=>arrow(b,root));right.forEach(b=>arrow(root,b));
+  };
+  requestAnimationFrame(paint);
+  if(typeof ResizeObserver==='function'){const observer=new ResizeObserver(()=>{if(panel.isConnected)paint();else observer.disconnect();});observer.observe(panel);}
+ }
+ return panel;
+}
+function discoveries(u){
+ const outer=tag('div'), filters=tag('div'), work=tag('div',undefined,'work'), list=tag('div',undefined,'list'), detailBox=tag('div');
+ filters.id='filters'; const search=tag('input');search.id='search';search.type='search';search.placeholder='Search declarations, notation or interpretation';search.setAttribute('aria-label','Search discoveries');search.value=query;
+ const kinds=tag('select');kinds.setAttribute('aria-label','Declaration kind');options(kinds,[['','All declaration kinds'],...[...new Set(u.entries.map(e=>e.kind))].sort().map(v=>[v,v])]);kinds.value=kind;
+ const statuses=tag('select');statuses.setAttribute('aria-label','External comparison status');options(statuses,[['','All comparison statuses'],...[...new Set(u.entries.map(e=>e.match?.status??'Not assessed'))].sort().map(v=>[v,v])]);statuses.value=match;
+ filters.append(search,kinds,statuses);outer.append(filters,work);work.append(list,detailBox);
+ function update(){
+  const q=query.toLowerCase(), filtered=u.entries.filter(e=>(!kind||kind===e.kind)&&(!match||match===(e.match?.status??'Not assessed'))&&
+    [e.name,e.notation,e.interpretation,e.domain,e.match?.identifier].join(' ').toLowerCase().includes(q));
+  if(!filtered.some(e=>e.id===current))current=filtered[0]?.id??'';
+  list.replaceChildren();if(!filtered.length)list.append(tag('p','No declarations match these filters.'));
+  for(const e of filtered){const b=button(e.name+' · '+e.kind,()=>{current=e.id;update()});
+   b.setAttribute('aria-pressed',String(current===e.id));list.append(b);}
+  detailBox.replaceChildren(detail(entries().get(current)));
+ }
+ search.oninput=()=>{query=search.value;update()};kinds.onchange=()=>{kind=kinds.value;update()};statuses.onchange=()=>{match=statuses.value;update()};update();return outer;
+}
+function lineage(u){
+ const p=tag('section',undefined,'panel'), e=entries().get(current)??u.entries.find(x=>x.verification==='VERIFIED');
+ if(!e){p.append(tag('p','No verified declarations yet.'));return p;}
+ p.append(tag('h2',e.name),tag('pre',e.notation));
+ const select=tag('select');select.setAttribute('aria-label','Lineage root');options(select,u.entries.map(x=>[x.id,x.name]));select.value=e.id;
+ select.onchange=()=>{current=select.value;render()};p.append(select);
+ const forward=new Map(), backward=new Map();
+ for(const x of u.edges){if(!forward.has(x.to))forward.set(x.to,[]);if(!backward.has(x.from))backward.set(x.from,[]);
+   forward.get(x.to).push(x.from);backward.get(x.from).push(x.to);}
+ p.append(diagram(e,backward,forward));
+ const columns=tag('div',undefined,'lineage');
+ for(const [title,edges] of [['Upstream dependencies',backward],['Downstream discoveries',forward]]){
+  const column=tag('div');column.append(tag('h3',title));columns.append(column);
+  const visited=new Set([e.id]);let level=[e.id], depth=0;
+  while(level.length){const next=[];for(const value of level)for(const edge of edges.get(value)??[]){if(!visited.has(edge)){visited.add(edge);next.push(edge);}}
+    if(next.length){column.append(tag('p','Distance '+(++depth),'quiet'));next.forEach(id=>column.append(link(id)));}
+    level=next;
+  }
+  if(depth===0)column.append(tag('p','No edges in this direction.'));
+ }
+ p.append(columns);
+ if(e.transitive?.length){const d=tag('details');d.append(tag('summary','Transitive Lean dependency audit'));e.transitive.forEach(id=>d.append(link(id)));p.append(d);}
+ if(e.reuse?.length){const d=tag('details');d.append(tag('summary','Audited reuse recorded by the engine'));e.reuse.forEach(id=>d.append(link(id)));p.append(d);}
+ return p;
+}
+function evolution(u){
+ const p=tag('section',undefined,'panel');p.append(tag('h2','Discovery chronology'));
+ const levels=Object.entries(u.timeline),max=Math.max(1,...levels.map(a=>a[1]));
+ for(const [epoch,count] of levels){const row=tag('div');const bar=tag('span',undefined,'bar');bar.style.width=(100*count/max)+'%';
+  row.append(tag('span','Epoch '+epoch+' · '+count+' verified declarations'),bar);p.append(row);}
+ const domains=new Map();u.entries.filter(e=>e.verification==='VERIFIED').forEach(e=>domains.set(e.domain,(domains.get(e.domain)??0)+1));
+ p.append(tag('h3','Interpreted coverage'),table(['Domain','Verified declarations'],[...domains]),
+   tag('h3','Rediscovery timeline'),table(['Epoch','Declaration','External result'],
+    u.entries.filter(e=>e.match?.status==='Formally verified equivalent').map(e=>[e.epoch,e.name,e.match.identifier])),
+   object('Proof and corpus compression',u.compression),object('Influential declarations',u.influential),
+   object('Structural and proof measurements',u.metrics),
+   tag('h3','Independent universe comparison'),table(['Universe','Definitions','Theorems','Mean expression size','Depth'],data.universes.map(x=>
+    [x.id.slice(0,8),x.metrics.definitions,x.metrics.theorems,x.metrics.meanVerifiedExpressionNodes,x.metrics.maxDependencyDepth])));
+ const typed=u.entries.filter(e=>e.expressionNodes!==undefined);
+ if(typed.length)p.append(tag('h3','Generated structures and certified reuse'),
+   table(['Epoch','Declaration','Category','Expression nodes','Proof method'],
+     typed.map(e=>[e.epoch,e.name,e.domain,e.expressionNodes,e.proof])));
+ if(u.redundant?.length)p.append(object('Redundancy decisions (no separate admission)',u.redundant));
+ if(data.cycle.arms)p.append(object('Controlled experiments and resource measurements',data.cycle.arms));
+ return p;
+}
+function structuralStudy(){
+ const study=data.cycle.structuralStudy;
+ const p=tag('section',undefined,'panel');
+ p.append(tag('h2','Structural research'),
+   tag('p','Counts describe the registered bounded action sets. An unexecuted offer has an unknown outcome.'));
+ p.append(table(['Arm','Family','Productive states','Empty states','Checked properties','Executed offers','Wall seconds'],
+   study.runs.map(r=>[r.arm,r.family,r.productive+' / '+r.states.length,r.empty,r.nonredundant,r.executed,r.seconds.toFixed(2)])));
+ p.append(tag('h3','Abstract statements and applications'));
+ for(const item of study.certificates){
+  p.append(tag('h4',item.title),tag('pre',item.statement),object('Exact verification inputs and withholding outcome',item.evidence));
+ }
+ const details=tag('details');details.append(tag('summary','Individual state frontiers and negative outcomes'),
+   table(['Arm','Family','Stage','Phase','Offered','Admissible','Executed','Verified properties','Unresolved','Counterexamples','Productive alternatives'],
+     study.runs.flatMap(r=>r.states.map(x=>[r.arm,r.family,x.stage,x.phase,x.offered,x.admissible,x.executed,
+       x.nonredundantVerifiedProperty,x.unresolved,x.counterexamples,x.productiveAlternatives]))));
+ p.append(details,object('Family reservations and observed components',study.isolation),object('Historical baseline context',study.baselines));
+ if(study.failures?.length)p.append(object('Incomplete runs',study.failures));
+ return p;
+}
+function readiness(){
+ const e=data.cycle.readiness,p=tag('section',undefined,'panel');
+ p.append(tag('h2','Learning readiness'),
+   tag('p','Family reservations are prospective. The sealed evaluation and test families have no collected outcomes.'));
+ const roles=['train','validation','evaluation','test'];
+ p.append(table(['Track',...roles,'Evaluation decision'],Object.entries(e.tracks).map(([name,value])=>
+   [name,...roles.map(role=>value.singleRoleProspects[role]??0),e.recommendations[name]])));
+ p.append(object('Reasons each track is blocked',e.tracks),
+   object('Historical family overlap evidence',e.collapse),object('Replayed action coverage',e.dataset));
+ p.append(tag('h3','Symbolic resource comparisons'),
+   table(['Family','Arm','Resource cap','Decisions','Proof steps','Lean checks','Scored properties','Wall s','Process status'],
+     e.trials.map(t=>[t.family,t.arm,t.mode,t.decisions??'Unknown',t.proofSteps??'Unknown',t.nativeCalls??'Unknown',
+       t.usefulProperties??'Unknown',t.wallSeconds?.toFixed(2),t.exit===0?'Complete':'Incomplete'])));
+ p.append(tag('h3','Matched abstraction withholding'),
+   table(['Family','Proof-step cap','Schema available','Steps','Status','Lean ms'],e.withholding.map(x=>
+    [x.family,x.limit,x.schemaAvailable?'Yes':'No',x.steps,x.nativeReceipt?.decision?.status??'Unresolved',
+      x.nativeReceipt?.elapsedMillis??'No submission'])));
+ for(const witness of e.certificates){
+   const info=tag('details');info.append(tag('summary','Checked proof · family '+witness.family+' · cap '+witness.cap+
+      (witness.arm?' · with schema':' · withhold schema')),tag('pre',witness.statementAndProof),
+      object('Native proof and dependency evidence', {sha256:witness.sha256,source:witness.source,audit:witness.native,
+       origin:'Symbolic historical replay', abstraction:witness.arm?'Observed statement with template proof':'Ordinary typed search'}));
+   p.append(info);
+ }
+ return p;
+}
+function curriculumLearning(){
+ const c=data.cycle.curriculumLearning,p=tag("section",undefined,"panel");
+ p.append(tag("h2","Curriculum proof learning"),
+   tag("p","These reasoning exercises have independently checked reference proofs. They are separate from autonomous discoveries."));
+ p.append(tag("h3",c.track),table(["Policy","Starts","Lean-verified proofs","Known action runs","Proof actions"],
+   Object.entries(c.summary).map(([m,r])=>[m,r.starts,r.verified,r.measuredStepRuns,r.proofActions])),
+   object("Results by sealed group",c.byGroup),object("Results by reference depth",c.byDifficulty));
+ const methods=["linear","typed"];
+ p.append(tag("h3","Validation progression"),table(["Model","Epoch","Validation ranking correct","Informative decisions","Pairwise loss"],
+   methods.flatMap(m=>c.curve[m].curve.map(e=>[m,e.epoch,e.validationCorrect,e.validationStates,e.validationLoss.toFixed(4)]))));
+ p.append(object("Generated context and overlap audit",c.exposure),object("Autonomous discovery bridge",c.bridge.enrollment));
+ for(const row of c.examples){
+  const d=tag("details");d.append(tag("summary",row.task+" · Lean-verified model-guided proof"),
+   tag("p",row.origin),tag("pre",row.statementAndProof),object("Checked reference status and final dependencies",
+   {referenceLeanChecked:row.referenceLeanChecked,referenceProofShown:false,audit:row.audit,artifact:row.source}));p.append(d);
+ }
+ return p;
+}
+function integrity(u){
+ const p=tag('section',undefined,'panel');p.append(tag('h2','Scientific integrity'),
+  tag('p','The Observatory reads exported evidence. Machine interpretations and structural matches are hypotheses for human review. Unmatched declarations have no assigned novelty.'),
+  object('Foundation, verifier and toolchain',u.toolchain),object('Snapshot and corpus hashes',{snapshot:u.snapshot,corpusSha256:u.corpusSha256}),
+  object('External comparison provenance',u.external??{status:'Not assessed'}),
+  object('Dataset isolation and promotion evidence',data.cycle.integrity??data.cycle.decision??{status:'Unavailable in this snapshot'}));return p;
+}
+function learning(){const p=tag('section',undefined,'panel');p.append(tag('h2','Policy and learning history'));
+ if(!Object.keys(data.cycle).length)p.append(tag('p','This corpus export predates the autonomous cycle metadata.'));
+ else p.append(object('Current policy and promotion record',data.cycle.decision??data.cycle),object('Training, validation and evaluation',data.cycle));return p;}
+function render(){const u=inventory();header(u);$('tabs').replaceChildren();for(const name of ['Discoveries','Lineage','Mathematics',
+ ...(data.cycle.structuralStudy?['Structural research']:[]),...(data.cycle.readiness?['Learning readiness']:[]),...(data.cycle.curriculumLearning?['Curriculum learning']:[]),'AI evolution','Integrity']){
+ const b=button(name,()=>{page=name;render()});b.setAttribute('role','tab');b.setAttribute('aria-selected',String(page===name));$('tabs').append(b);}
+ $('view').replaceChildren(page==='Discoveries'?discoveries(u):page==='Lineage'?lineage(u):page==='Mathematics'?evolution(u):page==='Structural research'?structuralStudy():page==='Learning readiness'?readiness():page==='Curriculum learning'?curriculumLearning():page==='AI evolution'?learning():integrity(u));}
+options($('universe'),data.universes.map((u,i)=>[i,u.id.slice(0,8)+' · '+u.snapshot.slice(0,10)]));
+$('universe').onchange=()=>{index=Number($('universe').value);current='';query='';kind='';match='';render();};render();
+</script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registeredAfter": "Teacher-only reserve construction and developmental method calibration, before any scientific scoring",
+  "track": "A within-mechanism",
+  "arms": ["direct", "frozen-v09", "improved", "incremental", "guided", "symbolic", "hybrid"],
+  "minDistinctTargets": 30,
+  "minSeedLineages": 3,
+  "wallMillis": 1600,
+  "prefixStates": 768,
+  "maxSubmissions": 4,
+  "maxTokens": 96,
+  "hybridDirectWallPercent": 40,
+  "primaryComparison": "guided and hybrid each against the best observed symbolic arm, with ties favoring the existing direct control",
+  "inference": "enumerate the ordered seed-cluster bootstrap, resampling three clusters with replacement, and report a percentile 95% difference interval and exact paired sign test. A directional improvement requires interval lower bound above zero and two-sided sign p at most 0.025 per contrast.",
+  "unseenComposition": "Reserve teacher proofs only. The analogous corrected developmental witness lane had no closures in any matched arm, so this harder composition remains unopened under the floor-effect criterion.",
+  "strictTransfer": "Unqualified under shared mathematical construction and operation ancestry.",
+  "experienceUpdate": "Requires validated learned acquisitions from a separate unplanted collection and a qualified benefit. Benchmark targets are reserved exclusively for evaluation."
+}

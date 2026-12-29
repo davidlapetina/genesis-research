@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "scope": "Development only. Historical fixtures and diagnostic outcomes are ineligible for training.",
+  "minimumForNewTraining": {"distinctGoalFingerprints":12,"grammarArmsWithUsefulCompetition":2},
+  "fingerprint": "v0.6 structural-risk fingerprint of original target, reported with a supplementary signature-sensitive count",
+  "qualifyingDecision": "A non-duplicate original goal with distinct successor obligations and at least one independently Lean-verified complete continuation and another considered but unresolved or measurably more expensive under the same bounded continuation search. Pure reduction order, proof-equivalent actions and duplicate restatements are excluded.",
+  "limits": {"maxActionsPerPath":64,"probeStatesPerGoal":32,"searchStatesPerContinuation":32,"searchWorkPerProbe":4096,"symbolicProofWork":384,"nativeMillisPerBatch":10000,"replayWorkPerMenu":4096},
+  "authorization": "Passing the opportunity floor would still require an audited train/validation readiness protocol and an independently sealed prospective evaluation before training."
+}

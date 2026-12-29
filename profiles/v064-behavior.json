@@ -1,0 +1,24 @@
+{
+  "version":1,
+  "reference":"v0.6.3 observational B",
+  "families":[
+    {"id":6410,"role":"train","seed":640041,"lower":["","","","SS","U"],"upper":["","","PS","SP","SU"]},
+    {"id":6411,"role":"train","seed":640053,"lower":["","","","SSS","S"],"upper":["","","PSS","S","UP"]},
+    {"id":6412,"role":"train","seed":640067,"lower":["","","","SU","US"],"upper":["","","SSP","SS","P"]},
+    {"id":6413,"role":"train","seed":640077,"lower":["","","","US","SSU"],"upper":["","","SPP","P","US"]},
+    {"id":6414,"role":"train","seed":640089,"lower":["","","","SUU","SS"],"upper":["","","UPS","PP","S"]},
+    {"id":6415,"role":"train","seed":640101,"lower":["","","","SUS","U"],"upper":["","","PSP","SSS","P"]},
+    {"id":6440,"role":"validation","seed":640401,"lower":["","","","SSU","UU"],"upper":["","","SPS","UU","S"]},
+    {"id":6441,"role":"validation","seed":640413,"lower":["","","","USS","SU"],"upper":["","","UUS","SS","PP"]},
+    {"id":6442,"role":"validation","seed":640427,"lower":["","","","USU","S"],"upper":["","","SPU","S","UPP"]},
+    {"id":6470,"role":"test","seed":640701,"lower":["","","","US","SUU"],"upper":["","","PUS","UP","SS"]},
+    {"id":6471,"role":"test","seed":640713,"lower":["","","","UUS","S"],"upper":["","","USP","P","SPS"]},
+    {"id":6472,"role":"test","seed":640727,"lower":["","","","SU","USS"],"upper":["","","SSU","SP","P"]}
+  ],
+  "construction":{"candidatesPerSlot":4,"slots":6,"exploreSlot":4,"panelDiscovery":6,"panelChallenge":16,"evaluationWork":40000},
+  "proof":{"work":384,"investigationsPerContextArm":12,"nativeMillis":8000,"salt":6402718},
+  "readiness":{"rankingTrain":100,"rankingValidation":30,"pointTrain":60,"pointValidation":30,"validationGroups":5,
+    "testGroups":3,"minimumEachCompletionLabel":8,"minimumCompletedCosts":16,"minimumExhaustedCosts":4,
+    "developmentEpochs":4,"developmentSeed":6409301,"checkFamilies":[6414,6415]},
+  "scope":"Bounded pilot, with pointwise group requirements for a larger scientific campaign. A/B retain band menus under context-wide sampling; C/D choose one menu per context. Unknown outcomes are censored. Exact repeats share one investigation within an arm/context."
+}

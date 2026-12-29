@@ -1,0 +1,105 @@
+{
+  "version": 3,
+  "seeds": [
+    0
+  ],
+  "epochs": 2,
+  "heapMiB": 256,
+  "leanMiB": 1024,
+  "processSeconds": 90,
+  "storageMiBPerRun": 128,
+  "structuralOfferCap": 10,
+  "arms": {
+    "I": {
+      "baseline": false,
+      "structuralLevel": 5,
+      "retrieval": false,
+      "redundancy": false,
+      "diversity": false,
+      "diversityMask": 0,
+      "variedStrategy": "structural control"
+    },
+    "J": {
+      "baseline": false,
+      "structuralLevel": 5,
+      "retrieval": false,
+      "redundancy": false,
+      "diversity": false,
+      "diversityMask": 1,
+      "variedStrategy": "typed signatures"
+    },
+    "K": {
+      "baseline": false,
+      "structuralLevel": 5,
+      "retrieval": false,
+      "redundancy": false,
+      "diversity": false,
+      "diversityMask": 2,
+      "variedStrategy": "fold branches"
+    },
+    "L": {
+      "baseline": false,
+      "structuralLevel": 5,
+      "retrieval": false,
+      "redundancy": false,
+      "diversity": false,
+      "diversityMask": 4,
+      "variedStrategy": "function arity"
+    },
+    "M": {
+      "baseline": false,
+      "structuralLevel": 5,
+      "retrieval": false,
+      "redundancy": false,
+      "diversity": false,
+      "diversityMask": 8,
+      "variedStrategy": "composition"
+    },
+    "N": {
+      "baseline": false,
+      "structuralLevel": 5,
+      "retrieval": false,
+      "redundancy": false,
+      "diversity": false,
+      "diversityMask": 16,
+      "variedStrategy": "cross-carrier maps"
+    },
+    "O": {
+      "baseline": false,
+      "structuralLevel": 5,
+      "retrieval": false,
+      "redundancy": false,
+      "diversity": false,
+      "diversityMask": 32,
+      "variedStrategy": "relation witnesses earlier"
+    },
+    "P": {
+      "baseline": false,
+      "structuralLevel": 5,
+      "retrieval": false,
+      "redundancy": false,
+      "diversity": false,
+      "diversityMask": 64,
+      "variedStrategy": "reuse-enabled contexts earlier"
+    }
+  },
+  "selection": "Single-seed one-factor screening for mechanism diagnosis. Keep every planned frontier and allocate the same per-epoch caps. No model selection or hypothesis test.",
+  "endpoints": [
+    "all planned epoch frontiers",
+    "verified typed theorems",
+    "cross-category redundancy",
+    "bounded enabling",
+    "end-to-end time",
+    "Lean and restoration cost",
+    "peak heap and disk size"
+  ],
+  "searchProfileOverrides": {
+    "budget": {
+      "terms": 160,
+      "candidatesPerRound": 15,
+      "proofsPerRound": 1,
+      "runMillis": 30000
+    },
+    "definitionProposals": 64
+  }
+}

@@ -1,0 +1,50 @@
+# Genesis v0.27 scientific validation
+
+**Decision. STOP this execution at confirmation calibration. Pivot the benchmark before reconsidering cumulative acquisition.** The frozen symbolic portfolio verified 8 of 9 confirmation goals (88.9%), above the registered 70% ceiling. Its calibration tuning result was 7 of 11 (63.6%). The experiment collected no prospective procedure or transfer outcomes. This closure concerns measurement headroom and leaves cumulative reasoning acquisition untested.
+
+The [parent registration](V027_PROSPECTIVE_REGISTRATION.md) incorporates the owner's independent-review requirements. The [calibration docket](V027_CALIBRATION_REGISTRATION.md) gives the fixed programs, budgets and comparator selection rule. Both were checksummed before execution against repository revision `2b07e9a` plus the manifested v0.27 changes. The executable rechecked the protocol and docket digests before materializing any targets. All run artifacts live under new v0.27 paths.
+
+## What ran
+
+An initial engineering run verified scoped transport through two separate hypotheses, then stopped because the supplied older recursive witness trajectory did not close in the fixture's single-induction script. This was an engineering-fixture failure. There were no coverage attempts. A fresh manifest was frozen for one correction before coverage was opened. It used the already registered unary scaling rule to check witness integration and retained the original recursive witness in the calibration docket. No target, seed, control, calibration threshold or resource limit changed. The [original attempt](runs/v027-calibration/evidence.sha256) is retained separately.
+
+The corrected run checked the one-unit computational bound, multiple pending obligations, and explicit proof production in the recursive, scoped and constructive fixtures. In the closed arithmetic probe the archived normalization path charged 11 units. The new opt-in bounded action charged one. Scoped splitting produced two obligations and closure required discharging both. Lean independently accepted all three positive fixture certificates. The default archived entry points retain their prior work semantics.
+
+The six fixed program recipes produced 20 distinct, independently verified calibration targets. Calibrated strong symbolic portfolios combined the existing rewrite and induction executor with typed interactive proof search in opposite orders, under the same wall and work allowance. Tuning used only the first trio and comparison used only the frozen winner on the second trio. Teacher certificates remained in the calibration feasibility docket and were never provided to the portfolios.
+
+| Partition | Portfolio | Wall cap | Verified | Unresolved | Resource-censored | Median verification share |
+|---|---|---:|---:|---:|---:|---:|
+| Tuning | Direct first | 3,200 ms | 7/11 | 2 | 2 | 15.2% |
+| Tuning | Interactive first | 3,200 ms | 7/11 | 3 | 1 | 15.4% |
+| Confirmation | Direct first, frozen | 3,200 ms | 8/9 | 1 | 0 | 15.4% |
+
+The tuning portfolios solved the same seven targets. The registered timing tie-break selected direct first at the lowest cap. The small timing difference can reflect runtime variation and supports no claim that the selected ordering is superior. Because confirmation failed, the higher registered caps were not opened. Across both trios the chosen control had both successes and unresolved or censored cases in each program group. That secondary check did not rescue the failed overall confirmation gate. The [machine-readable gate](runs/v027-calibration-checked/measurements/calibration-gate.json) records the automatic stop after 31 comparator attempts.
+
+## Blind spots supported by the calibration
+
+- **Construction difficulty depended on the mechanism.** The three construction cases in program 270016 were successive forms of a single unary scaling computation. All three closed with the existing interactive witness proposal and normalization path. They share an operand-selection pattern. The tree accumulator witness in the tuning trio hit the 4,096-work cap under the selected portfolio without reaching native verification. The two results jointly support separating local witness inversion from construction that requires useful acquired reasoning.
+- **The ceiling survives removing repeated unary variants.** Collapsing the three easy unary successes into one gives 6/7 on confirmation, a descriptive sensitivity check above the frozen ceiling. The two scoped transport goals in the confirmation group closed, and its tree recursion fixture was also directly tractable. The stronger coverage could reflect the fixed mix of mechanisms and programs as much as the three correlated witness cases. There are only three confirmation programs. This gives no precise estimate of performance for an independently sampled mathematical population.
+- **Passing a structural fingerprint does not establish practical independence.** The eligible program roster differed under numeric-chain erasure. Some targets within a program still differed only by applying the same proof mechanism more times. Across the two trios, the designated program groups also contained different mixtures of goal types. This weakens family-level interpretation. The study investigated calibration across different programs, with no transfer of any acquired procedures.
+- **Some resource limits were felt in search, while successful runs were dominated by verification.** The two work-censored tuning targets under the selected portfolio reached 4,096 charged units in under 15 ms without a verifier submission. In contrast, the confirmation attempts took 3.974 seconds in aggregate, 3.966 seconds of it in reported verification, and the one unresolved target did not reach Lean. This points to different bottlenecks for coverage and cost. A larger wall allowance would not establish better search coverage for the work-censored targets. A faster proof search would deliver little end-to-end benefit on these easy verified cases if native submissions dominated all costs. The logged work units count instrumented rewriting, induction and state work, with CPU and elapsed time as separate measures.
+- **An oracle shortfall was never measured.** The revised registration distinguishes missing bank coverage, procedure selection, typed instantiation or application, and resource exhaustion. The isolated diagnostic and bounded oracle arm were not opened at this gate. No result supports assigning the observed ceiling to an acquisition algorithm, the abstraction language, or an oracle limitation.
+
+## Claim decisions
+
+| Claim | Decision |
+|---|---|
+| Mathematical correctness of submitted calibration proofs | **Verified within the tested fragment.** Pinned Lean and dependency audit accepted all 20 feasibility roots and every counted completion. |
+| Scope-correct bounded execution in the three engineering fixtures | **Qualified for these fixtures.** |
+| Prospective executable reuse and selection benefit | **Untested.** Calibration did not qualify the comparison. |
+| Round-one acquisition enabling a distinct useful round-two acquisition | **Untested.** No procedure banks or prospective outcomes were opened. |
+| Increased proof coverage or equal-coverage end-to-end efficiency from acquisition | **Untested.** Both routes remain separately registered. |
+| Cross-program, cross-family transfer and learned self-improvement | **Untested.** Neither artifact transfer nor a weight update was performed. |
+
+## Reproduction and evidence
+
+Use fresh run names and `bash scripts/v027-calibration.sh freeze runs/v027-REPRODUCTION`, then `bash scripts/v027-calibration.sh run runs/v027-REPRODUCTION`. The current runner implements the calibration gate. Later stages are closed by the result and were not implemented or invoked. The report uses the fixed run and does not pool repeated executions. The [frozen inputs](runs/v027-calibration-checked/frozen-inputs.sha256), [calibration roster](runs/v027-calibration-checked/measurements/calibration-commitment.json), [selected control](runs/v027-calibration-checked/measurements/selected-control.json), [confirmation trial ledger](runs/v027-calibration-checked/measurements/calibration-controls/direct-first-3200-270014/score.json), [native evidence index](runs/v027-calibration-checked/native-evidence-index.json) and [evidence manifest](runs/v027-calibration-checked/evidence.sha256) record the decision. SHA-256 verification matched both manifests. The native index records 45 accepted roots across fixtures, feasibility and portfolio attempts, including repeat proofs of the same target across portfolios. All had empty axiom and forbidden-dependency lists.
+
+The corrected run reported 23.57 seconds elapsed, 17.44 seconds user CPU and 5.77 seconds system CPU. The output was about 1.3 MiB. The initial local Maven repository lacked the pinned compiler plugin. The calibration build used Java 21 and authenticated historical runtime jars, with pinned Lean 4.19.0 (commit `6caaee842e94`) for every mathematical check. The offline test command completed with 96 tests passing. To use a populated cache of your own, run `mvn -o -q -Dmaven.repo.local="$MAVEN_CACHE" test`. Historical decisions, checkpoints, and reserves were left intact.
+
+## Recommendation
+
+Pivot the **benchmark** before continuing the acquisition study. Develop a newly registered panel that balances hard and tractable proof mechanisms on each independent calibration program and screens for direct witness inversion and repeated proof recipes. Keep the symbolic controls strong. Use the already specified isolated diagnostic oracle to determine whether an eligible procedure can help on genuinely hard calibration goals before investing in procedure selection or mining. Require separate donor-to-destination experiments before making cross-program or cross-family transfer claims. The current gate stays closed. No further calibration or prospective campaign is authorized by this report.

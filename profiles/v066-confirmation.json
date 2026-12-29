@@ -1,0 +1,736 @@
+{
+  "version": 2,
+  "attempts": 160,
+  "proofs": 30,
+  "wallMillis": 50000,
+  "proofWork": 384,
+  "nativeMillis": 8000,
+  "modelSeed": 6609301,
+  "bootstrapEpochs": 20,
+  "adaptEpochs": 4,
+  "threshold": 0.2,
+  "families": [
+    {
+      "id": 6610,
+      "role": "adapt",
+      "seed": 412706775,
+      "lower": [
+        "",
+        "",
+        "SS",
+        "SU",
+        "UUS"
+      ],
+      "upper": [
+        "",
+        "",
+        "SS",
+        "SPP",
+        "PS"
+      ]
+    },
+    {
+      "id": 6611,
+      "role": "adapt",
+      "seed": 1484566900,
+      "lower": [
+        "",
+        "",
+        "UUS",
+        "U",
+        "SU"
+      ],
+      "upper": [
+        "",
+        "",
+        "SS",
+        "PSS",
+        "UP"
+      ]
+    },
+    {
+      "id": 6612,
+      "role": "adapt",
+      "seed": 605097434,
+      "lower": [
+        "",
+        "",
+        "UUS",
+        "U",
+        "US"
+      ],
+      "upper": [
+        "",
+        "",
+        "UU",
+        "PPS",
+        "SP"
+      ]
+    },
+    {
+      "id": 6613,
+      "role": "adapt",
+      "seed": 1051858964,
+      "lower": [
+        "",
+        "",
+        "SUS",
+        "SU",
+        "SUU"
+      ],
+      "upper": [
+        "",
+        "",
+        "PSS",
+        "U",
+        "SPS"
+      ]
+    },
+    {
+      "id": 6614,
+      "role": "adapt",
+      "seed": 779314571,
+      "lower": [
+        "",
+        "",
+        "UUS",
+        "SUS",
+        "S"
+      ],
+      "upper": [
+        "",
+        "",
+        "US",
+        "PS",
+        "PP"
+      ]
+    },
+    {
+      "id": 6615,
+      "role": "adapt",
+      "seed": 2032275694,
+      "lower": [
+        "",
+        "",
+        "USU",
+        "SSS",
+        "SUS"
+      ],
+      "upper": [
+        "",
+        "",
+        "UU",
+        "SP",
+        "SU"
+      ]
+    },
+    {
+      "id": 6616,
+      "role": "adapt",
+      "seed": 227728824,
+      "lower": [
+        "",
+        "",
+        "SUU",
+        "UUS",
+        "SUS"
+      ],
+      "upper": [
+        "",
+        "",
+        "UU",
+        "PSS",
+        "PSU"
+      ]
+    },
+    {
+      "id": 6617,
+      "role": "adapt",
+      "seed": 1881157512,
+      "lower": [
+        "",
+        "",
+        "U",
+        "S",
+        "SS"
+      ],
+      "upper": [
+        "",
+        "",
+        "UU",
+        "SS",
+        "SP"
+      ]
+    },
+    {
+      "id": 6640,
+      "role": "validation",
+      "seed": 1171209369,
+      "lower": [
+        "",
+        "",
+        "SUS",
+        "U",
+        "UUS"
+      ],
+      "upper": [
+        "",
+        "",
+        "S",
+        "PPS",
+        "UP"
+      ]
+    },
+    {
+      "id": 6641,
+      "role": "validation",
+      "seed": 1132597613,
+      "lower": [
+        "",
+        "",
+        "SUU",
+        "UUS",
+        "S"
+      ],
+      "upper": [
+        "",
+        "",
+        "SS",
+        "PSS",
+        "U"
+      ]
+    },
+    {
+      "id": 6642,
+      "role": "validation",
+      "seed": 1803769977,
+      "lower": [
+        "",
+        "",
+        "U",
+        "USS",
+        "SU"
+      ],
+      "upper": [
+        "",
+        "",
+        "SP",
+        "UP",
+        "PSU"
+      ]
+    },
+    {
+      "id": 6643,
+      "role": "validation",
+      "seed": 1027216,
+      "lower": [
+        "",
+        "",
+        "UU",
+        "USS",
+        "SUU"
+      ],
+      "upper": [
+        "",
+        "",
+        "SP",
+        "PPS",
+        "UPS"
+      ]
+    },
+    {
+      "id": 6644,
+      "role": "validation",
+      "seed": 227604903,
+      "lower": [
+        "",
+        "",
+        "SU",
+        "US",
+        "U"
+      ],
+      "upper": [
+        "",
+        "",
+        "SS",
+        "S",
+        "PP"
+      ]
+    },
+    {
+      "id": 6645,
+      "role": "validation",
+      "seed": 1866319575,
+      "lower": [
+        "",
+        "",
+        "UUS",
+        "USS",
+        "UU"
+      ],
+      "upper": [
+        "",
+        "",
+        "U",
+        "PPS",
+        "P"
+      ]
+    },
+    {
+      "id": 6670,
+      "role": "test",
+      "seed": 1568323522,
+      "lower": [
+        "",
+        "",
+        "UUS",
+        "USU",
+        "S"
+      ],
+      "upper": [
+        "",
+        "",
+        "PP",
+        "P",
+        "PPS"
+      ]
+    },
+    {
+      "id": 6671,
+      "role": "test",
+      "seed": 759248994,
+      "lower": [
+        "",
+        "",
+        "SSU",
+        "SSS",
+        "USS"
+      ],
+      "upper": [
+        "",
+        "",
+        "P",
+        "PPS",
+        "U"
+      ]
+    },
+    {
+      "id": 6672,
+      "role": "test",
+      "seed": 1180959654,
+      "lower": [
+        "",
+        "",
+        "UU",
+        "UUS",
+        "USS"
+      ],
+      "upper": [
+        "",
+        "",
+        "SU",
+        "UPS",
+        "PU"
+      ]
+    },
+    {
+      "id": 6673,
+      "role": "test",
+      "seed": 133265366,
+      "lower": [
+        "",
+        "",
+        "SS",
+        "SSU",
+        "UUS"
+      ],
+      "upper": [
+        "",
+        "",
+        "SSP",
+        "PS",
+        "PPS"
+      ]
+    },
+    {
+      "id": 6674,
+      "role": "test",
+      "seed": 778801926,
+      "lower": [
+        "",
+        "",
+        "USS",
+        "S",
+        "US"
+      ],
+      "upper": [
+        "",
+        "",
+        "PPS",
+        "PS",
+        "PSS"
+      ]
+    },
+    {
+      "id": 6675,
+      "role": "test",
+      "seed": 929439814,
+      "lower": [
+        "",
+        "",
+        "S",
+        "SU",
+        "SS"
+      ],
+      "upper": [
+        "",
+        "",
+        "PPS",
+        "PS",
+        "UPS"
+      ]
+    },
+    {
+      "id": 6676,
+      "role": "test",
+      "seed": 1172728160,
+      "lower": [
+        "",
+        "",
+        "US",
+        "S",
+        "UU"
+      ],
+      "upper": [
+        "",
+        "",
+        "UP",
+        "S",
+        "SPS"
+      ]
+    },
+    {
+      "id": 6677,
+      "role": "test",
+      "seed": 1532896436,
+      "lower": [
+        "",
+        "",
+        "USU",
+        "SSS",
+        "U"
+      ],
+      "upper": [
+        "",
+        "",
+        "SP",
+        "UP",
+        "S"
+      ]
+    },
+    {
+      "id": 6678,
+      "role": "test",
+      "seed": 686185503,
+      "lower": [
+        "",
+        "",
+        "SUS",
+        "SUU",
+        "USU"
+      ],
+      "upper": [
+        "",
+        "",
+        "US",
+        "SPS",
+        "UPS"
+      ]
+    },
+    {
+      "id": 6679,
+      "role": "test",
+      "seed": 712668561,
+      "lower": [
+        "",
+        "",
+        "UU",
+        "SU",
+        "SSU"
+      ],
+      "upper": [
+        "",
+        "",
+        "US",
+        "UU",
+        "P"
+      ]
+    },
+    {
+      "id": 6680,
+      "role": "test",
+      "seed": 1301277743,
+      "lower": [
+        "",
+        "",
+        "SS",
+        "SUS",
+        "USS"
+      ],
+      "upper": [
+        "",
+        "",
+        "UU",
+        "U",
+        "PP"
+      ]
+    },
+    {
+      "id": 6681,
+      "role": "test",
+      "seed": 824904636,
+      "lower": [
+        "",
+        "",
+        "SSS",
+        "USS",
+        "SUU"
+      ],
+      "upper": [
+        "",
+        "",
+        "US",
+        "SS",
+        "U"
+      ]
+    },
+    {
+      "id": 6682,
+      "role": "test",
+      "seed": 1700769353,
+      "lower": [
+        "",
+        "",
+        "USU",
+        "SUU",
+        "U"
+      ],
+      "upper": [
+        "",
+        "",
+        "PP",
+        "S",
+        "P"
+      ]
+    },
+    {
+      "id": 6683,
+      "role": "test",
+      "seed": 962133691,
+      "lower": [
+        "",
+        "",
+        "USU",
+        "U",
+        "US"
+      ],
+      "upper": [
+        "",
+        "",
+        "SSP",
+        "SPP",
+        "P"
+      ]
+    },
+    {
+      "id": 6684,
+      "role": "test",
+      "seed": 53696593,
+      "lower": [
+        "",
+        "",
+        "U",
+        "USS",
+        "UU"
+      ],
+      "upper": [
+        "",
+        "",
+        "UPS",
+        "U",
+        "PU"
+      ]
+    },
+    {
+      "id": 6685,
+      "role": "test",
+      "seed": 89149716,
+      "lower": [
+        "",
+        "",
+        "S",
+        "US",
+        "UU"
+      ],
+      "upper": [
+        "",
+        "",
+        "US",
+        "PS",
+        "S"
+      ]
+    },
+    {
+      "id": 6686,
+      "role": "test",
+      "seed": 1624867748,
+      "lower": [
+        "",
+        "",
+        "U",
+        "UUS",
+        "S"
+      ],
+      "upper": [
+        "",
+        "",
+        "PSS",
+        "SPP",
+        "SPS"
+      ]
+    },
+    {
+      "id": 6687,
+      "role": "test",
+      "seed": 388828941,
+      "lower": [
+        "",
+        "",
+        "SS",
+        "U",
+        "US"
+      ],
+      "upper": [
+        "",
+        "",
+        "P",
+        "PP",
+        "SSP"
+      ]
+    },
+    {
+      "id": 6688,
+      "role": "test",
+      "seed": 1866418962,
+      "lower": [
+        "",
+        "",
+        "SUS",
+        "UU",
+        "SS"
+      ],
+      "upper": [
+        "",
+        "",
+        "S",
+        "UPS",
+        "US"
+      ]
+    },
+    {
+      "id": 6689,
+      "role": "test",
+      "seed": 856281616,
+      "lower": [
+        "",
+        "",
+        "US",
+        "SUU",
+        "SSS"
+      ],
+      "upper": [
+        "",
+        "",
+        "SS",
+        "UPS",
+        "SU"
+      ]
+    },
+    {
+      "id": 6690,
+      "role": "trajectory",
+      "seed": 789753416,
+      "lower": [
+        "",
+        "",
+        "SUS",
+        "SSU",
+        "U"
+      ],
+      "upper": [
+        "",
+        "",
+        "PS",
+        "SPP",
+        "US"
+      ]
+    },
+    {
+      "id": 6691,
+      "role": "trajectory",
+      "seed": 692574835,
+      "lower": [
+        "",
+        "",
+        "UUS",
+        "U",
+        "S"
+      ],
+      "upper": [
+        "",
+        "",
+        "SP",
+        "PSU",
+        "US"
+      ]
+    },
+    {
+      "id": 6692,
+      "role": "trajectory",
+      "seed": 1836366825,
+      "lower": [
+        "",
+        "",
+        "SUU",
+        "SS",
+        "SU"
+      ],
+      "upper": [
+        "",
+        "",
+        "U",
+        "US",
+        "UPS"
+      ]
+    },
+    {
+      "id": 6693,
+      "role": "trajectory",
+      "seed": 1721709393,
+      "lower": [
+        "",
+        "",
+        "UU",
+        "SUU",
+        "SS"
+      ],
+      "upper": [
+        "",
+        "",
+        "PSU",
+        "US",
+        "S"
+      ]
+    }
+  ]
+}

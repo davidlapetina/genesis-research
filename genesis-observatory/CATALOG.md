@@ -1,0 +1,9 @@
+# Observatory external catalog interface
+
+A catalog is a JSON file with `version` 1, `resource`, `repository`, a 40-character Git `revision`, an `imports` array of Lean module names, and a `declarations` array. The supported resource names are Mathlib, Formal Papers and Formal Conjectures. Each declaration includes an `identifier`, a commit-pinned `source` link under its repository, an `axioms` array from the catalog producer and an `expression` tree for its equality proposition.
+
+Supported expression nodes are `zero`, `variable` with a `variable` name, `successor` with a `child`, and `call` with an `id` and `left` and `right` terms. The root has `left` and `right` without a `node` field. Symbol renaming preserves repeated occurrences. A catalog can declare `symbolUniverse` and `symbolSnapshot` when its symbols use exactly the same bound export identity. This enables exact normalized syntax matches under that identity. Catalog expression similarity and producer-supplied axiom claims do not certify a correspondence.
+
+`compare` records catalogs, hashes, candidates, and the formal checked correspondence for the built-in `Genesis.U` to `Nat` addition case. Its output belongs to the Observatory only. `catalog-audit` checks the checkout and recorded Git origin, imports the catalog modules from explicitly supplied workspace-local compiled-library directories, and writes transitive Lean dependency and axiom evidence under its own output directory. It does not install dependencies or build external packages. The output contains the Lean binary digest and the workspace dependency-lock hash where available. Imported modules and their native tooling belong in a separately installed local evaluation workspace. An incomplete audit and a result with assumptions must remain visible.
+
+The pure proof admission audit and any model promotion gate remain outside this module.

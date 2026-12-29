@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "functionArities": [],
+  "predicates": false,
+  "relations": false,
+  "quantified": false,
+  "conditional": false,
+  "inductive": false,
+  "generalize": false,
+  "window": 16
+}

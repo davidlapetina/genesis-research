@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lemma invention | Genesis Observatory</title>
+<style>
+  :root{color-scheme:light dark;--border:color-mix(in srgb, CanvasText 20%, Canvas);--ink:CanvasText;--paper:Canvas;--muted:color-mix(in srgb, CanvasText 65%, Canvas)}
+  body{max-width:76rem;margin:0 auto;padding:2rem clamp(1rem,4vw,3rem);font:1rem/1.5 system-ui,sans-serif}
+  h1{font-family:Georgia,serif;font-size:clamp(2rem,4vw,3rem);margin:.35rem 0} h2,h3{line-height:1.28}
+  .label{font-size:.875rem;color:var(--muted)} .controls{display:flex;flex-wrap:wrap;gap:1rem;border-block:1px solid var(--border);padding:1rem 0;margin:1.5rem 0}
+  label{display:grid;gap:.3rem} select,input{font:inherit;padding:.45rem;background:var(--paper);color:var(--ink);border:1px solid var(--border);border-radius:.35rem}
+  main{display:grid;grid-template-columns:minmax(15rem,1fr) minmax(0,2fr);gap:1.5rem} aside{max-height:70vh;overflow:auto;border:1px solid var(--border);border-radius:.35rem}
+  button{font:inherit} aside button{display:block;width:100%;text-align:left;padding:.7rem;border:0;border-bottom:1px solid var(--border);color:var(--ink);background:var(--paper);cursor:pointer}
+  aside button[aria-current=true]{font-weight:700;background:color-mix(in srgb, royalblue 16%, Canvas);border-inline-start:4px solid royalblue}
+  code{overflow-wrap:anywhere} section{margin-bottom:1rem} details{border:1px solid var(--border);padding:.6rem .8rem;margin:.5rem 0;border-radius:.35rem}
+  summary{cursor:pointer} .trial{display:flex;gap:.7rem;align-items:baseline;flex-wrap:wrap} p{margin:.5rem 0} .metric{color:var(--muted)}
+  @media(max-width:50rem){main{grid-template-columns:1fr}aside{max-height:22rem}}
+</style>
+</head>
+<body>
+<header><div class="label">Genesis Observatory</div><h1>Lemma invention</h1><p id="gates"></p></header>
+<div class="controls">
+<label>Evidence <select id="kind"><option value="">All evidence</option><option>Prospective</option><option>Withholding</option></select></label>
+<label>Outcome <select id="outcome"><option value="">All outcomes</option></select></label>
+<label>Find a goal <input id="query" type="search" placeholder="Family, arm, or expression"></label>
+</div>
+<main><aside id="episodes" aria-label="Proof episodes"></aside><article id="details" aria-live="polite"></article></main>
+<script type="application/json" id="study">/*INVENTION_DATA*/</script>
+<script>
+const data=JSON.parse(document.getElementById('study').textContent);
+const list=document.getElementById('episodes'), view=document.getElementById('details');
+const kind=document.getElementById('kind'), outcome=document.getElementById('outcome'), query=document.getElementById('query');
+const pretty=value=>String(value??'Unavailable').toLowerCase().replaceAll('_',' ');
+const append=(type,body,parent,klass)=>{const node=document.createElement(type);if(body!=null)node.textContent=body;if(klass)node.className=klass;parent.append(node);return node;};
+const ms=ns=>((ns??0)/1e6).toFixed(1)+' ms';
+document.getElementById('gates').textContent='Feasibility '+(data.summary.stage1?'passed':'closed')+' · Training '+(data.summary.trainingAuthorized?'authorized':'closed')+' · Sealed final test';
+for(const value of [...new Set(data.episodes.map(e=>e.outcome))].sort()){
+  const opt=append('option',pretty(value),outcome);opt.value=value;
+}
+function trial(parent,label,t){
+  if(!t)return;
+  const row=append('p',null,parent,'trial');
+  append('strong',label,row);append('span',pretty(t.status)+' · '+t.work+' work · Lean '+ms(t.verificationNanos),row,'metric');
+  if(t.certificateHref){const a=append('a','Lean certificate',row);a.href=t.certificateHref;}
+  if(t.audit?.decision?.dependencies?.length){
+    const lineage=append('details',null,parent);append('summary','Audited dependencies',lineage);
+    append('code',t.audit.decision.dependencies.join(', '),lineage);
+  }
+}
+function select(e,button){
+  for(const node of list.querySelectorAll('button'))node.removeAttribute('aria-current');
+  if(button)button.setAttribute('aria-current','true');
+  view.replaceChildren();
+  append('div',e.kind+' · family '+e.family+' · '+e.arm,view,'label');
+  append('h2','Original goal',view);append('code',e.label,view);
+  append('p',pretty(e.outcome),view,'metric');
+  trial(view,'Before invention',e.direct);
+  const scope=append('section',null,view);append('h3','Proof obstacle',scope);
+  append('p',pretty(e.obstacle.status)+' · '+e.obstacle.work+' work · '+e.obstacle.remaining+' remaining in the probe',scope);
+  for(const frame of e.obstacle.frames){
+    const panel=append('details',null,scope);
+    append('summary',(frame.constructor==null?'Direct normalization':'Constructor '+frame.constructor)+' · '+pretty(frame.disposition),panel);
+    append('code',frame.label,panel);
+    if(frame.residualLabel)append('p','Residual equation: '+frame.residualLabel,panel);
+    append('p',frame.goal.sorts.length+' typed binders · '+frame.reachable.length+' recorded rewrites',panel,'metric');
+    for(const ih of frame.inductionHypotheses)append('p','Local induction hypothesis: '+ih.label,panel);
+  }
+  trial(view,'Independent replay',e.replay);
+  if(e.lemmaLabel){
+    append('h3','Withheld lemma',view);append('code',e.lemmaLabel,view);
+    trial(view,'Lemma proof',e.acquisition);trial(view,'Target with lemma',e.with);
+    if(e.with?.status==='VERIFIED'&&e.usefulness==='PROOF_ACCELERATING')
+      append('p',(e.without.work-e.with.work)+' prover work saved on the target retry.',view);
+  }
+  if(e.attempts?.length){
+    append('h3','Auxiliary candidates',view);
+    for(const c of e.attempts){
+      const panel=append('details',null,view);
+      if(c.outcome==='PROOF_ENABLING'||c.outcome==='PROOF_ACCELERATING')panel.open=true;
+      append('summary',pretty(c.outcome)+' · '+c.method,panel);append('code',c.label,panel);
+      append('p',c.observations+' samples · filter '+ms(c.filterNanos)+' · storage '+ms(c.storageNanos),panel,'metric');
+      trial(panel,'Lemma proof',c.acquisition);trial(panel,'Target with lemma',c.retry);
+      if(c.outcome==='PROOF_ACCELERATING')append('p',(e.direct.work-c.retry.work)+' prover work saved on the target retry.',panel);
+    }
+  }
+  const downstream=data.downstream.filter(d=>d.originatingGoal===e.target&&e.arm==='B');
+  if(downstream.length){
+    append('h3','Subsequent goals in this family',view);
+    for(const d of downstream){
+      const panel=append('details',null,view);
+      if(d.effect==='PROOF_ENABLING'||d.effect==='PROOF_ACCELERATING')panel.open=true;
+      append('summary',pretty(d.effect),panel);
+      const goal=data.episodes.find(row=>row.kind==='Prospective'&&row.target===d.downstreamGoal);
+      append('code',goal?.label??d.downstreamGoal,panel);
+      append('p','Complete intervention '+ms(d.totalNanos),panel,'metric');
+      trial(panel,'Withheld',d.without);trial(panel,'Reacquisition',d.acquisition);trial(panel,'With lemma',d.with);
+    }
+  }
+  append('p','External correspondence is unassessed in this local study.',view,'metric');
+}
+function refresh(){
+  list.replaceChildren();view.replaceChildren();
+  const search=query.value.trim().toLowerCase();
+  const filtered=data.episodes.filter(e=>(!kind.value||e.kind===kind.value)&&(!outcome.value||e.outcome===outcome.value)
+    &&(!search||[e.family,e.arm,e.label].join(' ').toLowerCase().includes(search)));
+  let first=null;
+  for(const e of filtered){
+    const button=append('button',null,list);button.type='button';
+    append('span',e.family+' · '+e.arm+' · '+pretty(e.outcome),button,'label');
+    append('br',null,button);append('code',e.label,button);
+    button.addEventListener('click',()=>select(e,button));if(!first)first=[e,button];
+  }
+  if(first)select(...first);else append('p','No episodes match these filters.',view);
+}
+for(const control of [kind,outcome,query])control.addEventListener('input',refresh);
+refresh();
+</script>
+</body>
+</html>

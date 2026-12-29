@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "budget": {
+    "seed": 0, "rounds": 1, "definitionsPerRound": 1, "termSize": 7, "terms": 1800,
+    "candidatesPerRound": 75, "proofsPerRound": 8, "rewriteSteps": 28, "rewriteSize": 70,
+    "recursionLimit": 35, "valueLimit": 120, "verificationMillis": 5000,
+    "runMillis": 120000, "leanHeartbeats": 200000
+  },
+  "baseSize": 3,
+  "stepSize": 5,
+  "definitionProposals": 512,
+  "initialExpressionSize": 5,
+  "growthEveryRounds": 1,
+  "proofWork": 384,
+  "strategy": "PORTFOLIO",
+  "ranking": "SIZE",
+  "restoration": "BATCH",
+  "interest": {
+    "version": 1, "novelty": 5, "independence": 3, "generalization": 4,
+    "reuse": 2, "compression": 1, "effort": 1, "downstream": 4
+  }
+}

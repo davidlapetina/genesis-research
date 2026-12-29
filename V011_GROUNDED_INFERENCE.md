@@ -1,0 +1,11 @@
+# v0.11 grounded inference
+
+The v0.11 engine begins with the approved unary type `U`, its two constructors and the existing audited logical and equality certificate language. Neither the exploration engine nor the neural model imports external mathematical definitions. Typed ASTs, binder indices, explicit premises and pending obligations accompany every supervised position.
+
+Bounded backward search introduces quantifiers and assumptions, maintains both conjunction obligations, and synthesizes witnesses from the scope. Equality search constructs a graph of explicit equality edges. It uses reflexive conversion for normalized terms, derives symmetric edges and bounded constructor congruences, and reconstructs a transitivity chain from an explanation path. An explored graph edge carries its underlying proof term. Edges that are absent at a work cap remain unresolved.
+
+Library application performs finite one-way first-order matching of the verified conclusion and every premise. It checks repeated assignments and the scope and sort of each candidate substitution. Unresolved universal arguments do not become implicit proof assumptions. This is bounded saturation over visible terms and constructor lifts. It does not implement a general e-graph, higher-order unification or induction discovery.
+
+A proof position records deterministic, ambiguous or constructed operands. A direct witness equality can fix a syntactic witness. Ordinary witness enumeration remains explicit, and the model can rank supported variants. The guided development arm also ranks premise exploration. Candidate proofs go to Lean independently of either inference path. A zero invalid-operand count in the grounded arm means its construction path exposed only typed choices in this study. It does not imply the old token error rate and the new action error rate measure the same event.
+
+The exploratory experience extension kept 24 verified compositions of two earlier theorems and two independently closed scoped fragments from unsuccessful whole-goal attempts. Complete evidence retains the original statement, expanded proof, exact source and dependency decision. [Protocol](V011_RESEARCH_PROTOCOL.md) · [Native evidence](runs/v011-grounded/analysis.json)

@@ -1,0 +1,82 @@
+{
+  "v0.1 and early runs": {
+    "files": 5,
+    "declarations": {
+      "def": 8,
+      "theorem": 129
+    },
+    "proofForms": {
+      "recursor": 129
+    },
+    "statements": 48,
+    "theoremBodies": 48
+  },
+  "v02": {
+    "files": 3,
+    "declarations": {
+      "def": 5,
+      "theorem": 32
+    },
+    "proofForms": {
+      "recursor": 32
+    },
+    "statements": 25,
+    "theoremBodies": 25
+  },
+  "v03": {
+    "files": 15,
+    "declarations": {
+      "def": 73,
+      "theorem": 196,
+      "inductive": 6
+    },
+    "proofForms": {
+      "recursor": 140,
+      "applicationOrTransport": 56
+    },
+    "statements": 31,
+    "theoremBodies": 24
+  },
+  "v031": {
+    "files": 22,
+    "declarations": {
+      "def": 271,
+      "theorem": 1171,
+      "inductive": 12
+    },
+    "proofForms": {
+      "recursor": 961,
+      "applicationOrTransport": 210
+    },
+    "statements": 498,
+    "theoremBodies": 572
+  },
+  "v04a": {
+    "files": 40,
+    "declarations": {
+      "def": 291,
+      "theorem": 412,
+      "inductive": 80
+    },
+    "proofForms": {
+      "recursor": 241,
+      "applicationOrTransport": 171
+    },
+    "statements": 97,
+    "theoremBodies": 168
+  },
+  "v05": {
+    "files": 28,
+    "declarations": {
+      "def": 216,
+      "theorem": 212,
+      "inductive": 56
+    },
+    "proofForms": {
+      "recursor": 137,
+      "applicationOrTransport": 75
+    },
+    "statements": 67,
+    "theoremBodies": 97
+  }
+}

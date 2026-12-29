@@ -1,0 +1,5 @@
+# v0.6.2 autonomous research cycles
+
+The 36 symbolic trajectories provided fixed-prefix research opportunities. Their counterfactual investigations used isolated branches and never updated those trajectories. The sealed evaluation prefixes were construction-only, with their conjectures left unopened. This experiment measured one-step allocation and strategy feasibility. Autonomous trajectory comparisons, cross-epoch reuse attributable to a controller, usefulness of certified generalizations, and long-term proof-enabling value remain unmeasured.
+
+Both training gates failed, so no policy-controlled trajectory or experimental self-improvement cycle ran. The research controller has zero mathematical updates. The production corpus and policy selection retain the existing safeguards, and the frozen v0.5.5 weights retain their original exposure. There are no learned checkpoint decisions, continuations, or predictive costs to display as outcomes. [Scientific acceptance decision](GENESIS_V062_VALIDATION.md) · [Observed development Observatory](runs/v062-controller/report/observatory.html)
